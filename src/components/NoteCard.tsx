@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { TikTokEmbed } from "@/components/TikTokEmbed";
 import { formatDate, isVideo, KIND_LABEL, reelEmbed, type Note } from "@/lib/note-types";
@@ -51,7 +52,7 @@ export function NoteCard({ note }: { note: Note }) {
     <Link href={`/notes/${note.slug}`} className={`note-card ${video ? "note-card-reel " : ""}note-card-${note.kind}`}>
       <div className="note-card-media">
         {note.cover ? (
-          <img src={note.cover} alt="" loading="lazy" decoding="async" />
+          <Image src={note.cover} alt="" fill sizes="(max-width: 40rem) 80vw, 20rem" />
         ) : (
           <div className="note-card-blank" aria-hidden="true">
             <span>M</span>

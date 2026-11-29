@@ -1,69 +1,70 @@
-# Manraj Sidhu — Personal Site (Next.js)
+# Manraj Sidhu — Personal Site
 
-Migrated from the vanilla `website/` folder. Same content, same editorial system, now with React component composition and a Tailwind base.
+Next.js (App Router), TypeScript and Tailwind. Live at https://www.manrajssidhu.com on Vercel.
 
 ## Run locally
 
+Needs Node 22 (`engines` in `package.json`; CI uses the same).
+
 ```bash
-npm install
-npm run dev      # http://localhost:3000
+npm ci
+npm run dev        # http://localhost:3000
 ```
 
-## Build for production
+Checks (the same steps `.github/workflows/ci.yml` runs on every push to `main` and every PR, on Node 22):
 
 ```bash
+npm run typecheck
+npm run lint
+npm test       # cleanText / cleanGuide checks in test/
 npm run build
-npm start
 ```
 
 Vercel skips a build only when nothing outside `docs/` and `*.md` changed since the last successful deploy (`VERCEL_GIT_PREVIOUS_SHA`). If that SHA is empty or not in the clone, or the diff fails, it builds. See `ignoreCommand` in `vercel.json`. Test it with `sh scripts/test-vercel-ignore.sh`.
 
-## Project structure
+## Environment
 
-```
-src/
-  app/
-    layout.tsx           Root layout, fonts, metadata
-    page.tsx             Composes the single-page sections
-    globals.css          Editorial design system + Tailwind
-  components/
-    Masthead.tsx         Sticky nav with scrollspy + active underline
-    Hero.tsx             Hero + stat row
-    Marquee.tsx          Stack-name ticker
-    About.tsx            Numbered narrative + portrait card
-    Approach.tsx         "How I work" panel
-    Work.tsx             Bucket loop
-    ProjectEntry.tsx     Accordion entry with deep-link sync
-    Writing.tsx          Substack + Instagram cards
-    Contact.tsx          Email line
-    Colophon.tsx         Footer with social links
-  data/
-    projects.ts          Source of truth for every project entry
+Optional. Without them the live user counts fall back to the last known figures in `src/lib/live.ts`.
 
-public/
-  assets/                Portrait + project screenshots
-```
+| Variable | Used for |
+| --- | --- |
+| `CLERK_SECRET_KEY_VGC` | VGC Team Report user counts (hero figures, project meta) |
+| `CLERK_SECRET_KEY_DRAFT` | Draft Simulator user count |
 
-## Adding a project
+Dev only: `BREAK_UI=1 npm run dev` adds stress-test fixtures as `/notes/w1`…`/notes/w5`; `/dev/break-ui` renders the layouts against worst-case data.
 
-Edit `src/data/projects.ts`. Each project is a typed object with a `bucket`,
-a folio number, an entry tag, a description, optional lead image, meta list,
-and a `detail` array of typed blocks (`h4`, `p`, `ul`, `stat-row`,
-`figure-stack`). Components render whatever you put there.
+## Routes
 
-## Deep linking
+| Route | What it is |
+| --- | --- |
+| `/` | Home: hero, about, figures, work index, expertise, newest six notes, contact |
+| `/portfolio` | Every project's full case study, grouped by shelf (bucket) |
+| `/notes`, `/notes/<slug>` | Reels, motion reels and carousels with their write-ups and build guides |
+| `/r` | Every guide a comment keyword unlocks |
+| `/r/<keyword>`, `/r/<keyword>/<post>` | Short links the comment-keyword DM sends; they redirect to the note's guide, or to `/r` when nothing matches |
+| `/feed.xml`, `/sitemap.xml`, `/robots.txt` | Feeds for readers and crawlers |
 
-Opening `https://manrajssidhu.com/#entry-mcp` auto-expands that case study
-and scrolls it into view. Expanding any entry updates the URL hash so the
-case study can be shared.
+Canonical URLs, `metadataBase`, the sitemap and the feed all use `https://www.manrajssidhu.com` (the apex redirects to `www`).
 
-## Connecting 21st.dev Magic MCP (optional)
+## Notes
 
-If you want to generate UI components via the [21st.dev Magic MCP](https://github.com/21st-dev/magic-mcp):
+Each note is one JSON file in `content/notes/<slug>.json` (type `Note` in `src/lib/note-types.ts`), with its cover and slides in `public/notes/<slug>/`. The external sync (`site.py`) writes these files.
 
-1. Get an API key from https://21st.dev/magic/console.
-2. Run `npx @21st-dev/cli@latest install claude --api-key <key>` (or add the
-   server manually to `~/.claude/mcp_config.json`).
-3. In Claude Code, type `/ui ...` to generate components into `src/components/`.
+`getNotes()` in `src/lib/notes.ts` is the publish gate. A note shows on the site only when it has:
 
-The site is React + Tailwind so anything 21st.dev generates will drop in directly.
+- a post link (TikTok, Instagram, Substack or LinkedIn),
+- a human title (not a file slug like `1460-docs-every-commit-house`),
+- a real summary once production notes are stripped,
+- a cover image that exists under `public/`.
+
+Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/r`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them. It trims each line first, then matches production labels only at the start of a sentence, so indented metadata is caught too (`Metricool: scheduled`, `Drive:`, `Master:`, `Motion slides`, ...) plus two structured shapes anywhere (a `G:/My Drive/` path, a tracker code in brackets like `(STACK-24)`), so copy that names a tool (`I use Metricool: it ...`), a workflow (`Gmail trigger → new row in Google Sheets → Slack`) or a slide (`Save slide 4 for the prompt`) stays; `test/clean-text.test.mjs` pins both sides. The build log names every posted note the gate holds back, with the reason (`[notes] ... posted but held back:`).
+
+## Projects
+
+Edit `src/data/projects.ts`. Each project is a typed object with a `bucket` (shelf), meta list, optional lead image and a `detail` array of typed blocks. The home page headings and the Expertise areas are derived from `projects` and `buckets`, so adding a project or shelf updates the counts.
+
+Opening `https://www.manrajssidhu.com/portfolio#entry-mcp` jumps to that case study.
+
+## Images
+
+Covers, slides and the portrait go through `next/image` (Vercel image optimisation). `public/assets/og-image.png` is the 1200x630 social card. Reel players load only after a tap, and starting one stops any other on the page.

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /** Swipeable carousel viewer: native scroll-snap, arrows, dots, keyboard, counter. */
@@ -44,7 +45,7 @@ export function SlideDeck({ slides, title }: { slides: string[]; title: string }
         <div className="deck-track" ref={track}>
           {slides.map((src, n) => (
             <div className="deck-slide" key={src} aria-roledescription="slide" aria-label={`Slide ${n + 1} of ${total}`}>
-              <img src={src} alt={`${title}, slide ${n + 1}`} loading={n < 2 ? "eager" : "lazy"} decoding="async" draggable={false} />
+              <Image src={src} alt={`${title}, slide ${n + 1}`} width={1080} height={1350} sizes="(max-width: 60rem) 100vw, 40rem" loading={n < 2 ? "eager" : "lazy"} draggable={false} />
             </div>
           ))}
         </div>

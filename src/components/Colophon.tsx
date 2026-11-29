@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+const noop = () => () => {};
 
 export function Colophon() {
-  const [year, setYear] = useState<number | null>(null);
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  // null on the server (the page is static), this year once hydrated
+  const year = useSyncExternalStore(noop, () => new Date().getFullYear(), () => null);
 
   return (
     <footer className="colophon proof">

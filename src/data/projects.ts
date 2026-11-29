@@ -848,3 +848,7 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"];
+/** 14 -> "Fourteen": headline counts read as words, past twenty as digits. */
+export const countWord = (n: number) => (WORDS[n] ? WORDS[n][0].toUpperCase() + WORDS[n].slice(1) : String(n));

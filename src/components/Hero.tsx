@@ -1,9 +1,10 @@
+import Image from "next/image";
 import { projects } from "@/data/projects";
-import { getNotes } from "@/lib/notes";
+import { getNotes, isVideo } from "@/lib/notes";
 import { fmt, type Live } from "@/lib/live";
 
 /** Stage hero: the head on seven columns, the portrait on five, crop-marked on the proof sheet. */
-export function Hero({ live }: { live: Live }) {
+export function Hero() {
   return (
     <section className="hero proof" id="top">
       <div className="container hero-inner">
@@ -26,8 +27,7 @@ export function Hero({ live }: { live: Live }) {
         <figure className="hero-figure hero-portrait">
           <div className="sheet">
             <div className="shot">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/portrait-hero.webp" alt="Portrait of Manraj Sidhu." width={800} height={800} fetchPriority="high" decoding="async" />
+              <Image src="/assets/portrait-hero.webp" alt="Portrait of Manraj Sidhu." width={800} height={800} sizes="(max-width: 60rem) 90vw, 40vw" preload />
             </div>
           </div>
         </figure>
@@ -41,7 +41,7 @@ export function Figures({ live }: { live: Live }) {
   const stats: { num: string; label: string; live?: boolean }[] = [
     { num: String(projects.length), label: "projects shipped" },
     { num: fmt(live.vgcUsers), label: "players on VGC Team Report", live: true },
-    { num: String(getNotes().length), label: "reels on building in public" },
+    { num: String(getNotes().filter((n) => isVideo(n.kind)).length), label: "videos on building in public" },
     { num: "18th", label: "EUIC 2026, Pokémon VGC" },
   ];
   return (

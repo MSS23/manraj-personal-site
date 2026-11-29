@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Colophon } from "@/components/Colophon";
@@ -21,9 +22,9 @@ export function generateStaticParams(): Params[] {
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const note = getNote((await params).slug);
   if (!note) return {};
-  const url = `https://manrajssidhu.com/notes/${note.slug}`;
+  const url = `https://www.manrajssidhu.com/notes/${note.slug}`;
   const description = stripCta(note.summary) || note.hook || note.title;
-  const image = note.cover ? `https://manrajssidhu.com${note.cover}` : "https://manrajssidhu.com/assets/og-image.png";
+  const image = note.cover ? `https://www.manrajssidhu.com${note.cover}` : "https://www.manrajssidhu.com/assets/og-image.png";
   return {
     title: `${note.title} · Manraj Sidhu`,
     description,
@@ -114,7 +115,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
               ) : em ? (
                 <TikTokEmbed {...em} cover={note.cover ?? undefined} title={note.title} />
               ) : note.cover ? (
-                <img className="note-cover" src={note.cover} alt="" />
+                <Image className="note-cover" src={note.cover} alt="" width={1080} height={1350} sizes="(max-width: 60rem) 100vw, 40rem" preload />
               ) : null}
             </div>
 

@@ -17,7 +17,8 @@ export function Masthead() {
   const page = pathname.startsWith("/notes") ? "notes" : pathname.startsWith("/portfolio") ? "portfolio" : null;
   const onNotes = page !== null;
   const [scrolled, setScrolled] = useState(false);
-  const [active, setActive] = useState<string | null>(page);
+  const [spied, setActive] = useState<string | null>(null);
+  const active = onNotes ? page : spied; // on /notes and /portfolio that link stays lit
   const navRef = useRef<HTMLElement | null>(null);
   const [pill, setPill] = useState<{ left: number; width: number } | null>(null);
 
@@ -30,10 +31,7 @@ export function Masthead() {
 
   // Scrollspy on the home page only; on /notes the Notes link stays lit.
   useEffect(() => {
-    if (onNotes) {
-      setActive(page);
-      return;
-    }
+    if (onNotes) return;
     if (!("IntersectionObserver" in window)) return;
     const sections = navItems
       .map((n) => document.getElementById(n.id))
@@ -50,7 +48,7 @@ export function Masthead() {
     );
     sections.forEach((s) => spy.observe(s));
     return () => spy.disconnect();
-  }, [onNotes, page]);
+  }, [onNotes]);
 
   // Measure the active link and slide the pill underneath it.
   useEffect(() => {
