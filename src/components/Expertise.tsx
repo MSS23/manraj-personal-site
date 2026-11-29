@@ -1,29 +1,26 @@
 import Link from "next/link";
-import { projects } from "@/data/projects";
+import { bucketOrder, buckets, countWord, projects, type BucketId } from "@/data/projects";
 
-/** Areas of practice, stated as what gets built, each tied to the project on this site that shows it. */
-const AREAS = [
-  {
-    title: "Agents and MCP servers",
-    text: "Tools that extend Claude into a domain: 200+ MCP tools for competitive Pokémon, a court-availability server for AI assistants, scheduled agents that run daily.",
+/** Areas of practice, one per portfolio shelf (bucket) in shelf order so the two never drift, each tied to the project that shows it. */
+const AREA: Record<BucketId, { text: string; proof: string[] }> = {
+  agents: {
+    text: "Tools that extend Claude into a domain: 200+ MCP tools for competitive Pokémon, tested bit-for-bit against Pokémon Showdown's damage engine (1,199 tests), a court-availability server for AI assistants, scheduled agents that run daily.",
     proof: ["entry-mcp", "entry-padel-mcp", "entry-claude"],
   },
-  {
-    title: "Automation pipelines",
+  pipelines: {
     text: "Workflows that take a job end to end: a raw clip in a Drive folder becomes an edited, captioned, scheduled reel; a Google review becomes a drafted reply to approve.",
     proof: ["entry-hermes", "entry-review-responder"],
   },
-  {
-    title: "Shipped products",
+  products: {
     text: "Web and mobile apps with real users, support inboxes and compliance paperwork, run under Sidhu Studios Ltd.",
     proof: ["entry-vgc", "entry-atlaria", "entry-draft-league"],
   },
-  {
-    title: "Evals and testing",
-    text: "Numbers that have to match a reference before they ship: 1,199 tests pinned bit-for-bit to Pokémon Showdown's damage engine.",
-    proof: ["entry-mcp"],
+  brand: {
+    text: "Static-site work for places I love, built without a framework so it stays light and loads fast.",
+    proof: ["entry-oddonos"],
   },
-] as const;
+};
+const AREAS = bucketOrder.map((id) => ({ title: buckets[id].title, ...AREA[id] }));
 
 const byId = (id: string) => projects.find((p) => p.id === id);
 
@@ -33,7 +30,7 @@ export function Expertise() {
       <div className="container">
         <div className="section-head">
           <h2>What I work on.</h2>
-          <p className="lead">Four areas, each shown by a project on this site rather than described.</p>
+          <p className="lead">{countWord(AREAS.length)} areas, each shown by a project on this site rather than described.</p>
         </div>
         <ol className="offers">
           {AREAS.map((a) => (
