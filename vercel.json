@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "git rev-parse --verify HEAD^ >/dev/null 2>&1 && git diff --quiet HEAD^ HEAD -- . ':!docs' ':!*.md' ':!**/*.md' || exit 1",
+  "git": { "deploymentEnabled": { "main": true } }
+}
