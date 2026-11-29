@@ -12,7 +12,7 @@
   "body": [
     "Google ADK agents: why one planner beats one giant agent.\nGoogle's open-source Agent Development Kit lets you plug in any model, connect MCP servers and add sub agents. Mine is a planning agent that calls a script-writing agent, a research agent and a posting agent (YouTube, TikTok, Instagram). One job each, so when something breaks you know which one.",
     "I'm Manraj Sidhu, AI developer, and this is how I run my content work.",
-    "Comment GOOGLE and I'll send you the ADK and the docs. Follow @manrajtalks"
+    "Follow @manrajtalks"
   ],
   "tags": [
     "ai",

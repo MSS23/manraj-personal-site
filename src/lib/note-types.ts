@@ -56,6 +56,39 @@ export function stripCta(text: string): string {
     .trim();
 }
 
+/** A sentence that is a production note, not copy: Metricool scheduling, Drive/local paths, render specs, tracker codes. */
+const INTERNAL =
+  /Metricool|\bDrive:|Drive >|My Drive\/|\b[A-Z]:[\\/]|\bSource(?: folder)?:|\bFolder:|\bMaster:|\b\d{3,4}x\d{3,4}\b|\b(?:STACK|AGENT|CONNECT)-\d+\b|no-face|\bv\d+ ready\b|autoPublish|catalog 403|house look|\bVoice(?: clone)?:|\bBeats:|\bSave slide\b|\b\d+(?:\.\d+)? s\b|\b(?:filmed )?reel row\b|\bnew row\b|\bKeyword:|Final design:|\bCTA:|Declared AI-made|\bScenes:|Masked type|→|\btwin found|\b\d+ slides?\b|\bslides? \d|\b\d{1,2}:\d{2}\b|\b[Cc]arousel \d{3,}|[Mm]otion carousel|[Cc]arousel version of|\b(?:house|manrajtalks|nxtlvl)(?: look| version)\b/;
+
+/** Caption text as copy: drops production-note sentences, the "TikTok caption:" label, hashtags and the comment-keyword CTA. */
+export function cleanText(text: string): string {
+  if (/^(?:TIKTOK|INSTAGRAM) \(title:/.test(text)) return ""; // the per-network caption copy, a duplicate of the summary
+  return text
+    .split("\n")
+    .map((line) =>
+      line
+        .replace(/^TikTok caption:\s*/i, "")
+        .replace(/(?:\s*#[\p{L}\p{N}_]+)+\s*$/u, "")
+        .split(/(?<=[.!?])\s+/)
+        .filter((s) => !INTERNAL.test(s))
+        .join(" "),
+    )
+    .map(stripCta)
+    .filter(Boolean)
+    .join("\n")
+    .trim();
+}
+
+/** Guide lines without production notes (cover title, copy file, best time) or the writer's own "Skipped:/Not checked:" footnote. */
+export function cleanGuide(lines: string[]): string[] {
+  const out = lines.filter((l) => !/^(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool:|My Drive\//.test(l.trim()));
+  while (out.at(-1)?.trim() === "---") out.pop();
+  return out;
+}
+
+/** A title written for people, not a file slug like "1460-docs-every-commit-house" or a "(no caption)" placeholder. */
+export const isHumanTitle = (t: string) => /[A-Z ]/.test(t) && !/^\d+-|^\(no caption/i.test(t.trim());
+
 /** "VIDEO EDIT" -> "video-edit": the /r/<keyword> short link the comment-keyword DM sends. */
 export const keywordSlug = (k: string) => (k.toLowerCase().match(/[a-z0-9]+/g) ?? []).join("-");
 

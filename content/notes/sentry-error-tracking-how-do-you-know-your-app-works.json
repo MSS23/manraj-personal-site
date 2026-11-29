@@ -8,10 +8,8 @@
   "pillar": "Building in public",
   "hook": "You're not going to know whether your application works or not.",
   "keyword": "Sentry error tracking",
-  "summary": "Metricool: scheduled Wed 2026-10-28 11:00 IG + TikTok",
-  "body": [
-    "Metricool: scheduled Wed 2026-10-28 11:00 IG + TikTok"
-  ],
+  "summary": "You won't know your app is broken until a user tells you, unless something is watching it. Sentry tracks the errors in your live app.",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7701672368028142870",

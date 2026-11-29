@@ -15,7 +15,7 @@
     "1. Read the transcript before the error\n2. Only count answers from this run\n3. Find the file on disk\n4. Make the file pass your checks\n5. Cap the retries (mine: 3 for an empty reply), then get warned",
     "A pass proves the file exists. It still needs a review. Save this for your next failed run.",
     "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai",
-    "Comment PROOF and I'll send you the five checks and the build prompt. Follow @manrajtalks"
+    "Follow @manrajtalks"
   ],
   "tags": [
     "ai",

@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "There's been months where I've spent a lot more money than I expected on Vercel",
   "keyword": "reduce Vercel build minutes",
-  "summary": "Metricool: scheduled Sat 24 Oct 11:00 IG + TikTok",
-  "body": [
-    "Metricool: scheduled Sat 24 Oct 11:00 IG + TikTok"
-  ],
+  "summary": "Some months my Vercel bill was far higher than I expected. Two settings fixed it: a smaller build machine, and not building on every GitHub push.",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7700172696721558806",
