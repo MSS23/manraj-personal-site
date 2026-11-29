@@ -75,7 +75,7 @@
 .note-layout:has(> .note-media:empty) { grid-template-columns: minmax(0, 1fr); } /* nothing to show: text takes the page */
 .note-media:empty { display: none; }
 .note-media .reel-frame { aspect-ratio: 9 / 16; max-height: calc(100svh - var(--nav-h) - var(--space-2xl)); margin-inline: auto; border-radius: var(--radius-card); overflow: hidden; box-shadow: var(--shadow-sheet); }
-.note-cover { width: 100%; border-radius: var(--radius-card); box-shadow: var(--shadow-sheet); }
+.note-cover { width: 100%; height: auto; border-radius: var(--radius-card); box-shadow: var(--shadow-sheet); }
 .note-text { display: grid; gap: var(--space-lg); }
 .note-title { max-width: 18ch; font-size: var(--text-display-s); }
 .note-meta { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
