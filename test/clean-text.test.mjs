@@ -43,6 +43,22 @@ test("strips scheduling, Drive paths and render specs, keeps the copy around the
   for (const [input, want] of cases) assert.equal(cleanText(input), want, input);
 });
 
+test("strips indented production metadata (spaces, tabs, mixed multiline)", () => {
+  const cases = [
+    // PR #4 review reproductions
+    ["  Metricool: scheduled Fri 13 Nov 11:00 IG + TikTok", ""],
+    ["Useful copy.\n  Source: internal production folder", "Useful copy."],
+    ["\tMetricool: scheduled Fri 13 Nov 11:00 IG + TikTok", ""],
+    ["\t Drive: G:/My Drive/06 Content Creation/x/", ""],
+    ["Useful copy.\n\tSource folder: internal\n   Keyword: STACK\nMore copy.", "Useful copy.\nMore copy."],
+    ["  Stop re-prompting.\t Metricool: scheduled Mon 9 Nov 18:00 IG + TikTok", "Stop re-prompting."],
+    ["  TIKTOK (title: x) caption copy", ""],
+    ["  I use Metricool: it pulls my analytics into Notion.", "I use Metricool: it pulls my analytics into Notion."],
+    ["\tSave slide 4 for the prompt.\n  Gmail trigger → new row in Google Sheets → Slack.", "Save slide 4 for the prompt.\nGmail trigger → new row in Google Sheets → Slack."],
+  ];
+  for (const [input, want] of cases) assert.equal(cleanText(input), want, JSON.stringify(input));
+});
+
 test("cleanGuide drops production lines only", () => {
   assert.deepEqual(
     cleanGuide(["1. Connect Gmail → Sheets.", "Best time: Fri 11:00 (Metricool)", "2. Schedule with Metricool.", "3. Open Metricool: Planner.", "Skipped: voice", "---"]),

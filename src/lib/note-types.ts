@@ -75,11 +75,12 @@ export const INTERNAL = new RegExp(`^(?:${LABEL.map((r) => r.source).join("|")})
 
 /** Caption text as copy: drops production-note sentences, the "TikTok caption:" label, hashtags and the comment-keyword CTA. */
 export function cleanText(text: string): string {
-  if (/^(?:TIKTOK|INSTAGRAM) \(title:/.test(text)) return ""; // the per-network caption copy, a duplicate of the summary
+  if (/^\s*(?:TIKTOK|INSTAGRAM) \(title:/.test(text)) return ""; // the per-network caption copy, a duplicate of the summary
   return text
     .split("\n")
     .map((line) =>
       line
+        .trim() // indented metadata ("  Source: ...", "\tMetricool: ...") must still hit the sentence-start labels
         .replace(/^TikTok caption:\s*/i, "")
         .replace(/(?:\s*#[\p{L}\p{N}_]+)+\s*$/u, "")
         .split(/(?<=[.!?])\s+/)
