@@ -13,11 +13,11 @@ export const metadata: Metadata = {
   title: "Portfolio · Manraj Sidhu",
   description:
     "The projects and the posts in one place, and where to follow along on X, LinkedIn, Instagram and TikTok.",
-  alternates: { canonical: "https://manrajssidhu.com/portfolio" },
+  alternates: { canonical: "https://www.manrajssidhu.com/portfolio" },
   openGraph: {
     title: "Portfolio · Manraj Sidhu",
     description: "What I've built and what I post, in one place.",
-    url: "https://manrajssidhu.com/portfolio",
+    url: "https://www.manrajssidhu.com/portfolio",
     type: "website",
   },
 };

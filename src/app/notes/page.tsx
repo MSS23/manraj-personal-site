@@ -9,11 +9,11 @@ import { describeNotes, getNotes, getSeries } from "@/lib/notes";
 export const metadata: Metadata = {
   title: "Notes · Manraj Sidhu",
   description: "Every reel and post I've put out about building with AI, in one place. Watch them here and follow along on TikTok, Instagram, X and Substack.",
-  alternates: { canonical: "https://manrajssidhu.com/notes", types: { "application/rss+xml": "https://manrajssidhu.com/feed.xml" } },
+  alternates: { canonical: "https://www.manrajssidhu.com/notes", types: { "application/rss+xml": "https://www.manrajssidhu.com/feed.xml" } },
   openGraph: {
     title: "Notes · Manraj Sidhu",
     description: "Every reel and post I've put out about building with AI, in one place.",
-    url: "https://manrajssidhu.com/notes",
+    url: "https://www.manrajssidhu.com/notes",
     type: "website",
   },
 };
