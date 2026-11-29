@@ -16,6 +16,8 @@ npm run build
 npm start
 ```
 
+Vercel skips a build only when nothing outside `docs/` and `*.md` changed since the last successful deploy (`VERCEL_GIT_PREVIOUS_SHA`). If that SHA is empty or not in the clone, or the diff fails, it builds. See `ignoreCommand` in `vercel.json`. Test it with `sh scripts/test-vercel-ignore.sh`.
+
 ## Project structure
 
 ```
