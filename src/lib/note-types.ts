@@ -57,12 +57,21 @@ export function stripCta(text: string): string {
 }
 
 /**
- * A sentence that is a production note, not copy: Metricool scheduling, Drive/local paths, render specs, tracker codes.
- * Only explicit labels and metadata shapes: a bare tool name ("pulling my Metricool numbers"), a workflow arrow
- * ("Gmail trigger → Slack") or a slide reference ("the prompt is on slide 4") is copy and stays. Checked by `npm test`.
+ * A sentence that is a production note, not copy: Metricool scheduling, Drive paths, render specs, tracker codes.
+ * Labels count only at the start of a sentence ("Drive: ...", "Metricool: scheduled ..."), plus two structured shapes
+ * anywhere: a Drive path ("G:/My Drive/") and a tracker code in brackets ("(STACK-26)"). Mid-sentence tool names
+ * ("I use Metricool: it ..."), workflow arrows ("new row in Sheets") and slide references ("Save slide 4") stay. Checked by `npm test`.
  */
-export const INTERNAL =
-  /\bMetricool(?::| top| audio)|\bFound in Metricool|\bscheduled (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b|\bDrive:|Drive >|My Drive\/|\b[A-Z]:[\\/]|\bSource(?: folder)?:|\bFolder:|\bFiles:|\bMaster:|\b\d{3,4}x\d{3,4}\b|\b(?:STACK|AGENT|CONNECT)-\d+\b|no-face|\bv\d+ ready\b|autoPublish|catalog 403|house look|\bVoice(?: clone)?:|\bBeats:|\bSave slide\b|\b\d+(?:\.\d+)? s (?:loops?|silent)\b|\b\d+(?:\.\d+)? s\)|, \d+(?:\.\d+)? s\b|\b(?:filmed )?reel row\b|\bnew row\b|\bKeyword:|Final design:|\bCTA:|Declared AI-made|\bScenes:|Masked type|\btwin found|\b[Cc]arousel \d{3,}|[Mm]otion (?:carousel|slides)\b|[Cc]arousel version of|\b(?:house|manrajtalks|nxtlvl)(?: look| version)\b|\bposted \d{1,2} [A-Z][a-z]{2} \d{1,2}:\d{2}\b/;
+const LABEL = [
+  /Metricool: scheduled\b/, /Found in Metricool\b/,
+  /(?:Drive|Master|Source(?: folder)?|Folder|Files|Keyword|CTA|Final design|Scenes|Beats|Voice(?: clone)?):/,
+  /Save slide =/, /\(?-? ?Masked type\)?$/, /Motion (?:carousel|slides)\b/, /(?:Second TikTok )?[Cc]arousel version of\b/,
+  /Carousel \d{2,}(?::| \()/, /Agent Notes carousel #\d+/, /(?:Silent|Voiced) (?:\d+ s )?(?:no-face|motion) (?:reel|explainer)\b/,
+  /v\d+ ready \d{4}-\d{2}-\d{2}/, /No Instagram twin found/, /Same topic as the filmed reel row/, /Declared AI-made/,
+  /house version posts/, /IG booked without a sound/, /TikTok is a push-notification post/,
+];
+const SHAPE = [/\((?:[^()]*, )?(?:STACK|AGENT|CONNECT)-\d+\b[^()]*\)/, /\b[A-Z]:[\\/]My Drive[\\/]/];
+export const INTERNAL = new RegExp(`^(?:${LABEL.map((r) => r.source).join("|")})|${SHAPE.map((r) => r.source).join("|")}`);
 
 /** Caption text as copy: drops production-note sentences, the "TikTok caption:" label, hashtags and the comment-keyword CTA. */
 export function cleanText(text: string): string {
@@ -85,7 +94,7 @@ export function cleanText(text: string): string {
 
 /** Guide lines without production notes (cover title, copy file, best time) or the writer's own "Skipped:/Not checked:" footnote. */
 export function cleanGuide(lines: string[]): string[] {
-  const out = lines.filter((l) => !/^(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool:|My Drive\//.test(l.trim()));
+  const out = lines.filter((l) => !/^(?:(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool: scheduled\b)|\b[A-Z]:[\\/]My Drive[\\/]/.test(l.trim()));
   while (out.at(-1)?.trim() === "---") out.pop();
   return out;
 }

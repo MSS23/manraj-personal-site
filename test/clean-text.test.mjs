@@ -13,6 +13,11 @@ test("keeps workflow arrows, tool mentions and slide references", () => {
     "The prompt is on slide 4.",
     "Both prompts are on slides 1 and 6, save this for your next block.",
     "It runs every morning at 7:00 and takes 30 s.",
+    // PR #4 review: each tripped the old unanchored matcher ("Metricool:", "new row", "Save slide")
+    "I use Metricool: it pulls my analytics into Notion.",
+    "Gmail trigger → new row in Google Sheets → Slack.",
+    "Save slide 4 for the prompt.",
+    "Silent videos still work: 38 s is plenty.",
   ])
     assert.equal(cleanText(copy), copy);
 });
@@ -28,6 +33,9 @@ test("strips scheduling, Drive paths and render specs, keeps the copy around the
     ["Silent motion reel, 38 s, 6 scenes.", ""],
     ["Carousel 88 (STACK-26), 7 slides, house look.", ""],
     ["v2 ready 2026-10-10 22:26 ·", ""],
+    ["Claude edits my reels carousel (The Stack 24, STACK-24).", ""],
+    ["Voiced no-face explainer, 43.7 s, his voice clone.", ""],
+    ["Motion carousel slides (8 s silent loops, 1080x1350): G:/My Drive/06 Content Creation/x/", ""],
     ["Stop re-prompting. Metricool: scheduled Mon 9 Nov 18:00 IG + TikTok", "Stop re-prompting."],
     ["TikTok caption: AI sorted my inbox. #ai #automation", "AI sorted my inbox."],
     ["Invoices file themselves now. Comment INVOICE and I'll send the workflow.", "Invoices file themselves now."],
@@ -37,7 +45,7 @@ test("strips scheduling, Drive paths and render specs, keeps the copy around the
 
 test("cleanGuide drops production lines only", () => {
   assert.deepEqual(
-    cleanGuide(["1. Connect Gmail → Sheets.", "Best time: Fri 11:00 (Metricool)", "2. Schedule with Metricool.", "Skipped: voice", "---"]),
-    ["1. Connect Gmail → Sheets.", "2. Schedule with Metricool."],
+    cleanGuide(["1. Connect Gmail → Sheets.", "Best time: Fri 11:00 (Metricool)", "2. Schedule with Metricool.", "3. Open Metricool: Planner.", "Skipped: voice", "---"]),
+    ["1. Connect Gmail → Sheets.", "2. Schedule with Metricool.", "3. Open Metricool: Planner."],
   );
 });
