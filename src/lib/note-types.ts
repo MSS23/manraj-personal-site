@@ -56,9 +56,13 @@ export function stripCta(text: string): string {
     .trim();
 }
 
-/** A sentence that is a production note, not copy: Metricool scheduling, Drive/local paths, render specs, tracker codes. */
-const INTERNAL =
-  /Metricool|\bDrive:|Drive >|My Drive\/|\b[A-Z]:[\\/]|\bSource(?: folder)?:|\bFolder:|\bMaster:|\b\d{3,4}x\d{3,4}\b|\b(?:STACK|AGENT|CONNECT)-\d+\b|no-face|\bv\d+ ready\b|autoPublish|catalog 403|house look|\bVoice(?: clone)?:|\bBeats:|\bSave slide\b|\b\d+(?:\.\d+)? s\b|\b(?:filmed )?reel row\b|\bnew row\b|\bKeyword:|Final design:|\bCTA:|Declared AI-made|\bScenes:|Masked type|→|\btwin found|\b\d+ slides?\b|\bslides? \d|\b\d{1,2}:\d{2}\b|\b[Cc]arousel \d{3,}|[Mm]otion carousel|[Cc]arousel version of|\b(?:house|manrajtalks|nxtlvl)(?: look| version)\b/;
+/**
+ * A sentence that is a production note, not copy: Metricool scheduling, Drive/local paths, render specs, tracker codes.
+ * Only explicit labels and metadata shapes: a bare tool name ("pulling my Metricool numbers"), a workflow arrow
+ * ("Gmail trigger → Slack") or a slide reference ("the prompt is on slide 4") is copy and stays. Checked by `npm test`.
+ */
+export const INTERNAL =
+  /\bMetricool(?::| top| audio)|\bFound in Metricool|\bscheduled (?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b|\bDrive:|Drive >|My Drive\/|\b[A-Z]:[\\/]|\bSource(?: folder)?:|\bFolder:|\bFiles:|\bMaster:|\b\d{3,4}x\d{3,4}\b|\b(?:STACK|AGENT|CONNECT)-\d+\b|no-face|\bv\d+ ready\b|autoPublish|catalog 403|house look|\bVoice(?: clone)?:|\bBeats:|\bSave slide\b|\b\d+(?:\.\d+)? s (?:loops?|silent)\b|\b\d+(?:\.\d+)? s\)|, \d+(?:\.\d+)? s\b|\b(?:filmed )?reel row\b|\bnew row\b|\bKeyword:|Final design:|\bCTA:|Declared AI-made|\bScenes:|Masked type|\btwin found|\b[Cc]arousel \d{3,}|[Mm]otion (?:carousel|slides)\b|[Cc]arousel version of|\b(?:house|manrajtalks|nxtlvl)(?: look| version)\b|\bposted \d{1,2} [A-Z][a-z]{2} \d{1,2}:\d{2}\b/;
 
 /** Caption text as copy: drops production-note sentences, the "TikTok caption:" label, hashtags and the comment-keyword CTA. */
 export function cleanText(text: string): string {

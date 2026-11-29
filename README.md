@@ -16,6 +16,7 @@ Checks (the same steps `.github/workflows/ci.yml` runs on every push to `main` a
 ```bash
 npm run typecheck
 npm run lint
+npm test       # cleanText / cleanGuide checks in test/
 npm run build
 ```
 
@@ -54,7 +55,7 @@ Each note is one JSON file in `content/notes/<slug>.json` (type `Note` in `src/l
 - a real summary once production notes are stripped,
 - a cover image that exists under `public/`.
 
-Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/r`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them.
+Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/r`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them. It matches explicit labels and metadata only (`Metricool:`, `Drive:`, `G:/My Drive/`, `1080x1350`, `STACK-24`, ...), so copy that names a tool, a workflow arrow (`Gmail → Sheets`) or a slide (`the prompt is on slide 4`) stays; `test/clean-text.test.mjs` pins both sides. The build log names every posted note the gate holds back, with the reason (`[notes] ... posted but held back:`).
 
 ## Projects
 

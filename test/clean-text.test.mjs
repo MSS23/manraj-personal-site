@@ -1,0 +1,43 @@
+// cleanText is the build-time safety net behind the notes publish gate: it must strip production notes, never copy.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { cleanGuide, cleanText } from "../src/lib/note-types.ts";
+
+test("keeps workflow arrows, tool mentions and slide references", () => {
+  for (const copy of [
+    "Gmail trigger → AI extract → Google Sheets → Slack.",
+    "Schedule → pull the numbers → AI writes the summary → email to the team.",
+    "Claude does the boring parts: bulk script review, pulling my Metricool numbers into Notion, spotting which hooks perform.",
+    "487 average, 325 median, 32 followers (Metricool, 17 Aug to 4 Oct).",
+    "Tools: Notion https://www.notion.so · Claude https://claude.ai · Metricool https://metricool.com",
+    "The prompt is on slide 4.",
+    "Both prompts are on slides 1 and 6, save this for your next block.",
+    "It runs every morning at 7:00 and takes 30 s.",
+  ])
+    assert.equal(cleanText(copy), copy);
+});
+
+test("strips scheduling, Drive paths and render specs, keeps the copy around them", () => {
+  const cases = [
+    ["Metricool: scheduled Fri 13 Nov 11:00 IG + TikTok", ""],
+    ["Found in Metricool, was not in the calendar.", ""],
+    ["IG booked without a sound (Metricool audio catalog returned 403): add a trending sound by hand.", ""],
+    ["Drive: G:/My Drive/06 Content Creation/ManrajTalks/Carousels/1405-ai-in-any-process/", ""],
+    ["Master: Drive > Reels for CapCut > ai-and-football > reel.mp4", ""],
+    ["Motion slides (7 x 8 s loops, 1080x1350):", ""],
+    ["Silent motion reel, 38 s, 6 scenes.", ""],
+    ["Carousel 88 (STACK-26), 7 slides, house look.", ""],
+    ["v2 ready 2026-10-10 22:26 ·", ""],
+    ["Stop re-prompting. Metricool: scheduled Mon 9 Nov 18:00 IG + TikTok", "Stop re-prompting."],
+    ["TikTok caption: AI sorted my inbox. #ai #automation", "AI sorted my inbox."],
+    ["Invoices file themselves now. Comment INVOICE and I'll send the workflow.", "Invoices file themselves now."],
+  ];
+  for (const [input, want] of cases) assert.equal(cleanText(input), want, input);
+});
+
+test("cleanGuide drops production lines only", () => {
+  assert.deepEqual(
+    cleanGuide(["1. Connect Gmail → Sheets.", "Best time: Fri 11:00 (Metricool)", "2. Schedule with Metricool.", "Skipped: voice", "---"]),
+    ["1. Connect Gmail → Sheets.", "2. Schedule with Metricool."],
+  );
+});
