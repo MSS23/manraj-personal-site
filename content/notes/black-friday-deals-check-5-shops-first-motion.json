@@ -28,7 +28,7 @@
   },
   "slides": [],
   "cover": "/notes/black-friday-deals-check-5-shops-first-motion/cover.jpg",
-  "views": null,
+  "views": 600,
   "guide": [
     "1. Pick the exact product and copy its link from Amazon or another shop. For a Nintendo Switch 2 the card must be microSD Express.\n2. Open an AI agent that can browse the web, such as Muse, Instinct or Grok Bot (what each can do depends on your country and plan).\n3. Say what you need in one line, for example \"I need a microSD Express card for my Switch 2\", and paste the link.\n4. Paste the prompt below and let it search.\n5. Open the top results yourself and check the exact model, seller, delivery cost and returns.\nWatch out: some shops block agents, so give the product name as well as the link, and only let an agent pay if you trust the service, set a spending limit and make it ask before every purchase.",
     "## Prompt to build your own\n```\nFind the best possible deal for this product: <product link>.\nProduct name and exact model: <name>. I am in <country> and my budget is <amount>.\nSearch the web and compare at least 5 trusted shops. Match the exact model, not a lookalike.\nReturn a table with: shop, price, delivery cost, delivery date, returns policy and link.\nCompare each price with the usual price where you can find it, and flag discounts that look fake.\nSay which one you would pick and why. Do not sign in, add to basket or buy anything unless I say so.\n```"

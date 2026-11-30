@@ -30,7 +30,7 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agent-39-failures-all-39-finished-motion/cover.jpg",
-  "views": 655,
+  "views": 666,
   "guide": [
     "1. Start every headless Claude Code run with your own session ID, ask for JSON output, and record the start time: claude -p \"<task>\" --session-id <new uuid> --output-format json",
     "1. When a run exits with an error or returns nothing, open that session's transcript before you retry. Claude Code keeps one JSONL file per session.",
