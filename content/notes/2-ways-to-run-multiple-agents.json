@@ -1,0 +1,42 @@
+{
+  "slug": "2-ways-to-run-multiple-agents",
+  "title": "2 ways to run multiple agents",
+  "kind": "reel",
+  "date": "2026-12-01",
+  "series": "Agent Notes",
+  "episode": null,
+  "pillar": "Claude & skills",
+  "hook": "A lot of people ask me how do I get to run like a multi-agent system, or how do I run multiple agents? (On screen: 2 ways to run multiple agents)",
+  "keyword": "PARALLEL",
+  "summary": "Run multiple agents without the confusion: there are 2 simple ways.\nOpen 6 terminals with a Claude Code session in each for 6 agents in parallel, or ask in your prompt: \"please use a swarm of agents when performing this task\". A tool that supports sub-agents will spin them up.",
+  "body": [
+    "Run multiple agents without the confusion: there are 2 simple ways.\nOpen 6 terminals with a Claude Code session in each for 6 agents in parallel, or ask in your prompt: \"please use a swarm of agents when performing this task\". A tool that supports sub-agents will spin them up.",
+    "1. Split your task into parts\n2. Give each terminal one part, or add the swarm line\n3. Check the combined result",
+    "Save this for your next big task.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai @openai\nComment PARALLEL for the prompt. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiagents",
+    "claudecode",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgXQYXMBET_/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7713918187342957846"
+  },
+  "slides": [],
+  "cover": "/notes/2-ways-to-run-multiple-agents/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.",
+    "1. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each.",
+    "1. Give each session one clear job in its first message, and keep them on different files so they do not overwrite each other.",
+    "1. Way two: in a single chat with Claude, ChatGPT or another LLM, add this line to your prompt: \"Please use a swarm of agents when performing this task.\"",
+    "1. Say what each part is and what you want back, so the sub-agents know when they are done. If your tool has no sub-agents it will answer as one, so use separate terminals instead.",
+    "1. Read the combined result yourself before you use it, and ask for a summary of what each agent did.",
+    "1. Watch out: parallel agents editing the same file is the usual way this goes wrong. Split the work by file or by folder.",
+    "## Prompt to build your own",
+    "```\nPlease use a swarm of agents when performing this task.\nThe task: <what you want done>.\nSplit it into <3 to 6> independent parts, one sub-agent per part:\n- <part 1: e.g. research the options>\n- <part 2: e.g. write the code or draft>\n- <part 3: e.g. check and test the result>\nRules: each sub-agent works only on its own part and its own files; none of them deletes or overwrites another's work.\nWhen every part is finished, combine the results into one answer, list what each sub-agent did, and flag anything that conflicts or that you are unsure about.\n```"
+  ],
+  "guideUrl": null
+}
