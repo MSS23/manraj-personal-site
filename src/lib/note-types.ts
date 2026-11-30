@@ -103,6 +103,44 @@ export function cleanGuide(lines: string[]): string[] {
 /** A title written for people, not a file slug like "1460-docs-every-commit-house" or a "(no caption)" placeholder. */
 export const isHumanTitle = (t: string) => /[A-Z ]/.test(t) && !/^\d+-|^\(no caption/i.test(t.trim());
 
+/** Why a cleaned note stays a draft, or null when it publishes. `coverExists` is whether the cover file is on disk under public/. */
+export function draftReason(
+  n: Pick<Note, "title" | "summary" | "cover" | "links">,
+  coverExists: boolean,
+): string | null {
+  if (!Object.values(n.links).some(Boolean)) return "no post link";
+  if (!isHumanTitle(n.title)) return `slug or placeholder title "${n.title}"`;
+  if (!n.summary) return "no summary (blank, or only production notes)";
+  if (n.summary === n.title) return "summary is the title";
+  if (!n.cover?.startsWith("/") || !coverExists) return `no cover file (${n.cover ?? "none"})`;
+  return null;
+}
+
+/** Whole minutes to read the title, hook, body and guide; always at least 1. */
+export function readingTimeMinutes(note: Pick<Note, "title" | "hook" | "summary" | "body" | "guide">): number {
+  const text = [note.title, note.hook, note.summary, ...(note.body ?? []), ...(note.guide ?? [])].filter(Boolean).join(" ");
+  const words = text.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+/** Related notes: same series first, then shared pillar or tags, then newest. */
+export function getRelatedNotes(
+  note: Pick<Note, "slug" | "series" | "pillar" | "kind" | "tags" | "date">,
+  notes: Note[],
+  limit = 3,
+): Note[] {
+  const others = notes.filter((n) => n.slug !== note.slug);
+  const tagSet = new Set(note.tags);
+  const scored = others.map((n) => {
+    let score = 0;
+    if (note.pillar && n.pillar === note.pillar) score += 2;
+    for (const t of n.tags) if (tagSet.has(t)) score += 1;
+    return { n, score, sameSeries: Number(Boolean(note.series && n.series === note.series)) };
+  });
+  scored.sort((a, b) => b.sameSeries - a.sameSeries || b.score - a.score || b.n.date.localeCompare(a.n.date) || b.n.slug.localeCompare(a.n.slug));
+  return scored.slice(0, Math.max(0, limit)).map(({ n }) => n);
+}
+
 /** "VIDEO EDIT" -> "video-edit": the /r/<keyword> short link the comment-keyword DM sends. */
 export const keywordSlug = (k: string) => (k.toLowerCase().match(/[a-z0-9]+/g) ?? []).join("-");
 

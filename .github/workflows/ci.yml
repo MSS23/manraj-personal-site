@@ -3,19 +3,42 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
   pull_request:
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scope
+        id: scope
+        env:
+          CI_BEFORE: ${{ github.event.before }}
+        run: bash scripts/ci-scope.sh
       - uses: actions/setup-node@v4
+        if: steps.scope.outputs.full == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.scope.outputs.full == 'true'
       - run: npm run typecheck
+        if: steps.scope.outputs.full == 'true'
       - run: npm run lint
+        if: steps.scope.outputs.full == 'true'
       - run: npm test
+        if: steps.scope.outputs.full == 'true'
       - run: npm run build
+        if: steps.scope.outputs.full == 'true'

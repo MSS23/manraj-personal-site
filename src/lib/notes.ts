@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { cleanGuide, cleanText, isHumanTitle, keywordSlug, type Note } from "@/lib/note-types";
+import { cleanGuide, cleanText, draftReason, keywordSlug, type Note } from "@/lib/note-types";
 import { WORST_NOTES } from "@/data/notes-worst";
 
 export * from "@/lib/note-types";
@@ -8,16 +8,6 @@ export * from "@/lib/note-types";
 const DIR = path.join(process.cwd(), "content", "notes");
 
 let cache: Note[] | null = null;
-
-/** Why a cleaned note stays a draft, or null when it publishes. */
-function draftReason(n: Note): string | null {
-  if (!Object.values(n.links).some(Boolean)) return "no post link";
-  if (!isHumanTitle(n.title)) return `slug or placeholder title "${n.title}"`;
-  if (!n.summary) return "no summary (blank, or only production notes)";
-  if (n.summary === n.title) return "summary is the title";
-  if (!n.cover?.startsWith("/") || !fs.existsSync(path.join(process.cwd(), "public", n.cover))) return `no cover file (${n.cover ?? "none"})`;
-  return null;
-}
 
 /** Every note, newest first. Read once per build from content/notes/*.json. */
 export function getNotes(): Note[] {
@@ -32,7 +22,8 @@ export function getNotes(): Note[] {
     .map((n) => ({ ...n, summary: cleanText(n.summary ?? ""), body: (n.body ?? []).map(cleanText).filter(Boolean), guide: n.guide && cleanGuide(n.guide) }))
     // publish gate: posted somewhere, a human title, a real summary and a cover file on disk; anything else stays a draft
     .filter((n) => {
-      const reason = draftReason(n);
+      const coverExists = Boolean(n.cover?.startsWith("/") && fs.existsSync(path.join(process.cwd(), "public", n.cover)));
+      const reason = draftReason(n, coverExists);
       if (reason) (Object.values(n.links).some(Boolean) ? held : unposted).push(`${n.slug}: ${reason}`);
       return !reason;
     })

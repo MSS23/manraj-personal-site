@@ -11,14 +11,13 @@ npm ci
 npm run dev        # http://localhost:3000
 ```
 
-Checks (the same steps `.github/workflows/ci.yml` runs on every push to `main` and every PR, on Node 22):
+Checks (the same steps `.github/workflows/ci.yml` runs on Node 22, except markdown/docs-only changes and notes-only pushes to `main`):
 
 ```bash
-npm run typecheck
-npm run lint
-npm test       # cleanText / cleanGuide checks in test/
-npm run build
+npm run ci:local   # typecheck, lint, test, build
 ```
+
+`npm test` covers `cleanText` / `cleanGuide` and the publish gate. Agents should follow `AGENTS.md` for branching, review and promotion.
 
 Vercel skips a build only when nothing outside `docs/` and `*.md` changed since the last successful deploy (`VERCEL_GIT_PREVIOUS_SHA`). If that SHA is empty or not in the clone, or the diff fails, it builds. See `ignoreCommand` in `vercel.json`. Test it with `sh scripts/test-vercel-ignore.sh`.
 

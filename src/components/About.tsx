@@ -54,6 +54,10 @@ export function About() {
                       Substack
                     </a>{" "}
                     and post the shorter ones on{" "}
+                    <a href="https://www.instagram.com/manrajtalks/" target="_blank" rel="noopener noreferrer">
+                      Instagram
+                    </a>{" "}
+                    and{" "}
                     <a href="https://www.tiktok.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
                       TikTok as @manrajtalks
                     </a>
@@ -106,7 +110,7 @@ export function About() {
             </div>
             <div>
               <dt>Short-form</dt>
-              <dd>TikTok, @manrajtalks</dd>
+              <dd>Instagram and TikTok, @manrajtalks</dd>
             </div>
             <div>
               <dt>Podcast</dt>
