@@ -1,0 +1,41 @@
+{
+  "slug": "claude-code-agents-six-at-once-no-framework-motion",
+  "title": "Claude Code agents: six at once, no framework",
+  "kind": "motion",
+  "date": "2026-11-30",
+  "series": "Agent Notes",
+  "episode": null,
+  "pillar": "Claude & skills",
+  "hook": "Six Claude Code agents need no framework.",
+  "keyword": "PARALLEL",
+  "summary": "Claude Code agents in parallel: decide who owns which file first.",
+  "body": [
+    "Claude Code agents in parallel: decide who owns which file first.",
+    "Six terminal windows, one session in each, gives you six workers at the same time. The setup that matters is the boundary: one job and one set of files per session.",
+    "1. Cut the job into pieces that don't wait on each other\n2. Give every piece a terminal and a Claude Code session\n3. Fence off the files each session may touch\n4. Short on windows? Ask your prompt for a swarm of agents\n5. Check the merged work and ask who changed what",
+    "Heads up: a tool without sub-agents answers as a single agent, so stick to separate terminals there. Save this for your next big job.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai",
+    "Comment PARALLEL and I'll send you the swarm prompt, file rules included. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiagents",
+    "claudecode",
+    "subagents",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgYA8sjywbb/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7714027125560462614"
+  },
+  "slides": [],
+  "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.\n2. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each by typing claude.\n3. Give each session one clear job in its first message, and keep them on different files so they do not overwrite each other.\n4. Way two: in a single chat with Claude, ChatGPT or another LLM, add this line to your prompt: \"Please use a swarm of agents when performing this task.\"\n5. Say what each part is and what you want back, so the sub-agents know when they are done. If your tool has no sub-agents it will answer as one, so use separate terminals instead.\n6. Read the combined result yourself before you use it, and ask for a summary of what each agent did.",
+    "Watch out: parallel agents editing the same file is the usual way this goes wrong. Split the work by file or by folder.",
+    "## Prompt to build your own",
+    "```\nPlease use a swarm of agents when performing this task.\nThe task: <what you want done>.\nSplit it into <3 to 6> independent parts, one sub-agent per part:\n- <part 1: e.g. research the options>\n- <part 2: e.g. write the code or draft>\n- <part 3: e.g. check and test the result>\nRules: each sub-agent works only on its own part and its own files; none of them deletes or overwrites another's work.\nWhen every part is finished, combine the results into one answer, list what each sub-agent did, and flag anything that conflicts or that you are unsure about.\n```"
+  ],
+  "guideUrl": null
+}

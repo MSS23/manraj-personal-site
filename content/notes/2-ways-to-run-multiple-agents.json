@@ -38,5 +38,5 @@
     "## Prompt to build your own",
     "```\nPlease use a swarm of agents when performing this task.\nThe task: <what you want done>.\nSplit it into <3 to 6> independent parts, one sub-agent per part:\n- <part 1: e.g. research the options>\n- <part 2: e.g. write the code or draft>\n- <part 3: e.g. check and test the result>\nRules: each sub-agent works only on its own part and its own files; none of them deletes or overwrites another's work.\nWhen every part is finished, combine the results into one answer, list what each sub-agent did, and flag anything that conflicts or that you are unsure about.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e48104a8f9d443dad59f17"
 }
