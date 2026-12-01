@@ -40,5 +40,5 @@
     "## Prompt to build your own",
     "```\nHelp me build a small AI agent that answers one question: <the question, e.g. tomorrow's weather in my city>.\nTools I have: <Claude Code or ChatGPT / Codex>, <programming language or \"no code\">, <weather service or other data source>.\nThe agent should take my plain-language input, work out today's date, decide which connection to call, fetch the data and reply in <two short sentences>, naming the source it used.\nConstraints: read-only access, no secrets written into the code, say \"I could not find it\" instead of guessing, and ask me before any action that changes something.\nReturn the files or setup steps, how to add the connection, and three test questions I can run.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481f7a30fe967ae9388dc"
 }

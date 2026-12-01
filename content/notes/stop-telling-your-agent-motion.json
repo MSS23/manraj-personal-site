@@ -1,0 +1,37 @@
+{
+  "slug": "stop-telling-your-agent-motion",
+  "title": "Stop telling your AI agent where to look.",
+  "kind": "motion",
+  "date": "2026-12-01",
+  "series": "Agent Notes",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "Stop telling your AI agent where to look.",
+  "keyword": "WEATHER",
+  "summary": "Stop telling your AI agent where to look.\nStill wondering what is an AI agent? Put one question to it about tomorrow's weather. It pins down the day, picks the connection, fetches the forecast and reports back: 4 steps you never had to type.",
+  "body": [
+    "Stop telling your AI agent where to look.\nStill wondering what is an AI agent? Put one question to it about tomorrow's weather. It pins down the day, picks the connection, fetches the forecast and reports back: 4 steps you never had to type.",
+    "Your part is 2 things: the job, and the connection it can use.",
+    "Save this for your next set of instructions. Which bit of AI agent advice would you call out? Tell me below.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.",
+    "Comment WEATHER and I'll send you the step-by-step guide. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiagents",
+    "aiautomation",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgallHnR9LK/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7714399455084170518"
+  },
+  "slides": [],
+  "cover": "/notes/stop-telling-your-agent-motion/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Write the job in one sentence, including what a good answer looks like: \"Tell me tomorrow's forecast for <your city> in two lines.\"\n2. Open an AI tool that can search the web or use connected apps, such as Claude or ChatGPT.\n3. Give it the connection: turn on web search, or connect a weather service you trust.\n4. Leave the route out. Do not tell it which site to open or which step comes first.\n5. Ask the question plainly: \"What's the weather tomorrow?\"\n6. Check which day it used and which source it names. Open that source and compare.\n7. If it guessed, reply: \"Use your connection, check today's date, then answer again with the source.\"\nWatch out: start with read-only connections, and approve anything that sends, buys or deletes yourself.",
+    "## Prompt to build your own\n```\nHelp me set up a small AI agent with one job: <the question it should answer>. The AI tool I use: <Claude Code or ChatGPT / Codex>. The connection it can have: <web search, weather service or another read-only source>. Write the instruction around the job and the answer format, and leave the agent to choose its own steps. It must work out today's date first, name the source it used, and say it could not find the answer instead of guessing. Ask for my approval before any action that changes something. Return the setup steps, the instruction text and three test questions with what a correct answer looks like.\n```"
+  ],
+  "guideUrl": null
+}
