@@ -30,7 +30,7 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
-  "views": null,
+  "views": 671,
   "guide": [
     "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.\n2. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each by typing claude.\n3. Give each session one clear job in its first message, and keep them on different files so they do not overwrite each other.\n4. Way two: in a single chat with Claude, ChatGPT or another LLM, add this line to your prompt: \"Please use a swarm of agents when performing this task.\"\n5. Say what each part is and what you want back, so the sub-agents know when they are done. If your tool has no sub-agents it will answer as one, so use separate terminals instead.\n6. Read the combined result yourself before you use it, and ask for a summary of what each agent did.",
     "Watch out: parallel agents editing the same file is the usual way this goes wrong. Split the work by file or by folder.",
