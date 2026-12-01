@@ -10,7 +10,7 @@ import { NoteCard } from "@/components/NoteCard";
 import { SlideDeck } from "@/components/SlideDeck";
 import { SubstackForm } from "@/components/SubstackForm";
 import { TikTokEmbed } from "@/components/TikTokEmbed";
-import { formatDate, getNote, getNotes, isVideo, KIND_LABEL, reelEmbed } from "@/lib/notes";
+import { formatDate, getNote, getNotes, getRelatedNotes, isVideo, KIND_LABEL, readingTimeMinutes, reelEmbed } from "@/lib/notes";
 import { RESOURCES_URL, stripCta } from "@/lib/note-types";
 
 type Params = { slug: string };
@@ -24,12 +24,20 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!note) return {};
   const url = `https://www.manrajssidhu.com/notes/${note.slug}`;
   const description = stripCta(note.summary) || note.hook || note.title;
-  const image = note.cover ? `https://www.manrajssidhu.com${note.cover}` : "https://www.manrajssidhu.com/assets/og-image.png";
+  // Request-time 1200x630 card (not built for every note) so share previews stay landscape without lengthening Vercel builds.
+  const image = `https://www.manrajssidhu.com/og/note/${note.slug}`;
   return {
     title: `${note.title} · Manraj Sidhu`,
     description,
     alternates: { canonical: url },
-    openGraph: { title: note.title, description, url, type: "article", images: [{ url: image }] },
+    openGraph: {
+      title: note.title,
+      description,
+      url,
+      type: "article",
+      publishedTime: note.date,
+      images: [{ url: image, width: 1200, height: 630, alt: note.title }],
+    },
     twitter: { card: "summary_large_image", title: note.title, description, images: [image] },
   };
 }
@@ -91,7 +99,24 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
   const note = notes[idx];
   const newer = notes[idx - 1];
   const older = notes[idx + 1];
-  const related = notes.filter((n) => n.slug !== note.slug && n.series && n.series === note.series).slice(0, 3);
+  const related = getRelatedNotes(note, notes, 3);
+  const minutes = readingTimeMinutes(note);
+  const url = `https://www.manrajssidhu.com/notes/${note.slug}`;
+  const description = stripCta(note.summary) || note.hook || note.title;
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: note.title,
+    description,
+    datePublished: note.date,
+    url,
+    mainEntityOfPage: url,
+    image: note.cover ? `https://www.manrajssidhu.com${note.cover}` : "https://www.manrajssidhu.com/assets/og-image.png",
+    author: { "@type": "Person", name: "Manraj Sidhu", url: "https://www.manrajssidhu.com" },
+    publisher: { "@type": "Person", name: "Manraj Sidhu", url: "https://www.manrajssidhu.com" },
+  };
+  const relatedHeading =
+    note.series && related.length > 0 && related.every((n) => n.series === note.series) ? `More from ${note.series}` : "Related notes";
   const video = isVideo(note.kind);
   const em = video ? reelEmbed(note.links) : undefined;
   const live = PLATFORMS.filter((p) => note.links[p.key]);
@@ -104,6 +129,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
       <Masthead />
       <main id="main" className="note-page">
         <article className="container note">
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd).replace(/</g, "\\u003c") }} />
           <nav className="note-crumbs" aria-label="Breadcrumb">
             <Link href="/notes">All notes</Link>
           </nav>
@@ -123,6 +149,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
               <h1 className="note-title">{note.title}</h1>
               <p className="note-meta">
                 <time dateTime={note.date}>{formatDate(note.date)}</time>
+                <span>{minutes} min read</span>
                 <span>
                   {KIND_LABEL[note.kind]}
                   {note.series ? `, ${note.series}${note.episode ? ` ${note.episode}` : ""}` : ""}
@@ -222,8 +249,8 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
           </nav>
 
           {related.length > 0 && (
-            <section className="note-related" aria-label={`More from ${note.series}`}>
-              <h2>More from {note.series}</h2>
+            <section className="note-related" aria-label={relatedHeading}>
+              <h2>{relatedHeading}</h2>
               <div className="notes-grid">
                 {related.map((n) => (
                   <NoteCard key={n.slug} note={n} />

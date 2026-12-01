@@ -25,11 +25,6 @@ export function Colophon() {
             </a>
           </li>
           <li>
-            <a href="https://x.com/manrajtalks" target="_blank" rel="noopener noreferrer">
-              X
-            </a>
-          </li>
-          <li>
             <a href="https://www.instagram.com/manrajtalks/" target="_blank" rel="noopener noreferrer">
               Instagram
             </a>

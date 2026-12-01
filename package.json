@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --no-warnings --test test/*.test.mjs"
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.mjs",
+    "ci:local": "npm run typecheck && npm run lint && npm test && npm run build"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
