@@ -1,0 +1,33 @@
+{
+  "slug": "recompile-games-with-ai-how-would-you-use-it",
+  "title": "Recompile games with AI: how would you use it?",
+  "kind": "reel",
+  "date": "2026-12-03",
+  "series": null,
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "If you could use AI in one way, what does that look like?",
+  "keyword": "GAMES",
+  "summary": "Metricool: scheduled 2026-12-03 11:00 IG + TikTok · v4 ready 2026-11-28 12:32 ·",
+  "body": [
+    "Metricool: scheduled 2026-12-03 11:00 IG + TikTok · v4 ready 2026-11-28 12:32 ·"
+  ],
+  "tags": [],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgcZ7IEhSCg/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7714660854372912406"
+  },
+  "slides": [],
+  "cover": "/notes/recompile-games-with-ai-how-would-you-use-it/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Learn the term: recompiling (static recompilation) turns a game's original machine code into readable code, usually C, that is built to run natively on a new device instead of being emulated.",
+    "1. See a finished example: search GitHub for N64Recomp and the projects built on it, such as Zelda64Recomp.",
+    "1. Use only games you own: these projects never ship the game, you supply your own copy.",
+    "1. Paste a small piece of disassembly into Claude or ChatGPT and ask: \"Explain what this function does and rewrite it as readable C.\"",
+    "1. Ask the AI to name and comment each function as you go, so the code starts to describe what the game does and how it plays out.",
+    "1. Build it for the new device (PC, phone or handheld) and play it side by side with the original to catch differences.",
+    "1. Watch out: AI often guesses wrong on low-level code, so test every change by running the game, and respect the game's copyright."
+  ],
+  "guideUrl": null
+}
