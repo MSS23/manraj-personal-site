@@ -26,7 +26,7 @@
   },
   "slides": [],
   "cover": "/notes/2-ways-to-run-multiple-agents/cover.jpg",
-  "views": 718,
+  "views": 725,
   "guide": [
     "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.",
     "1. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each.",

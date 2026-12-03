@@ -27,7 +27,7 @@
   },
   "slides": [],
   "cover": "/notes/what-is-an-ai-agent-a-simple-weather-example/cover.jpg",
-  "views": null,
+  "views": 680,
   "guide": [
     "1. Pick one small job with a clear answer, like the reel's example: \"What's the weather tomorrow in my city?\"",
     "1. Open an AI tool that can use web search or connected apps, such as Claude, ChatGPT or Gemini.",
