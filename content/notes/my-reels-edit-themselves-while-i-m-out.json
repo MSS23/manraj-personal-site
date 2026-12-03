@@ -12,7 +12,8 @@
   "body": [
     "AI video editing from my phone: a Hermes bot on Telegram + a Claude skill.",
     "I heard about Hermes ages ago and had no idea how to use it. So I got Claude in the terminal to build me a Hermes bot, and now it lives on my Telegram.",
-    "How it works:\n1. I upload my raw clips to Google Drive\n2. Hermes picks them up and runs my Claude video-editing skill (my PC just needs to be on)\n3. Telegram pings me with status updates: how long it'll take and how many videos are processing (it does 3 at the same time)\n4. Don't like the edit? I text back and it restyles it in real time"
+    "How it works:\n1. I upload my raw clips to Google Drive\n2. Hermes picks them up and runs my Claude video-editing skill (my PC just needs to be on)\n3. Telegram pings me with status updates: how long it'll take and how many videos are processing (it does 3 at the same time)\n4. Don't like the edit? I text back and it restyles it in real time",
+    "Comment HERMES and I'll show you exactly what I built."
   ],
   "tags": [],
   "links": {

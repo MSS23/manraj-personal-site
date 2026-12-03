@@ -8,10 +8,8 @@
   "pillar": "Building in public",
   "hook": "Stop testing more to know when your app breaks.",
   "keyword": "SENTRY",
-  "summary": "1. Stop testing harder. / Tests can't see what your users see.\n2. Tested isn't monitored. (Test it, Ship it, It breaks) - Spring stack\n3. Who's watching it live? (focus on 'Nothing') - Glass focus\n4. I paused my site. Sentry caught it. - uptime bars + alert pill\n5. The globe broke. Sentry flagged it. - Card to workspace\n6. Set it up in one sitting. (wizard command + 5 steps) - Search to results\n7.",
-  "body": [
-    "1. Stop testing harder. / Tests can't see what your users see.\n2. Tested isn't monitored. (Test it, Ship it, It breaks) - Spring stack\n3. Who's watching it live? (focus on 'Nothing') - Glass focus\n4. I paused my site. Sentry caught it. - uptime bars + alert pill\n5. The globe broke. Sentry flagged it. - Card to workspace\n6. Set it up in one sitting. (wizard command + 5 steps) - Search to results\n7."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7702074474379660566",
@@ -39,7 +37,7 @@
     "1. Check that errors from the live site appear as issues in Sentry's workspace.",
     "Watch out: passing tests don't mean the app is monitored. Tests can't see what your users see, so don't treat more testing as a replacement for watching the live app.",
     "## Prompt to build your own",
-    "```\nYou are helping me add error and uptime monitoring to my live web app using Sentry. My app is built with <framework, for example Next.js> and hosted on <hosting provider, for example Vercel>. I use <Claude Code or Codex> and can run commands in my project folder.\nPlease do the following:\n1. Explain how to create a Sentry project for <framework> and where to find the DSN.\n2. Give me the exact command for Sentry's setup wizard and tell me which files it will change.\n3. Show where to set the DSN as an environment variable on <hosting provider>, and make sure no secret is committed to my repository.\n4. Add a small test route or button that throws a deliberate error, so I can confirm Sentry receives it.\n5. Explain how to set up uptime monitoring for <my live URL> and how to send alerts to <email or Slack>.\n6. Give me a short checklist to test it end to end, including pausing the site to check the uptime alert fires.\nKeep changes minimal, explain each step in plain English, and finish by listing every file you changed.\n```"
+    "```\nYou are helping me set up Sentry monitoring for my live app, so I find out when it breaks instead of relying only on tests. My app is <describe app: framework, language>. It is hosted on <hosting, e.g. Vercel> and its public address is <site URL>. I have a Sentry account and I use <ChatGPT/Codex or Claude Code> to edit my code.\nPlease:\n1. Tell me the exact command to run Sentry's setup wizard for my framework, and what each step it asks for means.\n2. Show any code or config changes the wizard makes, and explain them in plain English.\n3. Explain how to add a Sentry uptime monitor for my site, with an alert sent to <email or channel>.\n4. Give me a safe way to test the alert, such as pausing my site briefly, and how to confirm Sentry reported it.\n5. Explain how to cause a harmless error in my app and find it as an issue in Sentry.\nConstraints: do not commit secrets or the DSN to a public repository, use environment variables, and keep every step small enough to finish in one sitting. Return a numbered checklist I can follow, with the commands in code blocks.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481369827fbd77e443a77"
 }

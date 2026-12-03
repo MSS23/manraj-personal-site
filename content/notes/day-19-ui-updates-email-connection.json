@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "TRAVEL APP",
-  "summary": "Day 19: lots of UI updates and email connection sorted!",
+  "summary": "TikTok caption: Day 19: lots of UI updates and email connection sorted!  #app #southasian #traveltok #brown #ai",
   "body": [
-    "Day 19: lots of UI updates and email connection sorted!",
+    "TikTok caption: Day 19: lots of UI updates and email connection sorted!  #app #southasian #traveltok #brown #ai",
     "Transcript (auto, from the TikTok video): Day 19 of building the biggest and best travel social media app in the world We just cleaned up some of the UI and some of the like toggle and the bars at the bottom They just needed a bit of cleaning I did a bit of that work on the UI today and a lot of Feedbacks come through a lot of people like the wrapped feature a lot of bugs have also been discovered by some friend Thank you and shout out to those people who have been testing the application We have the Google integration working for the application so you can now log in with a Gmail account as well A lot of progress being made in today's by day 19 and a lot of updates being pushed The next steps are really to continue to build this out And I think the features wise where I'm happy with them and they just need to be implemented into iOS and Android Stay tuned to talk about more of the child and tribulation that come with mobile development"
   ],
   "tags": [],
@@ -38,7 +38,7 @@
     "1. Decide when the features are settled, then plan the move to iOS and Android.",
     "Watch out: mobile development brings its own difficulties, so get the features right first and expect the iOS and Android versions to need extra work.",
     "## Prompt to build your own",
-    "```\nYou are my senior mobile developer. Help me build a first version of <app idea in one sentence> for <target users>. I am a beginner and use <ChatGPT/Codex or Claude Code>. Start by proposing a short feature list and the screens needed, then wait for my approval. After that, build the app one screen at a time using <React Native with Expo, or another framework I name>. Add sign-in with Google using <Supabase or Firebase> as the back end, and explain each Google Cloud Console step I must do by hand. Keep the interface simple, with a bottom navigation bar and clear toggles. After each change, tell me exactly how to run it and what I should see. Do not store any keys in the code; use environment variables and tell me where to put them. Finish by giving me a checklist for sending the app to <5 friends> for testing on iOS and Android, and a template for collecting their bug reports.\n```"
+    "```\nYou are helping me build a social media app for <topic, e.g. travel>. I am working on it in public and posting daily progress. I use <ChatGPT/Codex or Claude Code> and my app is built with <framework or stack>.\nDo three things:\n1. Review the interface code for <screen names, e.g. settings, bottom navigation bar> and suggest small clean-ups to toggles and bars so they look consistent. Show the exact changes.\n2. Add Google sign-in so a user can log in with a Gmail account. Explain each step I need to do in the Google developer console and in my app, and tell me how to test it with a real account.\n3. Write a short feedback form and a bug-report template I can send to <number> friends who are testing the app, then explain how to sort their replies into bugs and liked features.\nConstraints: keep changes small, do not add new libraries unless necessary, and never put secrets in the code. Return the code changes, the setup steps in order, and a short checklist for testing.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ed8eb4de0f113d6784"
 }

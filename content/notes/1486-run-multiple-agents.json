@@ -18,6 +18,24 @@
   "slides": [],
   "cover": null,
   "views": null,
-  "guide": null,
+  "guide": [
+    "This page gives you a way to run several AI agents at the same time, so one job is split into parts that work in parallel.",
+    "## The setup",
+    "- One task list: a plain written list of small, separate jobs, each with a clear finish line.",
+    "- One agent per job: each job goes to its own session of Claude Code, Codex or an open-source agent framework.",
+    "- Separate working areas: each agent works in its own copy of the project, so no two agents edit the same file.",
+    "- A checker: you, or one more agent, reads each result before anything is merged.",
+    "- A merge step: the approved results are combined into one final piece of work.",
+    "## How to set it up",
+    "1. Write the goal in one paragraph, then split it into jobs that do not depend on each other.",
+    "1. Give every job its own copy of the project, for example a separate git worktree or branch.",
+    "1. Start one Claude Code or Codex session per job, and paste in only that job's instructions.",
+    "1. Tell each agent what \"done\" looks like, such as a test passing or a file produced.",
+    "1. Let the agents run, and check each result on its own rather than all at once.",
+    "1. Merge the approved results one at a time, and run your checks after each merge.",
+    "Watch out: do not let two agents touch the same file or the same job, because their changes will clash and you will spend longer untangling them than you saved.",
+    "## Prompt to build your own",
+    "```\nYou are my project lead. I want to run several AI agents in parallel on one goal.\nGoal: <describe the outcome you want>.\nTools I have: <for example Claude Code or Codex, git, a terminal>.\nWhere the work lives: <project or folder type, no private details>.\nDo this:\n1. Split the goal into <number> independent jobs that can run at the same time without touching the same files.\n2. For each job, write a short brief for one agent: what to do, which files it may change, and a clear finish line I can check.\n3. Tell me how to give each agent its own copy of the project, for example a separate git worktree, and the exact commands to set that up.\n4. Write a review checklist I can use on each result before merging.\n5. Give me the order to merge the results, and one check to run after each merge.\nConstraints: keep it simple, use only the tools I listed, and flag any job that depends on another so we can run it afterwards.\nReturn: the job list, the briefs, the setup commands, the checklist and the merge order, in that order.\n```"
+  ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813e9a57fa8b489e49bd"
 }

@@ -18,6 +18,25 @@
   "slides": [],
   "cover": null,
   "views": null,
-  "guide": null,
+  "guide": [
+    "This page gives you the step-by-step guide to what an AI agent is, using one everyday weather example: how it takes your input, decides where to get the answer, and comes back with it.",
+    "## The three stages of an AI agent",
+    "- An AI agent is an AI tool that takes your input, then takes actions off the back of it. The input can be a prompt or a description you have given it.",
+    "- Stage 1, you give it an input: for example, you ask for the weather today.",
+    "- Stage 2, it decides where to get the information: the agent knows what today is and the date, and it has a connection to a weather app or weather API.",
+    "- Stage 3, it goes to the API, comes back and answers: it grabs the information through that connection and gives you the answer.",
+    "- Going to the API and coming back is done agentically. You have given the agent the freedom to think about and work out where to get the information, and to fetch it itself. All you asked for was the weather.",
+    "## How to set it up",
+    "1. Pick an agent tool you can use, such as ChatGPT (Codex), Claude Code or an open-source agent framework.",
+    "1. Choose a public weather API and get its access key.",
+    "1. Connect the weather API to the agent as a tool, so the agent can call it.",
+    "1. Make sure the agent knows today's date, so it can work out what \"today\" or \"tomorrow\" means.",
+    "1. Give the agent a plain-language input, such as \"What is the weather today in <your city>?\".",
+    "1. Let the agent decide for itself to call the weather API, rather than you fetching the data by hand.",
+    "1. Check that the agent comes back with the API's answer and states it in plain words.",
+    "Watch out: an agent only acts through the connections you give it, so without a connected weather API it can only guess at the weather rather than fetch it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a simple AI agent that answers weather questions by calling a weather API itself.\nWhat to build: an agent that takes a plain-language request from me, works out the date it needs, decides to call a weather API, fetches the result and replies with a short answer in plain English.\nTools I have: <ChatGPT (Codex) or Claude Code>, and an API key for <weather API provider>.\nConstraints:\n- Give the agent the weather API as a tool it can call, and tell it today's date at the start of every request.\n- The agent must choose when to call the API; I should not have to fetch the data myself.\n- Keep the API key out of the code and out of anything I share, and load it from an environment variable.\n- Handle a failed call by telling me the API could not be reached, rather than inventing a forecast.\nShow the three stages in the output: my input, which source the agent chose, and the final answer.\nReturn: the full code, the exact steps to run it on my machine, and one example request such as \"What is the weather in <my city> tomorrow?\" with the expected output.\n```"
+  ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481e8bcccc45703a6f29b"
 }

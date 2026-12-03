@@ -25,5 +25,29 @@
   },
   "slides": [],
   "cover": "/notes/can-claude-run-your-whole-content-pipeline-motion/cover.jpg",
-  "views": null
+  "views": null,
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48193a7b9c61b6d7bb8ea",
+  "guide": [
+    "This page gives you the setup guide for running a content pipeline with four Claude skills: script, edit, carousel and motion reel.",
+    "## The setup",
+    "- Skill 1, script: reads your old videos, then writes the next script in your voice.",
+    "- Skill 2, video edit: picks the cleanest take of each line and cuts the dead air.",
+    "- Skill 3, carousel: builds the slides for Instagram and TikTok.",
+    "- Skill 4, motion reel: draws every scene in code, then renders a video with no camera.",
+    "- Each skill is a slash command you run inside Claude, so the whole pipeline is four commands.",
+    "- Storage: all the output goes into one Google Drive folder, which held 91 carousels and 24 reels at the time of the post.",
+    "- Cost: you need a Claude plan to run the skills. The skills themselves are free.",
+    "## How to set it up",
+    "1. Subscribe to a Claude plan and install Claude Code, which runs the skills.",
+    "1. Create one Google Drive folder to hold every script, reel, carousel and motion video.",
+    "1. Collect your old videos and their transcripts in a place Claude Code can read.",
+    "1. Write the script skill as a slash command that reads those transcripts and drafts the next script in your voice.",
+    "1. Write the video edit skill so it chooses the cleanest take of each line and cuts the dead air, using ffmpeg or CapCut for the cut.",
+    "1. Write the carousel skill so it builds slides sized for Instagram and TikTok and exports them as images.",
+    "1. Write the motion reel skill so it draws each scene in code and renders a video with ffmpeg.",
+    "1. Run the four commands in order for each post and save the results to your Drive folder.",
+    "Watch out: the skills need a Claude plan to run, so check your plan limits before you plan a full week of posts.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a content pipeline from four Claude Code skills, each run as a slash command. I have a Claude plan, Claude Code, Google Drive, ffmpeg and CapCut.\nBuild these four skills for me:\n1. /script: reads my previous video transcripts in <folder of transcripts> and writes the next script in my voice on <topic>.\n2. /video-edit: takes my raw clips, picks the cleanest take of each line, cuts the dead air and exports a reel.\n3. /carousel: builds slides on <topic> sized for Instagram and TikTok and exports each slide as an image.\n4. /motion-reel: draws every scene in code and renders a video with no camera, using ffmpeg.\nConstraints: each skill is a plain-text skill file with clear instructions; all output is saved to one Google Drive folder called <my Drive folder>; keep my brand colours <colours> and tone <tone> consistent across all four.\nReturn: the four skill files, the folder layout, and a short checklist for running them in order for one post.\n```"
+  ]
 }

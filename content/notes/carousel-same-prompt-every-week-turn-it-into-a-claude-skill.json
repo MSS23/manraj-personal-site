@@ -8,7 +8,7 @@
   "pillar": "Claude & skills",
   "hook": "Stop re-prompting. Make a Claude skill.",
   "keyword": "SKILL",
-  "summary": "If you send Claude the same prompt every week, turn it into a skill: three parts, one command, the same result every time.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {

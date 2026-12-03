@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "There's been months where I've spent a lot more money than I expected on Vercel",
   "keyword": "reduce Vercel build minutes",
-  "summary": "Some months my Vercel bill was far higher than I expected. Two settings fixed it: a smaller build machine, and not building on every GitHub push.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {

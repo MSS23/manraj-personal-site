@@ -8,7 +8,7 @@
   "pillar": "Building in public",
   "hook": "You're not going to know whether your application works or not.",
   "keyword": "Sentry error tracking",
-  "summary": "You won't know your app is broken until a user tells you, unless something is watching it. Sentry tracks the errors in your live app.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
