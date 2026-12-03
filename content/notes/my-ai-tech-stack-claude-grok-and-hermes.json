@@ -1,0 +1,31 @@
+{
+  "slug": "my-ai-tech-stack-claude-grok-and-hermes",
+  "title": "My AI tech stack: Claude, Grok and Hermes",
+  "kind": "reel",
+  "date": "2026-12-04",
+  "series": "The Stack",
+  "episode": null,
+  "pillar": "Claude & skills",
+  "hook": "A lot of people have asked me what my AI tech stack is and what I use to do my job and my projects.",
+  "keyword": "my AI tech stack",
+  "summary": "Metricool: scheduled 2026-12-04 11:00 IG + TikTok · v4 ready 2026-11-28 12:17 ·",
+  "body": [
+    "Metricool: scheduled 2026-12-04 11:00 IG + TikTok · v4 ready 2026-11-28 12:17 ·"
+  ],
+  "tags": [],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dge-gj0uFMN/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7715031799637839126"
+  },
+  "slides": [],
+  "cover": "/notes/my-ai-tech-stack-claude-grok-and-hermes/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Claude (claude.ai, Max plan) is the default for work, side projects and every website I build: one project per codebase, Claude Code in the terminal for the code itself.",
+    "1. Grok (the Grok app, chat called Grokbot): tell it the trip, the thing to book and the deadline, and ask it to remind you on the day and name the site to book on. It sets the reminder and sends the notification.",
+    "1. Hermes (github.com/NousResearch/hermes-agent) is the agent harness: Claude as the main model plus a local Ollama model for cheap steps, talked to over Telegram.",
+    "1. Drop a raw talking-head clip in Google Drive; Hermes runs the video-edit skill (captions, panel graphics, this layout) and sends the finished reel back on Telegram.",
+    "1. Every reel's captions, Notion row and site page come out of the same run, so the stack is: film, drop, approve."
+  ],
+  "guideUrl": null
+}
