@@ -19,7 +19,7 @@ export default async function HomePage() {
       </a>
       <Masthead />
       <main id="main">
-        <Hero live={live} />
+        <Hero />
         <Reveal><About /></Reveal>
         <Reveal><Figures live={live} /></Reveal>
         <Reveal><Work live={live} /></Reveal>

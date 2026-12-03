@@ -8,7 +8,7 @@
   "pillar": "Claude & skills",
   "hook": "Stop re-prompting Claude. Make a skill.",
   "keyword": "what is a Claude skill",
-  "summary": "",
+  "summary": "A Claude skill is a folder of instructions Claude reads each time you call it, so you stop retyping the same prompt.",
   "body": [],
   "tags": [],
   "links": {

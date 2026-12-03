@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "BUILD",
-  "summary": "TikTok caption: Not everyday is going to be easy #tech #app #travelapp #travel #brown",
+  "summary": "Not everyday is going to be easy",
   "body": [
-    "TikTok caption: Not everyday is going to be easy #tech #app #travelapp #travel #brown",
+    "Not everyday is going to be easy",
     "Transcript (auto, from the TikTok video): This is day six of the building of the best social globe app in the world I'll be honest. I'm like Hovered from my night routine and my application actually stopped working So I had to like fix it. This is the truth when it comes to the building these things Sometimes it goes really well There's a few things that you can put each thoughts out and there's oftentimes where I'm just getting emails Your uptime bot is telling you that your website's not running and there's a few bugs you need to fix and that's around the situation And I wanted to be as raw and as honest as possible Like I said, I'm Hovered from my night routine and I've literally got something to fix and that's part of the journey And one thing I implore everyone to do is just to enjoy this process I'm one like a journey myself to build something great and I know it requires a lot of work And I just wanted to be completely real with you guys forward to bed. Thank you so much. And this is your update"
   ],
   "tags": [],
@@ -37,7 +37,7 @@
     "1. Record a short, honest update about what broke and what you did.",
     "Watch out: the post is clear that not every day goes smoothly, so expect alerts and bugs on some days and treat fixing them as part of the build.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up uptime monitoring and a bug-fix routine for my app. My app is <describe your app> and its public address is <your web address>. I am building it with <your tools, for example ChatGPT or Codex, Claude Code, a hosting service>. I am not an expert developer, so explain each step in plain English.\nPlease do the following:\n1. Recommend one uptime monitoring service with a free plan and explain how to add my site to it.\n2. Tell me how to send alerts to <your email address> so I see them on my phone.\n3. Write a short checklist for when an alert arrives: what to check first, how to read the error, how to confirm the fix and how to tell when the site is back up.\n4. Suggest how to keep a simple log of each outage, with the date, the cause and the fix.\n5. Draft a 30-second spoken update I can record after a night like this, honest in tone and in the first person.\nKeep it simple, use British spelling, and return the answer as numbered steps I can follow in order.\n```"
+    "```\nYou are helping me keep my web app running and fix it when it breaks. My app is <app name>, built with <framework>, hosted on <Vercel or other host>, with <Supabase or other database>. I use <UptimeRobot or Better Stack> to watch <my site URL> and it emails me when the site is down.\nDo the following:\n1. Read my project and list the most likely causes of downtime, such as failed builds, missing environment variables, database limits, or unhandled errors.\n2. Add a simple health-check route at <path> that returns a short status message and checks the database connection.\n3. Show me how to point the uptime monitor at that route.\n4. When I paste an error log, explain the likely cause in plain English first, then propose the smallest fix, and tell me how to test it locally before deploying.\n5. Draft a short template for a notes page with fields for date, symptom, cause and fix.\nDo not change anything unrelated to the bug. Do not add new dependencies unless you explain why. Return the health-check code, the monitor setup steps and the notes template.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f8876deb5bd8dad7ec"
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ProjectCard } from "./ProjectCard";
-import { projects } from "@/data/projects";
+import { bucketOrder, countWord, projects } from "@/data/projects";
 import { withLive, type Live } from "@/lib/live";
 
 /** Every project as an index row; the full case studies are on /portfolio. */
@@ -10,7 +10,9 @@ export function Work({ live }: { live: Live }) {
     <section id="work" className="section">
       <div className="container">
         <div className="section-head">
-          <h2>Twelve projects, <em>four shelves</em>.</h2>
+          <h2>
+            {countWord(projects.length)} projects, <em>{countWord(bucketOrder.length).toLowerCase()} shelves</em>.
+          </h2>
           <p className="lead">Each row opens into its case study on the portfolio.</p>
         </div>
         <ol className="index">

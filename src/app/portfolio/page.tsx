@@ -12,12 +12,12 @@ import { liveStats, withLive } from "@/lib/live";
 export const metadata: Metadata = {
   title: "Portfolio · Manraj Sidhu",
   description:
-    "The projects and the posts in one place, and where to follow along on X, LinkedIn, Instagram and TikTok.",
-  alternates: { canonical: "https://manrajssidhu.com/portfolio" },
+    "The projects and the posts in one place, and where to follow along on Instagram, TikTok, LinkedIn and Substack.",
+  alternates: { canonical: "https://www.manrajssidhu.com/portfolio" },
   openGraph: {
     title: "Portfolio · Manraj Sidhu",
     description: "What I've built and what I post, in one place.",
-    url: "https://manrajssidhu.com/portfolio",
+    url: "https://www.manrajssidhu.com/portfolio",
     type: "website",
   },
 };
@@ -117,13 +117,13 @@ export default async function PortfolioPage() {
             <h2 id="elsewhere-h">Same work, different rooms.</h2>
           </div>
           <div className="links">
-            <a className="link-card" href="https://x.com/manrajtalks" target="_blank" rel="noopener noreferrer">
+            <a className="link-card" href="https://substack.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
               <div className="link-card-row">
-                <span>Threads &amp; takes</span>
+                <span>Longer letters</span>
               </div>
-              <h3 className="link-card-title">X</h3>
-              <p className="link-card-desc">Build notes as they happen, and my take on what other builders post.</p>
-              <p className="link-card-cta">Follow on X</p>
+              <h3 className="link-card-title">Substack</h3>
+              <p className="link-card-desc">The longer write-ups, when something is worth an email. No schedule, no filler.</p>
+              <p className="link-card-cta">Read on Substack</p>
             </a>
             <a className="link-card" href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">
               <div className="link-card-row">

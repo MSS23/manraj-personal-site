@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { keywordSlug, type Note } from "@/lib/note-types";
+import { cleanGuide, cleanText, draftReason, keywordSlug, type Note } from "@/lib/note-types";
 import { WORST_NOTES } from "@/data/notes-worst";
 
 export * from "@/lib/note-types";
@@ -13,13 +13,24 @@ let cache: Note[] | null = null;
 export function getNotes(): Note[] {
   if (cache) return cache;
   if (!fs.existsSync(DIR)) return (cache = []);
+  const held: string[] = [];
+  const unposted: string[] = [];
   cache = fs
     .readdirSync(DIR)
     .filter((f) => f.endsWith(".json"))
     .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as Note)
-    .filter((n) => Object.values(n.links).some(Boolean)) // posted somewhere; drafts stay out until site.py publish adds a link
-    .map((n) => (n.cover?.startsWith("/") && !fs.existsSync(path.join(process.cwd(), "public", n.cover)) ? { ...n, cover: null } : n)) // missing file: blank poster, not a broken image
+    .map((n) => ({ ...n, summary: cleanText(n.summary ?? ""), body: (n.body ?? []).map(cleanText).filter(Boolean), guide: n.guide && cleanGuide(n.guide) }))
+    // publish gate: posted somewhere, a human title, a real summary and a cover file on disk; anything else stays a draft
+    .filter((n) => {
+      const coverExists = Boolean(n.cover?.startsWith("/") && fs.existsSync(path.join(process.cwd(), "public", n.cover)));
+      const reason = draftReason(n, coverExists);
+      if (reason) (Object.values(n.links).some(Boolean) ? held : unposted).push(`${n.slug}: ${reason}`);
+      return !reason;
+    })
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug < b.slug ? 1 : -1));
+  // a posted note the gate holds back is named in the build log (once per build worker), so a bad sync can't drop a page silently
+  if (held.length)
+    console.warn(`[notes] ${cache.length} published, ${unposted.length} unposted drafts, ${held.length} posted but held back:\n  ${held.join("\n  ")}`);
   // dev-only: BREAK_UI=1 next dev adds the break-ui fixtures as /notes/w1…w5
   if (process.env.NODE_ENV !== "production" && process.env.BREAK_UI === "1") cache = [...WORST_NOTES, ...cache];
   return cache;

@@ -9,8 +9,8 @@ import "@/app/notes.css";
 export const metadata: Metadata = {
   title: "Resources · Manraj Sidhu",
   description: "Every guide a comment keyword unlocks: the steps, prompts and files behind each reel, in one place.",
-  alternates: { canonical: "https://manrajssidhu.com/r" },
-  openGraph: { title: "Resources · Manraj Sidhu", description: "Every guide a comment keyword unlocks, in one place.", url: "https://manrajssidhu.com/r", type: "website" },
+  alternates: { canonical: "https://www.manrajssidhu.com/r" },
+  openGraph: { title: "Resources · Manraj Sidhu", description: "Every guide a comment keyword unlocks, in one place.", url: "https://www.manrajssidhu.com/r", type: "website" },
 };
 
 export default function ResourcesPage() {

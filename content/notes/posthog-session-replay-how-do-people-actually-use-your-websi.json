@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "How do people actually use your website?",
   "keyword": "PostHog session replay",
-  "summary": "",
+  "summary": "How do people actually use your website? PostHog session replay records real visits so you can watch them back.",
   "body": [],
   "tags": [],
   "links": {
@@ -38,7 +38,7 @@
     "1. Use what you see to change the site, then watch new recordings to check it helped.",
     "Watch out: you are watching real people, so mask sensitive fields such as passwords and payment details and tell visitors you record sessions.",
     "## Prompt to build your own",
-    "```\nYou are helping me add PostHog analytics and session replay to my website. My stack is <framework, for example Next.js>, a back end of <back-end tool>, Supabase for the database, hosted on <host, for example Vercel>. I use the PostHog free plan.\nWalk me through adding PostHog to my existing project step by step. Show the exact code to install and initialise it, and tell me where to put the project key as an environment variable rather than in the code. Turn on session recording, and mask sensitive inputs such as passwords and payment fields. Add a short privacy note I can show visitors explaining that sessions are recorded.\nThen give me a short checklist to confirm it works: how to open my site, find my own recording in PostHog's session replay, and what to look for (what people click, what they ignore, and any bugs). Keep it to the free plan and do not add other tools. Ask me for anything you need, such as <my framework version> or <my site URL>, before writing code.\n```"
+    "```\nYou are helping me add PostHog session replay to my website. My site is built with <framework, e.g. Next.js, plain HTML or React> and hosted on <host, e.g. Vercel>. I use <package manager, e.g. npm> and I am on PostHog's free plan.\nPlease:\n1. Show me how to install and initialise PostHog (posthog-js) in this framework, reading the project key from an environment variable called <env variable name>.\n2. Turn on session recording and explain where to switch it on in PostHog's settings.\n3. Mask all password fields and any input I list here: <sensitive fields, e.g. email, card number>.\n4. Show how to confirm that events and recordings are arriving.\n5. Add a short checklist for what to look for when watching replays: where people click, what they skip, and any errors.\nKeep the code minimal, use only PostHog's documented options, and tell me which files to change. Do not add any other analytics tools. Return the code changes first, then the checklist.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48185ae2ecee1bcf2f846"
 }

@@ -56,6 +56,91 @@ export function stripCta(text: string): string {
     .trim();
 }
 
+/**
+ * A sentence that is a production note, not copy: Metricool scheduling, Drive paths, render specs, tracker codes.
+ * Labels count only at the start of a sentence ("Drive: ...", "Metricool: scheduled ..."), plus two structured shapes
+ * anywhere: a Drive path ("G:/My Drive/") and a tracker code in brackets ("(STACK-26)"). Mid-sentence tool names
+ * ("I use Metricool: it ..."), workflow arrows ("new row in Sheets") and slide references ("Save slide 4") stay. Checked by `npm test`.
+ */
+const LABEL = [
+  /Metricool: scheduled\b/, /Found in Metricool\b/,
+  /(?:Drive|Master|Source(?: folder)?|Folder|Files|Keyword|CTA|Final design|Scenes|Beats|Voice(?: clone)?):/,
+  /Save slide =/, /\(?-? ?Masked type\)?$/, /Motion (?:carousel|slides)\b/, /(?:Second TikTok )?[Cc]arousel version of\b/,
+  /Carousel \d{2,}(?::| \()/, /Agent Notes carousel #\d+/, /(?:Silent|Voiced) (?:\d+ s )?(?:no-face|motion) (?:reel|explainer)\b/,
+  /v\d+ ready \d{4}-\d{2}-\d{2}/, /No Instagram twin found/, /Same topic as the filmed reel row/, /Declared AI-made/,
+  /house version posts/, /IG booked without a sound/, /TikTok is a push-notification post/,
+];
+const SHAPE = [/\((?:[^()]*, )?(?:STACK|AGENT|CONNECT)-\d+\b[^()]*\)/, /\b[A-Z]:[\\/]My Drive[\\/]/];
+export const INTERNAL = new RegExp(`^(?:${LABEL.map((r) => r.source).join("|")})|${SHAPE.map((r) => r.source).join("|")}`);
+
+/** Caption text as copy: drops production-note sentences, the "TikTok caption:" label, hashtags and the comment-keyword CTA. */
+export function cleanText(text: string): string {
+  if (/^\s*(?:TIKTOK|INSTAGRAM) \(title:/.test(text)) return ""; // the per-network caption copy, a duplicate of the summary
+  return text
+    .split("\n")
+    .map((line) =>
+      line
+        .trim() // indented metadata ("  Source: ...", "\tMetricool: ...") must still hit the sentence-start labels
+        .replace(/^TikTok caption:\s*/i, "")
+        .replace(/(?:\s*#[\p{L}\p{N}_]+)+\s*$/u, "")
+        .split(/(?<=[.!?])\s+/)
+        .filter((s) => !INTERNAL.test(s))
+        .join(" "),
+    )
+    .map(stripCta)
+    .filter(Boolean)
+    .join("\n")
+    .trim();
+}
+
+/** Guide lines without production notes (cover title, copy file, best time) or the writer's own "Skipped:/Not checked:" footnote. */
+export function cleanGuide(lines: string[]): string[] {
+  const out = lines.filter((l) => !/^(?:(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool: scheduled\b)|\b[A-Z]:[\\/]My Drive[\\/]/.test(l.trim()));
+  while (out.at(-1)?.trim() === "---") out.pop();
+  return out;
+}
+
+/** A title written for people, not a file slug like "1460-docs-every-commit-house" or a "(no caption)" placeholder. */
+export const isHumanTitle = (t: string) => /[A-Z ]/.test(t) && !/^\d+-|^\(no caption/i.test(t.trim());
+
+/** Why a cleaned note stays a draft, or null when it publishes. `coverExists` is whether the cover file is on disk under public/. */
+export function draftReason(
+  n: Pick<Note, "title" | "summary" | "cover" | "links">,
+  coverExists: boolean,
+): string | null {
+  if (!Object.values(n.links).some(Boolean)) return "no post link";
+  if (!isHumanTitle(n.title)) return `slug or placeholder title "${n.title}"`;
+  if (!n.summary) return "no summary (blank, or only production notes)";
+  if (n.summary === n.title) return "summary is the title";
+  if (!n.cover?.startsWith("/") || !coverExists) return `no cover file (${n.cover ?? "none"})`;
+  return null;
+}
+
+/** Whole minutes to read the title, hook, body and guide; always at least 1. */
+export function readingTimeMinutes(note: Pick<Note, "title" | "hook" | "summary" | "body" | "guide">): number {
+  const text = [note.title, note.hook, note.summary, ...(note.body ?? []), ...(note.guide ?? [])].filter(Boolean).join(" ");
+  const words = text.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+/** Related notes: same series first, then shared pillar or tags, then newest. */
+export function getRelatedNotes(
+  note: Pick<Note, "slug" | "series" | "pillar" | "kind" | "tags" | "date">,
+  notes: Note[],
+  limit = 3,
+): Note[] {
+  const others = notes.filter((n) => n.slug !== note.slug);
+  const tagSet = new Set(note.tags);
+  const scored = others.map((n) => {
+    let score = 0;
+    if (note.pillar && n.pillar === note.pillar) score += 2;
+    for (const t of n.tags) if (tagSet.has(t)) score += 1;
+    return { n, score, sameSeries: Number(Boolean(note.series && n.series === note.series)) };
+  });
+  scored.sort((a, b) => b.sameSeries - a.sameSeries || b.score - a.score || b.n.date.localeCompare(a.n.date) || b.n.slug.localeCompare(a.n.slug));
+  return scored.slice(0, Math.max(0, limit)).map(({ n }) => n);
+}
+
 /** "VIDEO EDIT" -> "video-edit": the /r/<keyword> short link the comment-keyword DM sends. */
 export const keywordSlug = (k: string) => (k.toLowerCase().match(/[a-z0-9]+/g) ?? []).join("-");
 

@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "Three AI agents, one Notion workspace. None of them starts from zero.",
   "keyword": "Notion knowledge base for AI agents",
-  "summary": "",
+  "summary": "Three AI agents share one Notion workspace as their memory, so none of them starts from zero.",
   "body": [],
   "tags": [],
   "links": {

@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "Claude updates my docs on every commit.",
   "keyword": "update docs on every commit with AI agents",
-  "summary": "",
+  "summary": "Claude updates my project docs on every commit, so the next person or agent reads docs that match the code.",
   "body": [],
   "tags": [],
   "links": {

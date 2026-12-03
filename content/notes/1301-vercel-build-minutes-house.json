@@ -1,6 +1,6 @@
 {
   "slug": "1301-vercel-build-minutes-house",
-  "title": "1301-vercel-build-minutes-house",
+  "title": "2 Vercel settings before your bill grows",
   "kind": "reel",
   "date": "2026-10-25",
   "series": "The Stack",
@@ -8,8 +8,10 @@
   "pillar": null,
   "hook": "",
   "keyword": null,
-  "summary": "",
-  "body": [],
+  "summary": "2 Vercel settings before your bill grows: drop Turbo builds, add an Ignored Build Step.",
+  "body": [
+    "2 Vercel settings before your bill grows: drop Turbo builds, add an Ignored Build Step."
+  ],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/De6xSiFiIwQ/",

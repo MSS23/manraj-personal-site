@@ -1,6 +1,6 @@
 import { getNotes } from "@/lib/notes";
 
-const SITE = "https://manrajssidhu.com";
+const SITE = "https://www.manrajssidhu.com";
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export const dynamic = "force-static";
