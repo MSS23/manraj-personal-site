@@ -31,23 +31,22 @@
   "cover": "/notes/stop-adding-ai-to-everything-motion/cover.jpg",
   "views": 778,
   "guide": [
-    "This page gives you the prompt for working out which of the three ways to use AI in a process fits yours: run it, explain it or build it. It also gives you the three ways in full.",
-    "## The three jobs",
-    "The prompt is the final block on this page. Paste it into Claude or ChatGPT (Codex), and it covers all three jobs.",
-    "- Run it: put AI inside a process you repeat, and you check what it does.",
-    "- Explain it: for a new job or department, ask Claude to walk you through the process step by step.",
-    "- Build it: make a software tool, a Claude routine or an n8n automation that runs the process for you.",
-    "- Pick the job first. Work out which of the three you need, then start. Don't add AI to everything.",
+    "This page gives you the three ways to use AI in any process: run it inside a repeatable process, use it to explain a process you're new to, or use it to build the process.",
+    "## The three ways",
+    "- Be part of the process: put AI into a process you are already working through, ideally one that has been done many times before.",
+    "- Explain the process: if you are joining a new job or department, or you only half know how something is done, use AI to explain it so you understand it better.",
+    "- Build the process: use AI to build out the process itself, as a software tool, a routine run by Claude, or an automation run in n8n.",
+    "- Choose first: work out which of the three you need, then start on it.",
     "## How to set it up",
-    "1. Write down the process in plain steps: what goes in, what you do, what comes out.",
-    "1. Decide which job it is: do you repeat it and want AI inside it (run), do you not yet understand it (explain), or should something do it without you (build)?",
-    "1. For run it, give Claude or ChatGPT the repeated task and the inputs, then read what it produces every time before you use it.",
-    "1. For explain it, ask Claude to walk you through the process step by step, and ask follow-up questions on any step you don't follow.",
-    "1. For build it, choose a software tool, a Claude routine or an n8n automation, and have Claude or ChatGPT (Codex) help you build it.",
-    "1. Test your choice on one real run of the process before you rely on it.",
-    "Watch out: don't put AI into a process before you've picked the job, and if you run it, check what it does every time.",
+    "1. Write down the process you care about and note whether you repeat it often or are new to it.",
+    "1. Pick which of the three ways fits: being part of the process, explaining it, or building it.",
+    "1. For the first way, choose a process you have done many times and add ChatGPT or Claude at the one step where it can help.",
+    "1. For the second way, describe the process to ChatGPT or Claude and ask it to explain each step, so you understand it as a newcomer.",
+    "1. For the third way, ask Claude Code or Codex to build the process as a software tool, a Claude routine or an n8n automation.",
+    "1. Run it once on a real example and check the result by hand.",
+    "Watch out: pick one of the three ways before you start, rather than trying to do all three at once.",
     "## Prompt to build your own",
-    "```\nYou are helping me decide how to use AI in one process and then start on it. The process is: <describe the process, its inputs and its output>. I have access to: <Claude, ChatGPT, n8n, other tools>.\nFirst, ask me any questions you need to understand the process. Then decide which of three jobs fits best:\n1. Run it: AI sits inside a process I repeat, and I check what it does.\n2. Explain it: I'm new to this job or department, so walk me through the process step by step.\n3. Build it: a software tool, a Claude routine or an n8n automation that runs the process for me.\nTell me which one you pick and why, in plain English. Then start that job:\n- If run it: write the prompt I will reuse each time, and a short checklist for reviewing its output.\n- If explain it: walk me through the process one step at a time, and wait for me to confirm before the next step.\n- If build it: propose the simplest option from my tools, list the steps to set it up, and say what I should test first.\nKeep the answer short and avoid jargon. Do not add AI to steps that don't need it.\n```"
+    "```\nYou are helping me use AI in a process. The process is: <describe the process>. My situation is: <for example, I repeat it weekly / I am new to it / I want it automated>.\nFirst, tell me which of three approaches fits best: (1) AI as a step inside the process, (2) AI to explain and help me understand the process, or (3) AI to build the process as a software tool, a Claude routine or an n8n automation. Give your reasons in two or three sentences.\nThen do the approach you chose:\n- For (1), show exactly where in the process AI belongs and write the prompt for that step.\n- For (2), explain the process step by step in plain English, with a short glossary.\n- For (3), propose the simplest build using the tools I have: <ChatGPT / Claude Code / n8n / other>, and list the build steps.\nKeep it simple, assume I am not technical, avoid jargon, and flag anything I need to check by hand. Return a short plan I can follow today.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48183aa11e0820618d134"
 }

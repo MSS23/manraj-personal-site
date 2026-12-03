@@ -8,9 +8,8 @@
   "pillar": "Building in public",
   "hook": "Stop hand-building your backend. 2 tools. 0 servers I look after.",
   "keyword": "SUPABASE",
-  "summary": "Metricool: scheduled Mon 19 Oct 13:00 IG + TikTok",
+  "summary": "Motion carousel slides (8 s silent loops, 1080x1350): G:/My Drive/06 Content Creation/ManrajTalks/carousel-reels/supabase-backend-carousel-the/slides/ (caption.txt beside it).",
   "body": [
-    "Metricool: scheduled Mon 19 Oct 13:00 IG + TikTok",
     "Motion carousel slides (8 s silent loops, 1080x1350): G:/My Drive/06 Content Creation/ManrajTalks/carousel-reels/supabase-backend-carousel-the/slides/ (caption.txt beside it)."
   ],
   "tags": [],
@@ -22,18 +21,24 @@
   "cover": null,
   "views": 690,
   "guide": [
-    "Replace a hand-built backend with Supabase for the database, sign-in and file storage, plus a host like Vercel, so you run no servers of your own. You need a Supabase account, a Vercel account, and ChatGPT (Codex) or Claude Code.",
-    "1. Write down what your app must store and who can see it, in plain sentences, before you open any tool.",
-    "1. Create a new project in Supabase and note its project URL and publishable key.",
-    "1. Ask Claude Code or Codex to turn your sentences into database tables, then apply them as a migration in Supabase.",
-    "1. Turn on Supabase Auth and Row Level Security for every table, so each user can only read and change their own rows.",
-    "1. Connect your front end to Supabase with the official client library, using only the publishable key in browser code.",
-    "1. Deploy the front end to Vercel and add the Supabase URL and key as environment variables in the Vercel project settings.",
-    "1. Run Supabase's built-in security and performance advisors, then fix every warning before you share the link.",
-    "Watch out: never put the service role key in front-end code or a public repository, and never leave a table without Row Level Security.",
+    "This guide gives you the setup for a backend you don't host yourself: two tools, with no servers for you to look after.",
+    "## The setup",
+    "- Supabase: a hosted Postgres database that also handles sign-in (auth), file storage and an automatic API, so you don't build or run a backend server.",
+    "- Vercel: hosts the front end of your app and deploys it from your code, so you don't run a web server either.",
+    "- Together, that is the two-tool stack: Supabase is the backend and Vercel is where the app is served from, with no servers of your own to maintain.",
+    "- To build it, use ChatGPT (Codex) or Claude Code to write the app and the database setup. The final block is the prompt to paste in.",
+    "## How to set it up",
+    "1. Create a free project in Supabase and note its project URL and publishable key.",
+    "1. Ask ChatGPT (Codex) or Claude Code to design your tables and write the SQL for them.",
+    "1. Apply that SQL in the Supabase SQL editor or through the Supabase CLI.",
+    "1. Turn on Row Level Security for each table and add policies, so users only see their own data.",
+    "1. Add Supabase Auth if people need to sign in.",
+    "1. Have the assistant build the front end and connect it to Supabase with the project URL and publishable key.",
+    "1. Push the code to a Git repository and import it into Vercel.",
+    "1. Add the Supabase URL and key as environment variables in Vercel, then deploy.",
+    "Watch out: never put the Supabase service-role key in front-end code or share it. Use only the publishable key in the browser, and rely on Row Level Security to protect the data.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a small app with no servers of my own to maintain. I use Supabase for the database, authentication and storage, and Vercel for hosting. I have accounts on both, and I work in <Claude Code or Codex>.\nThe app does this: <one-sentence description of the app>. It stores: <list of things to store, for example customers, orders, notes>. Each signed-in user should only see and change their own data: <any exceptions>.\nPlease do the following:\n1. Propose the database tables and columns, and show them to me before changing anything.\n2. Write the SQL migration, including Row Level Security policies for every table.\n3. Set up Supabase Auth with <email and password, or magic link>.\n4. Build a simple <framework, for example Next.js> front end that signs users in and lists, adds and edits their records.\n5. Use only the publishable key in browser code. Keep the service role key out of the code and out of the repository.\n6. Explain how to deploy to Vercel and which environment variables to set.\n7. Finish by listing any security or performance warnings I should check in the Supabase advisors.\nKeep it as small as possible and explain each step in plain English.\n```",
-    "I added no checks beyond what the source supports. The source only names \"2 tools\" and \"0 servers\", so I chose Supabase plus Vercel as the pair. The migration, Auth and Row Level Security steps are standard Supabase practice, not details from the post."
+    "```\nYou are helping me build a small web app with no servers I have to look after. I use Supabase for the backend (database, auth and API) and Vercel for hosting. I will build with <ChatGPT (Codex) or Claude Code>.\nThe app should: <one sentence describing what the app does and who uses it>.\nPlease do the following:\n1. Propose the database tables I need for <my data, for example customers, bookings or notes>, and write the SQL to create them.\n2. Add Row Level Security policies so each signed-in user can only read and change their own rows.\n3. Set up Supabase Auth with <email and password or magic link>.\n4. Build a simple front end in <framework, for example Next.js> that reads and writes the data through the Supabase client.\n5. Explain how to deploy it on Vercel and which environment variables to add.\nConstraints: use only the publishable key in the browser, never the service-role key. Keep the code minimal and explain each step in plain English.\nReturn the SQL, the code files, and a short checklist for deploying.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0bb6ac0017f896faf"
 }

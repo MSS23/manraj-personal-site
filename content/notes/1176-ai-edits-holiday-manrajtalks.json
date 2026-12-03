@@ -8,10 +8,8 @@
   "pillar": null,
   "hook": "My AI edits my videos while I'm on holiday. My PC never leaves the house.",
   "keyword": "TELEGRAM",
-  "summary": "Metricool: scheduled Wed 4 Nov 13:00 IG + TikTok",
-  "body": [
-    "Metricool: scheduled Wed 4 Nov 13:00 IG + TikTok"
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/DfUhQZVCKWr/",
@@ -21,22 +19,25 @@
   "cover": null,
   "views": 33,
   "guide": [
-    "This page shows how to message an AI agent on a computer that stays at home, so it can edit your videos while you are away.",
+    "This page shows how to set up a Telegram bot that runs your AI agents from your phone, so you can text it a job and get the result back wherever you are.",
     "## The setup",
-    "- A PC at home that never travels: it stays switched on and does the editing work.",
-    "- An AI agent on that PC: it takes your instruction and edits the video.",
-    "- Telegram: the chat you message from anywhere, which passes your request to the agent at home and sends the result back.",
+    "- An old laptop: connects remotely to your main PC, so you get all of that computer's power and compute without being at it.",
+    "- Your main PC: holds your AI tools and does the heavy work, such as video editing.",
+    "- Hermes: an AI agent harness that runs your agents on the old laptop.",
+    "- Telegram: the bot you text a job to; it sends results straight back to your phone.",
+    "- Jobs you can send: editing videos, cleaning up a Notion board, and returning the important information, such as previews of the edited videos.",
+    "- Why not just the phone: running Claude Code directly on a phone was too finicky.",
     "## How to set it up",
-    "1. Pick the always-on computer at home that will do the editing, and set it not to sleep.",
-    "1. Install an AI agent on it, such as Claude Code, Codex or an open-source agent framework, and give it a folder for your raw clips.",
-    "1. Create a Telegram bot with BotFather and keep its token private.",
-    "1. Connect the bot to the agent so a message in the chat becomes an instruction the agent acts on.",
-    "1. Teach the agent your edit with a clear written brief, using a tool like ffmpeg for the cuts.",
-    "1. Have it send the finished video back through Telegram so you can check it from your phone.",
-    "1. Test it on a short clip while you are still at home, before you travel.",
-    "Watch out: let the bot answer only your own Telegram account, because anyone who can message it can instruct a computer in your house.",
+    "1. Pick an old laptop that can stay switched on and connected to the internet.",
+    "1. Set up remote access from the laptop to your main PC, so it can use that machine's power and compute.",
+    "1. Install Hermes, an AI agent harness, and set it up to run your agents.",
+    "1. Create a Telegram bot in Telegram and connect it to Hermes.",
+    "1. Connect the tools you want the agent to use, such as your video editing tools and Notion.",
+    "1. Text the bot a job, such as editing a video or tidying your Notion board.",
+    "1. Have the agent send the preview or result back to the chat, and check it on your phone.",
+    "Watch out: Claude Code directly on a phone was too finicky, which is why the laptop and PC do the work and the phone only sends jobs and receives results.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a remote video-editing assistant. I have a computer at home that stays switched on, and I want to message it from my phone through Telegram while I am away.\nBuild this for me:\n1. A small program on my home computer that connects to a Telegram bot I create with BotFather, using the token stored as an environment variable, never written into the code.\n2. It must accept messages only from my own Telegram user ID: <my Telegram user ID>. Ignore everyone else.\n3. When I send a message such as \"edit <clip name>\", it finds the clip in <my clips folder>, edits it with ffmpeg following this brief: <my editing brief, for example cut silences, add captions, trim to <length>>, and saves the result in <my output folder>.\n4. It sends the finished video back to me in the same chat, or a clear error message if something fails.\nMy tools: <my operating system>, <ChatGPT/Codex or Claude Code>, ffmpeg installed.\nReturn the full code, the setup steps in order, how to keep it running after a restart, and a short checklist for testing it before I leave.\n```"
+    "```\nYou are helping me build a remote AI agent setup that I control from my phone through a Telegram bot.\nWhat I want: an old laptop that connects remotely to my main PC, so it can use that PC's power and compute. An AI agent harness (I plan to use Hermes, or an open-source equivalent) runs my agents on the laptop. A Telegram bot is connected to it, so I can text a job and get results back in the chat.\nJobs I want to send: <job 1, e.g. edit a video>, <job 2, e.g. clean up my Notion board>. For video jobs, the bot should send me a preview of the edited result in Telegram.\nMy setup: old laptop running <operating system>, main PC running <operating system>, tools I already use: <e.g. Claude Code, ffmpeg, CapCut, Notion>.\nConstraints: running Claude Code directly on my phone was too finicky, so the phone should only send jobs and receive results. Keep any tokens or secrets out of the code and in environment settings.\nPlease return: a step-by-step setup plan in order, the commands or settings for each step, how to create the Telegram bot and connect it to the agent harness, a simple test job to confirm it works end to end, and what to check if the bot does not reply.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48105811fd6469cd64a70"
 }

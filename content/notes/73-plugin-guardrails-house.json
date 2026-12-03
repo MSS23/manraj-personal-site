@@ -8,10 +8,8 @@
   "pillar": "Claude & skills",
   "hook": "",
   "keyword": "PLUGIN",
-  "summary": "Metricool: scheduled Tue 2026-10-20 13:00 IG + TikTok\nAgent Notes carousel #73 (AGENT-15): one Claude plugin stopped broken PRs. Comment PLUGIN. Drive: Carousels/73-plugin-guardrails-house",
-  "body": [
-    "Metricool: scheduled Tue 2026-10-20 13:00 IG + TikTok\nAgent Notes carousel #73 (AGENT-15): one Claude plugin stopped broken PRs. Comment PLUGIN. Drive: Carousels/73-plugin-guardrails-house"
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7698719400571964694",
@@ -21,23 +19,26 @@
   "cover": null,
   "views": 342,
   "guide": [
-    "This page covers the Claude plugin that stopped broken pull requests: what it is, how it works and how to build your own version.",
+    "This page shows how a Claude Code plugin checks every commit and stops broken pull requests reaching GitHub, so you can build the same guardrail for your own workflow.",
     "## The setup",
-    "- A Claude Code plugin: a package you install into Claude Code so its rules and checks apply to every session in a repository.",
-    "- Guardrails: rules the plugin enforces on the work Claude does, so a change that breaks the project is stopped before it becomes a pull request.",
-    "- The pull request as the gate: the plugin's job is to keep broken PRs from being opened, not to review them afterwards.",
-    "- The prompt below asks Claude Code or ChatGPT (Codex) to design and build your own version of this plugin.",
+    "- Claude Code plugin: a bundle of tools and rules (\"a backpack\") that Claude loads every time a session is active.",
+    "- Commit-time check: when anyone on the team commits code, the plugin activates automatically.",
+    "- Verification step: the plugin checks and confirms that everything works as intended and as expected.",
+    "- Gate before GitHub: only once the checks pass does the pull request (PR) go to GitHub.",
+    "- Shared by the whole team: the plugin is used by everyone on the team, including the person who built it, so every PR gets the same checks.",
+    "- Guardrail purpose: it makes sure the implementation is correct before anyone else has to review it.",
+    "- The problem it fixed: a lot of PRs were going into production with errors and bugs.",
     "## How to set it up",
-    "1. Pick the repository you want protected and write down what a broken pull request looks like there, for example failing tests, type errors or a failed build.",
-    "1. Turn each item on that list into a plain-English guardrail rule with a clear pass or fail result.",
-    "1. Open Claude Code in the repository and ask it to build a plugin that holds those rules.",
-    "1. Have the plugin run the checks before Claude commits or opens a pull request, and block the step when a check fails.",
-    "1. Install the plugin in Claude Code and try it on a deliberately broken change to confirm it stops it.",
-    "1. Add a branch protection rule on GitHub that requires the same checks, so the guardrails still hold if the plugin is not installed.",
-    "1. Tighten or relax a rule each time it blocks something it should not, or lets something through.",
-    "Watch out: a guardrail only helps if it can fail, so test each rule against a change that is actually broken before you trust it.",
+    "1. Write down the errors and bugs that keep showing up in your team's PRs, so you know what the plugin must catch.",
+    "1. Create a Claude Code plugin that bundles the tools and rules needed to check for those problems.",
+    "1. Add a rule that the plugin activates whenever someone commits code.",
+    "1. Make the plugin verify that everything works as intended and as expected, using your tests, linting or build checks.",
+    "1. Stop the pull request from being opened on GitHub until those checks pass.",
+    "1. Install the plugin for everyone on the team, including yourself, so the checks are the same for every commit.",
+    "1. Review the next batch of PRs to see whether fewer errors and bugs reach review.",
+    "Watch out: the plugin only helps if it runs on every commit for everyone on the team, so install it for the whole team rather than leaving it as a personal tool.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a Claude Code plugin that stops broken pull requests before they are opened.\nMy project: <describe the project, language and framework>.\nMy tools: <for example Claude Code, GitHub, a test runner, a linter>.\nWhat counts as a broken pull request for me: <list, for example failing tests, type errors, failed build, missing changelog entry>.\nBuild the plugin so that:\n- each item in my list becomes a guardrail rule with a clear pass or fail result;\n- the checks run automatically before Claude commits or opens a pull request;\n- a failed check blocks that step and tells Claude, in plain English, what to fix;\n- the rules live in files I can read and edit without touching code.\nConstraints: keep it as small as possible, use only the tools I listed, and do not change anything outside the plugin without asking.\nReturn: the plugin file layout, the full contents of every file, the exact steps to install it in Claude Code, and one deliberately broken change I can use to prove it blocks a bad pull request.\n```"
+    "```\nYou are helping me build a Claude Code plugin that acts as a guardrail for my team's pull requests.\nGoal: whenever anyone on the team commits code, the plugin activates, verifies that everything works as intended and as expected, and only then lets the pull request go to GitHub.\nMy setup:\n- Language and framework: <your language and framework>\n- How we run tests: <your test command>\n- Other checks we use: <linting, type checking, build command>\n- Common problems in our PRs: <the errors and bugs we keep seeing>\nConstraints:\n- The plugin must load automatically in every Claude Code session.\n- It must run on every commit, for every team member, with no manual step.\n- The pull request must not be created until all checks pass.\n- If a check fails, show a short, plain-English explanation of what failed and how to fix it.\n- Keep it simple and use only the tools I have listed.\nReturn:\n1. The plugin's file structure and the contents of each file.\n2. The rules and checks it applies, matched to my common problems.\n3. Step-by-step instructions to install it for my whole team.\n4. A short way to test that it blocks a deliberately broken commit.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48156b84cd9cfa8641c5c"
 }

@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "Stop scrolling competitors for reel ideas.",
   "keyword": "AI competitor research for Instagram",
-  "summary": "Metricool: scheduled Tue 10 Nov 18:00 IG + TikTok. Myth: more hours in competitors' feeds = better reel ideas. One thing: the bot researches the niche, I add my story. Silent 38 s no-face reel (add a trending sound in CapCut); voice script (his clone) only times it. Scenes: 1 Masked type hook · 2 Click → done (Research → Done) · 3 Search → results (AI creators on Instagram, results saved to Notion) · 4 Toggle (Theirs | Mine, Copy → Mine) · 5 Dots → logo (M) · 6 CTA COMPETITOR. Files: G:/My Drive/06 Content Creation/ManrajTalks/carousel-reels/grokbot-reel-ideas-motion/",
-  "body": [
-    "Metricool: scheduled Tue 10 Nov 18:00 IG + TikTok. Myth: more hours in competitors' feeds = better reel ideas. One thing: the bot researches the niche, I add my story. Silent 38 s no-face reel (add a trending sound in CapCut); voice script (his clone) only times it. Scenes: 1 Masked type hook · 2 Click → done (Research → Done) · 3 Search → results (AI creators on Instagram, results saved to Notion) · 4 Toggle (Theirs | Mine, Copy → Mine) · 5 Dots → logo (M) · 6 CTA COMPETITOR. Files: G:/My Drive/06 Content Creation/ManrajTalks/carousel-reels/grokbot-reel-ideas-motion/"
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/reel/DfkgdXpzcM8/",
@@ -21,25 +19,24 @@
   "cover": "/notes/grokbot-reel-ideas-motion-motion/cover.jpg",
   "views": 884,
   "guide": [
-    "This page gives you the setup behind the post: a research bot that finds the best posts in your niche and saves them to Notion, so you stop scrolling competitors for reel ideas.",
+    "This page gives you the setup behind the post: using Grokbot and Notion to research Instagram competitors for reel ideas, then adding your own story so the reel isn't a copy.",
     "## The setup",
-    "- Research bot: you give it your niche (for example, AI creators on Instagram) and it does the competitor research for you.",
-    "- Best posts in your niche: the bot finds the strongest posts for that search, so you don't spend hours in competitors' feeds.",
-    "- Notion: the bot saves the results to Notion, one place to read them.",
-    "- Theirs and Mine: for each saved idea, you keep their version, then replace it with your own story in a Mine version.",
-    "- Your story: your own context is what makes the reel yours, and it is the one thing the bot cannot supply.",
-    "- Optional finish: the post's own reel was silent, scheduled with Metricool and given a trending sound in CapCut.",
+    "- Grokbot: helps with the idea-generation side of Instagram reels and videos, so you don't have to go through every competitor video by hand.",
+    "- Notion: where the research lives, so the best ideas in your niche are kept in one place.",
+    "- Competitor research: find the best things in your niche on Instagram, starting with creators who talk about AI.",
+    "- Your own stories: take what works in your niche and add your own experience, kept tangential to what the other people are talking about.",
+    "- The reason it works: your story and context are what make a video more interesting and relatable. You can't just regurgitate what everyone else is saying.",
+    "- The problem it solves: doing this research with no AI tools takes a very long time, and there are so many videos that you get bogged down.",
     "## How to set it up",
-    "1. Pick your niche and write it as one search phrase, such as \"AI creators on Instagram\".",
-    "1. Ask ChatGPT (Codex) or Claude Code to build a small research bot, or use an open-source agent framework, that searches that phrase and returns the best posts.",
-    "1. Create a Notion database for ideas with columns for the source post, their idea and your version.",
-    "1. Connect the bot to Notion so each run saves its results as new rows.",
-    "1. Run the bot, then read the saved posts and pick the ideas worth making.",
-    "1. For each pick, copy their idea into your own version, then swap it for your own story.",
-    "1. Film or build the reel from your version, and schedule it in Metricool if you want.",
-    "Watch out: don't post their idea as it is; the research is only the starting point, and your own story is what makes the reel yours.",
+    "1. Pick the niche you want to post in and list the Instagram creators in it whose content you already love.",
+    "1. Set up Grokbot so it can help you go through those creators' reels and videos.",
+    "1. Create a Notion database to hold what you find, with a page for each idea.",
+    "1. Use Grokbot to pull out the best things in your niche on Instagram and save them to Notion.",
+    "1. Next to each saved idea, write your own story or experience that connects to the topic.",
+    "1. Pick the ideas where your story fits best, and use them as the base for your next reel.",
+    "Watch out: don't copy what other people are saying. The idea is only the starting point; your own story and context are what make the video yours.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a competitor research bot for short-form video ideas. I use <ChatGPT/Codex or Claude Code> and I have a Notion account.\nBuild a small bot that:\n1. Takes one niche search phrase, for example \"<my niche on Instagram>\".\n2. Finds the best-performing recent posts for that phrase on <platform>.\n3. Saves each result to a Notion database with these properties: source link, creator, the idea in one sentence, and an empty \"My version\" field.\nConstraints:\n- Use only public, supported tools and the official Notion API. Keep every key in environment variables, never in the code.\n- Do not copy posts word for word. The bot records the idea only, and I add my own story myself.\n- Keep it simple: one script I can run on demand, with clear error messages if the search or the Notion save fails.\nReturn: the full code, the exact Notion database setup, step-by-step instructions to run it, and a short test I can use to confirm the first result lands in Notion.\n```"
+    "```\nHelp me build an Instagram competitor research workflow for generating reel ideas.\nMy niche is <niche>. I have a Notion workspace and I use Grokbot as my AI research tool. I already follow these Instagram creators in my niche: <list of creators>.\nDesign a workflow that:\n1. Uses Grokbot to go through those creators' reels and videos, and picks out the best-performing topics and angles in my niche, so I don't have to watch everything by hand.\n2. Saves each idea to a Notion database with fields for: the topic, the creator it came from, the angle they took, and why it seems to work.\n3. Adds a field called \"My story\" where I write my own experience that relates to the topic, so the reel isn't a copy.\n4. Lets me mark which ideas I'll turn into a reel next.\nConstraints: the output must never be a copy of another creator's content. Each idea must be a starting point that I add my own story to. Keep it simple enough to run in under an hour a week.\nReturn: the Notion database layout, the exact instructions to give Grokbot, and a short step-by-step routine I can follow each week.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481999bd7c5d17b23ca70"
 }

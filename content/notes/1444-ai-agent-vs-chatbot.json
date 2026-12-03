@@ -7,11 +7,9 @@
   "episode": null,
   "pillar": null,
   "hook": "",
-  "keyword": "AGENT",
-  "summary": "Metricool: scheduled Sat 13:00 IG + TikTok",
-  "body": [
-    "Metricool: scheduled Sat 13:00 IG + TikTok"
-  ],
+  "keyword": "AI",
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/DfcPy4ICFqh/",
@@ -21,20 +19,22 @@
   "cover": null,
   "views": 698,
   "guide": [
-    "This page shows the difference between an AI agent and a chatbot, and how to try each one yourself.",
+    "This page gives you the difference between an AI agent and an AI chatbot, using one everyday example: the same to-do list handled by each.",
     "## The difference",
-    "- Chatbot: you type a question, it replies in the chat window, and you do whatever comes next yourself.",
-    "- Agent: you give it a goal and tools it can use, such as files, a calendar, a note app or a messaging app. It takes the steps itself and reports back.",
+    "- AI chatbot: replies to your request with an output or a response. Ask for a list of things for tomorrow's to-do list and it gives you the list, then stops. It tells you what to do in a listed format and does not action anything.",
+    "- AI agent: the brain, the thinking and the job. It has the instructions and performs a task. Given the same ask, it can work out what the list looks like and schedule those actions onto your calendar.",
+    "- The main difference: a chatbot hands you the answer, while an agent acts on it.",
     "## How to set it up",
-    "1. Pick one small, repeated task you do by hand, such as sorting notes, drafting a weekly summary or filing documents.",
-    "1. Do that task once in ChatGPT or Claude as a chatbot, and write down every step you still did yourself.",
-    "1. Open Codex or Claude Code and describe the same task as a goal rather than a question.",
-    "1. Connect one tool at a time, such as Google Drive, Notion or Telegram, so the agent can read from and write to the place the work lives.",
-    "1. Run it on a small test batch and read what it did before you trust it with real files.",
-    "1. Add a rule that it must show you its plan or result before anything is sent, deleted or published.",
-    "Watch out: give an agent only the access the task needs, and keep a human approval step before it does anything you cannot undo.",
+    "1. Pick one small, repeatable job, such as turning a to-do list into calendar entries.",
+    "1. Write the instructions the agent will follow, saying what it should produce and what it should do with it.",
+    "1. Choose a tool to run it: ChatGPT (Codex), Claude Code, or an open-source agent framework.",
+    "1. Connect the agent to the app where the action happens, such as Google Calendar.",
+    "1. Give it the request, for example \"get a list of things for my to-do list for tomorrow\".",
+    "1. Check that it scheduled the items onto the calendar, not just listed them.",
+    "1. Adjust the instructions until the result is what you wanted, then add the next job.",
+    "Watch out: if all you get back is a list, you have a chatbot; an agent needs instructions and a connection to the app where the task happens, so it can do the job and not just describe it.",
     "## Prompt to build your own",
-    "```\nYou are helping me turn a chatbot workflow into a small AI agent. The task I do by hand today is: <describe the repeated task>. The tools I already have are: <for example ChatGPT or Codex, Claude Code, Google Drive, Notion, Telegram>.\nDesign and build the simplest agent that does this task from a single goal I give it. First, list the steps it will take and which tool it uses at each step. Then write the code or configuration to connect only the tools it needs, using the narrowest permissions possible.\nConstraints:\n- It must show me its plan and its result before it sends, deletes or publishes anything.\n- It must stop and ask me when it is unsure.\n- It must log what it did in plain English.\n- Use no paid services beyond the ones I listed.\nReturn: the step list, the code or setup instructions in order, a test I can run on <a small sample of the task>, and a short list of what could go wrong and how to limit it.\n```"
+    "```\nYou are helping me build my first AI agent, not a chatbot. A chatbot replies with a list. An agent takes the job and does it.\nThe job: take my to-do list for tomorrow and schedule each item onto my <calendar app> calendar, instead of only listing the items.\nI have access to: <ChatGPT (Codex) / Claude Code / agent framework>, and <calendar app>.\nBuild it with these parts:\n1. Instructions: tell the agent its job, what to produce, and what action to take with it.\n2. A connection to <calendar app> so it can create events itself.\n3. A test request: \"Get a list of things for my to-do list for tomorrow and put them on my calendar.\"\nConstraints:\n- Keep it to this one job.\n- Show me the proposed calendar entries and ask me to confirm before it creates anything.\n- Explain each step in plain English.\nReturn: the instructions, the setup steps for my tools, and a short check I can run to confirm it scheduled the items rather than only listing them.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481838828d5ddc386ce4c"
 }

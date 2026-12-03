@@ -8,10 +8,8 @@
   "pillar": "Claude & skills",
   "hook": "",
   "keyword": "CLAUDE",
-  "summary": "Metricool: scheduled Sat 2026-10-31 13:00 IG + TikTok\nClaude edits my reels carousel (The Stack 24, STACK-24). Comment CLAUDE. Drive: Carousels > 74-claude-edits-reels-house > house.",
-  "body": [
-    "Metricool: scheduled Sat 2026-10-31 13:00 IG + TikTok\nClaude edits my reels carousel (The Stack 24, STACK-24). Comment CLAUDE. Drive: Carousels > 74-claude-edits-reels-house > house."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/DfKOEItiIB9/",
@@ -21,22 +19,26 @@
   "cover": null,
   "views": 734,
   "guide": [
-    "This page shows how to have Claude Code do the editing of your short-form reels, and how the finished videos reach Instagram and TikTok.",
+    "This page gives you the prompt and the setup for your own Claude video-editing workflow, so Claude adds the icons, text, motion graphics and transitions to your talking-head clips instead of you paying for an editing course.",
     "## The setup",
-    "- Claude Code: the assistant that does the editing. You describe the cut you want in plain English and it carries out the steps on your files.",
-    "- Google Drive: the shared folder where your raw clips go in and the finished videos come out, so you can review them from your phone.",
-    "- Metricool: the scheduler that takes the finished video and publishes it to Instagram and TikTok.",
+    "- Claude (the new Opus 5.5 model): does the editing. It is strong at motion design and motion graphics, and it is what edited the reel this page is about.",
+    "- Icons: Claude places them on screen alongside what you are saying.",
+    "- Text: Claude adds on-screen text and text images for your key points.",
+    "- Background elements: Claude puts graphics behind you, in the background of the shot.",
+    "- Motion graphics: Claude animates these into the video.",
+    "- Transitions: Claude adds them between sections.",
+    "- A rules prompt: one prompt that holds all your editing rules, so Claude applies them to every video. The prompt is the final block on this page.",
     "## How to set it up",
-    "1. Install Claude Code on the computer where your raw clips live.",
-    "1. Create a Google Drive folder with one place for raw clips and one for finished videos.",
-    "1. Write down your look once (captions, fonts, colours, pacing) and give it to Claude Code as standing instructions.",
-    "1. Ask Claude Code to edit a clip to that look and save the result in the finished folder.",
-    "1. Watch the result in Google Drive and send back any changes in plain English.",
-    "1. Connect your Instagram and TikTok accounts to Metricool.",
-    "1. Schedule the approved video in Metricool with your caption.",
-    "Watch out: review every finished video yourself before it is scheduled, because the assistant can get captions or cuts wrong.",
+    "1. Record your talking-head clip as you normally would and keep the original file.",
+    "1. Open Claude Code, or Claude with a model that can edit video, and pick Opus 5.5.",
+    "1. Write down your editing rules in one place: which icons, text, background graphics, motion graphics and transitions you want, and where they go.",
+    "1. Give Claude your clip and the rules prompt, and ask it to produce an edited version.",
+    "1. Watch the result and name what to change (a missing icon, text in the wrong place, a transition that is too busy), then ask Claude to fix only that.",
+    "1. Save the version of the prompt that worked, so your next video starts from it.",
+    "1. Export or finish the video in the editor you already use, such as CapCut, and post it.",
+    "Watch out: do not pay for a course before you have tried this; the rules prompt does the work, so spend your time getting the rules right rather than learning editing software.",
     "## Prompt to build your own",
-    "```\nYou are my video editing assistant. I am a <your role> who posts short vertical videos to <Instagram / TikTok>.\nBuild a repeatable workflow in which you edit my raw clips into finished reels. I use Claude Code or ChatGPT (Codex), Google Drive for storing clips, and Metricool for scheduling.\nDo the following:\n1. Ask me for my look: caption style, fonts, colours, pacing, and anything that must never appear on screen.\n2. Write that look into a standing instructions file you will read before every edit.\n3. Take a raw clip from <input folder> and edit it with ffmpeg to that look: trim dead air, add captions, export 9:16.\n4. Save the finished video to <output folder> and tell me what you changed, as bullet points.\n5. Wait for my approval before anything is scheduled.\nConstraints: plain English, no paid tools beyond what I already have, and never publish anything without my approval.\nReturn: the standing instructions file, the exact steps to run the workflow, and a short checklist for reviewing each video before I schedule it in Metricool.\n```"
+    "```\nYou are my video editor. I will give you a talking-head clip for a short vertical video (<platform, e.g. Instagram Reels or TikTok>). Edit it using motion design and motion graphics.\nAdd the following, timed to what I say:\n- Icons that match the words I am saying.\n- On-screen text and text images for my key points.\n- Graphics in the background behind me.\n- Motion graphics and transitions between sections.\nMy editing rules:\n<list your rules: style, colours, fonts, how busy it should look, anything to avoid>\nMy tools: <Claude Code or Claude, plus ffmpeg or CapCut if you have them>. My clip is <file name or location>.\nConstraints: keep my original audio and timing, keep text inside the safe area of a vertical video, and do not overload any single moment with effects.\nReturn the edited video, plus a short list of every effect you added and when, so I can ask you to change specific ones.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813087c6c541604615b6"
 }
