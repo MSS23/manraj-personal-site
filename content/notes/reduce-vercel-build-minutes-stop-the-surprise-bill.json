@@ -21,18 +21,22 @@
   "cover": "/notes/reduce-vercel-build-minutes-stop-the-surprise-bill/cover.jpg",
   "views": 393,
   "guide": [
-    "This cuts your Vercel bill by lowering the build machine size and stopping every GitHub push from triggering a build. You need a Vercel account with a project connected to a GitHub repository.",
-    "1. Open the Vercel dashboard, go to Usage and look at build minutes per project to find which projects spend the most.",
-    "1. Open that project's Settings, go to the build and deployment section and find the build machine setting.",
-    "1. Change the build machine from the fastest option (turbo) to the lowest one if you can wait a little longer for each deploy.",
-    "1. Decide which pushes deserve a build, for example only the main branch, or only commits that change the app itself rather than notes or docs.",
-    "1. Add that rule to the project with Vercel's Ignored Build Step, a short script or command that tells Vercel to skip the build when a push doesn't need one.",
-    "1. Push a small change on a branch you excluded and check that Vercel skips the deployment.",
-    "1. Push a real change to the branch you kept and check that it still builds and deploys.",
-    "1. Look at build minutes again after a week or two to confirm the numbers have dropped.",
-    "Watch out: the fastest build machine is the default on new projects and the minutes add up quickly, so check both settings when you first create a site, not after a surprise bill.",
+    "This page gives you the two Vercel settings that stop build minutes quietly running up a bill: a lower build machine and fewer builds from GitHub pushes.",
+    "## The two settings",
+    "- Lowest build machine setting: new projects can start with a faster, turbo-style build machine, and the build minutes it uses add up very quickly. Put it on the lowest setting if you can wait a little longer for a new deployment to go through.",
+    "- Not every GitHub push triggers a build: add a rule so only the pushes you actually want deployed start a Vercel build, because builds rack up quickly when every push runs one.",
+    "- Why it matters: there have been months where the Vercel bill came out far higher than expected. The platform is still great to host and deploy on, and easy to set up.",
+    "## How to set it up",
+    "1. Open your project in the Vercel dashboard and go to its build settings.",
+    "1. Find the build machine option and switch it from the faster, turbo-style setting to the lowest one.",
+    "1. Redeploy once and note how much longer the deployment takes, to confirm you can live with the wait.",
+    "1. Open the Git settings for the project, where Vercel links to your GitHub repository.",
+    "1. Add a rule so that not every GitHub push starts a build, for example by limiting which branches or changes are built.",
+    "1. Push a small change that should not deploy and check in the Deployments list that no build started.",
+    "1. Check your Vercel usage page after a few days to see build minutes falling.",
+    "Watch out: leaving the turbo-style build machine on, and letting every GitHub push trigger a build, is how build minutes add up and the bill ends up far higher than expected.",
     "## Prompt to build your own",
-    "```\nYou are helping me reduce my Vercel build minutes without breaking deployments. I use Vercel with a GitHub repository, and my project is <project name> using <framework, e.g. Next.js>.\nDo the following:\n1. Explain where to find the build machine setting in the Vercel project settings, and which option is the cheapest. I am happy to wait longer for deploys.\n2. Write an Ignored Build Step script for my project that skips the build unless the push is to <branch to always build> or changes files in <folders that affect the app>. It must exit with the code Vercel expects for skip and build, and must still build if it cannot work out what changed.\n3. Show me exactly where to paste the script in the Vercel dashboard, or how to set it in the project config file if that is cleaner.\n4. Give me a short test plan: one push that should be skipped and one that should build.\n5. Tell me which Vercel usage page to check afterwards to confirm build minutes fell.\nKeep the explanation in plain English, number the steps, and warn me about anything that could stop a needed deploy from running.\n```"
+    "```\nYou are helping me reduce my Vercel build minutes so I stop getting surprise bills. I deploy a website or web application on Vercel from a GitHub repository, and I am not an expert, so explain each step in plain English.\nPlease do the following:\n1. Tell me exactly where in the Vercel dashboard I set the build machine to its lowest setting for <project name>, and what trade-off I accept (slower deployments).\n2. Help me add a rule so that not every GitHub push triggers a Vercel build. My repository is <repository name> and the pushes that should deploy are <for example: only the main branch, or only changes to the app folder>.\n3. Give me the exact settings, or the ignore-build configuration, needed for that rule, and show a short example for my project type, <framework, for example Next.js>.\n4. List the checks I should run afterwards to confirm builds are being skipped when they should be, and where to see my build minute usage.\nKeep the answer short, number the steps, and flag anything that could stop a needed deployment from running.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48173a2ccf8bf577fe042"
 }

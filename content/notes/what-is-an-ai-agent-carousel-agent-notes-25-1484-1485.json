@@ -20,6 +20,25 @@
   "slides": [],
   "cover": null,
   "views": 678,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the guide to build your first AI agent: one question in, four steps, and an answer out.",
+    "## The four steps",
+    "- The question: you ask one plain-English question, for example \"Do I need an umbrella in London today?\". This is the only thing you type.",
+    "- Step 1, understand: the AI model reads the question and works out what it needs to know and which tool could supply it.",
+    "- Step 2, use a tool: the agent calls a tool, here a weather lookup, to get real data instead of guessing.",
+    "- Step 3, read the result: the model reads what the tool returned and checks it answers the question.",
+    "- Step 4, answer: the agent replies in plain English. An agent is a model that can take these steps itself rather than just chat.",
+    "## How to set it up",
+    "1. Pick one question with a checkable answer, such as today's weather in your city.",
+    "1. Open ChatGPT (Codex) or Claude Code, whichever you already have.",
+    "1. Choose one free weather data source with a public API for the agent to call as its tool.",
+    "1. Ask the assistant to write a small script that sends your question to the model, lets the model call the weather tool, and passes the result back.",
+    "1. Run it with your question and watch the four steps happen in order.",
+    "1. Compare the answer with a weather website to confirm the tool was really used.",
+    "1. Add a second tool only once the first question works every time.",
+    "Watch out: keep your first agent to one question and one tool. An agent with many tools is harder to debug, and you can't tell whether a wrong answer came from the model or the tool.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build my first AI agent. I am not a developer, so explain each step in plain English.\nBuild a small agent that answers one question: <my question, e.g. \"Do I need an umbrella in <my city> today?\">.\nThe agent must work in four steps and print each one as it happens:\n1. Understand the question and decide which tool it needs.\n2. Call the tool: <a free public weather API or other data source I have access to>.\n3. Read the tool's result and check it answers the question.\n4. Reply to me in one or two plain sentences.\nConstraints:\n- Use <ChatGPT/Codex or Claude Code> and <my programming language, or \"whichever is simplest\">.\n- One tool only, with no extra features.\n- Keep any API key in an environment variable, never in the code.\n- If the tool fails or returns nothing, say so instead of guessing.\nReturn the full code, the exact commands to run it, and a short test: three example questions with the answers I should expect.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4817db97ae52fca603931"
 }

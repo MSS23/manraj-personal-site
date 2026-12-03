@@ -30,8 +30,26 @@
   "cover": "/notes/black-friday-deals-check-5-shops-first-motion/cover.jpg",
   "views": 657,
   "guide": [
-    "1. Pick the exact product and copy its link from Amazon or another shop. For a Nintendo Switch 2 the card must be microSD Express.\n2. Open an AI agent that can browse the web, such as Muse, Instinct or Grok Bot (what each can do depends on your country and plan).\n3. Say what you need in one line, for example \"I need a microSD Express card for my Switch 2\", and paste the link.\n4. Paste the prompt below and let it search.\n5. Open the top results yourself and check the exact model, seller, delivery cost and returns.\nWatch out: some shops block agents, so give the product name as well as the link, and only let an agent pay if you trust the service, set a spending limit and make it ask before every purchase.",
-    "## Prompt to build your own\n```\nFind the best possible deal for this product: <product link>.\nProduct name and exact model: <name>. I am in <country> and my budget is <amount>.\nSearch the web and compare at least 5 trusted shops. Match the exact model, not a lookalike.\nReturn a table with: shop, price, delivery cost, delivery date, returns policy and link.\nCompare each price with the usual price where you can find it, and flag discounts that look fake.\nSay which one you would pick and why. Do not sign in, add to basket or buy anything unless I say so.\n```"
+    "This page gives you the prompt that sends an AI agent across at least five shops, so you compare price, delivery and returns side by side instead of trusting the first Black Friday price you see.",
+    "## The prompt",
+    "This is a prompt to paste into an AI agent. The final block on this page is that exact prompt. It does these things:",
+    "- Names the exact product, such as a microSD Express card for a Switch 2, so the agent compares the right item.",
+    "- Takes the product link, so the agent starts from the item you actually looked at.",
+    "- Asks for the best deal across the whole web, not just the shop you started on.",
+    "- Checks at least five shops.",
+    "- Puts price, delivery and returns side by side for each shop.",
+    "- Makes the agent ask you before it buys anything, because some agents can purchase for you.",
+    "## How to set it up",
+    "1. Pick an AI agent to run it, such as Muse, Instinct or Grok Bot.",
+    "1. Write down the exact model of what you want, for example a microSD Express card for a Switch 2.",
+    "1. Copy the product link from the shop page you were looking at.",
+    "1. Paste the model, the link and the prompt into the agent.",
+    "1. Ask for the best deal across the web, checking at least five shops.",
+    "1. Ask for price, delivery and returns side by side, one row per shop.",
+    "1. Tell the agent to ask you before it spends any money.",
+    "Watch out: if the agent can buy for you, make it stop and check with you first, and keep the exact model and link in the prompt so it does not compare a different product.",
+    "## Prompt to build your own",
+    "```\nYou are a shopping agent. Find me the best deal on this exact product: <exact product name and model>. Here is the link to the one I was looking at: <product link>.\nSearch the whole web, not just one shop. Check at least five different shops. For each shop, give me the price, the delivery cost and time, and the returns policy, side by side in a table with one row per shop. Say which shops you checked and which one you recommend, with the reason.\nRules:\n- Only compare the exact model I named. Do not substitute a similar product, and flag anything that looks like a different version.\n- If you cannot reach five shops, tell me how many you did check.\n- Do not buy anything. Even if you are able to purchase for me, stop and ask me first, and wait for my yes.\nReturn the table, your recommendation, and the links to each shop page.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481e8b12df157b55c54a1"
 }

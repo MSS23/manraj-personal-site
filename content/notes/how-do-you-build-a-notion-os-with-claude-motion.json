@@ -27,8 +27,6 @@
   "cover": "/notes/how-do-you-build-a-notion-os-with-claude-motion/cover.jpg",
   "views": 270,
   "guide": [
-    "This sets up a Notion workspace where one board holds every idea and Claude drafts the script, on-screen shots and camera angle for each; you need a Notion account and Claude (the app or Claude Code) with access to Notion.",
-    "1. In Notion, create one database called \"Ideas\" with properties for status, type (content, career, learning, travel) and a link field.",
     "1. Add a short template page to each entry with headings for Script, On-screen shots and Camera angle.",
     "1. Connect Claude to your Notion workspace using the Notion connector (MCP), and give it access to that database only.",
     "1. Ask Claude to build the rest of the workspace: separate sections for content, career, learning and travel, each linked back to the Ideas board.",

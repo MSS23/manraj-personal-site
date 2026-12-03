@@ -20,6 +20,28 @@
   "slides": [],
   "cover": "/notes/learn-while-vibe-coding-ask-claude-why/cover.jpg",
   "views": 771,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the questions to ask your coding agent so you learn why it makes each decision while you vibe code, instead of accepting whatever it picks.",
+    "## The questions to ask your coding agent",
+    "- Ask it to explain what it is doing as it goes, so you understand what is happening in your project rather than only watching it build.",
+    "- Ask why it chose each piece of the stack, for example: \"Why am I hosting this on Supabase?\" The same question applies to GCP, AWS or Azure.",
+    "- Ask why it picked any decision you did not make yourself. If you let the agent decide, you need to know the reason.",
+    "- Ask it to explain the deployment cycle: deploying on Vercel, keeping code on GitHub, version control and what git is.",
+    "- Ask what assumptions each suggestion rests on, so you can spot ones that are not true for your project.",
+    "- Rebut it when you disagree: say \"I don't like this approach because of assumptions X, Y and Z\", then go back and forth. That exchange is where you learn most.",
+    "- Ask yourself whether you could justify each decision to someone who judges your work, even though an AI agent did the building.",
+    "To use this as a prompt, paste the final block into your coding agent. It is the instruction that makes the agent explain and defend its choices.",
+    "## How to set it up",
+    "1. Open the coding agent you build with, such as Claude Code or ChatGPT (Codex), on the project you are working on.",
+    "1. Tell it at the start to explain what it is doing and why, before and while it makes changes.",
+    "1. For each choice of host, database or cloud provider, ask why it picked that one over the alternatives.",
+    "1. Ask what assumptions the choice depends on, and check them against your real situation.",
+    "1. Push back where an assumption is wrong or does not apply, and let the agent revise its plan.",
+    "1. Ask it to walk you through how the project is deployed and versioned, using Vercel, GitHub and git.",
+    "1. Before you ship, write down in your own words why each major decision was made, so you can justify it to anyone who asks.",
+    "Watch out: do not let the agent decide silently; if you cannot explain why a decision was made, you do not yet understand your own project.",
+    "## Prompt to build your own",
+    "```\nYou are my coding agent for a project I am building: <describe the project in one sentence>. I use <Claude Code / ChatGPT (Codex)>, and I want to learn while we build rather than just receive working code.\nRules for this session:\n1. Before each significant step, tell me what you are about to do and why, in plain English for someone who is not an expert.\n2. Whenever you choose a tool, host, database or cloud provider (for example Supabase, GCP, AWS, Azure, Vercel or GitHub), explain why you chose it over the alternatives that fit <my budget, skills and goals>.\n3. State the assumptions behind each decision, and tell me which ones I should check against my real situation.\n4. If I disagree, treat it as a discussion. Re-evaluate your assumptions, then either defend the choice or change it.\n5. Explain how our code is deployed and versioned, including what git does.\nAt the end, give me a short summary table of every decision made, the reason for it, and the assumption it depends on, so I can justify it to anyone who reviews my work.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48142a257d1b0a018a3f3"
 }

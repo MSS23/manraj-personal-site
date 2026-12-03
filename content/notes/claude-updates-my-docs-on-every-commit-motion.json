@@ -20,6 +20,27 @@
   "slides": [],
   "cover": "/notes/claude-updates-my-docs-on-every-commit-motion/cover.jpg",
   "views": 781,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the agent skill that has Claude update your docs on every commit, so a new teammate reads current docs on day one.",
+    "## The agent skill",
+    "An agent runs on each commit and follows five rules. Paste the prompt at the end of this page into ChatGPT (Codex) or Claude Code to build it.",
+    "- It reads the diff: the agent looks at what changed in the commit.",
+    "- It updates the README and docs for what changed: only the parts the diff affects.",
+    "- It adds one line on why: a short reason for the change, so readers get the intent as well as the result.",
+    "- It leaves docs the diff does not touch alone: no rewrites of unrelated pages.",
+    "- It commits the docs with the code: docs and code change in the same step, so the docs never fall behind.",
+    "## How to set it up",
+    "1. Choose the repo to test on, since the advice is to try it on one repo for a week.",
+    "1. Write the agent skill as a short instruction file in Claude Code that states the five rules above.",
+    "1. Tell the agent to read the diff of the current commit before it edits anything.",
+    "1. Have it update the README and the docs pages that the diff affects.",
+    "1. Have it add one line on why next to each change it documents.",
+    "1. Make it leave any docs the diff does not touch as they are.",
+    "1. Run it so the docs are committed together with the code in the same commit.",
+    "1. Review the doc changes it makes for a week, then decide whether to roll it out to your team.",
+    "Watch out: do not let the agent rewrite docs the diff does not touch, or every commit becomes a noisy docs change nobody reviews.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build an agent skill for Claude Code that keeps documentation current on every commit in my repo, <repo name>.\nMy tools: <Claude Code or ChatGPT/Codex>, Git, and the docs I already keep in the repo (<README, docs folder, other doc files>).\nBuild the skill as a short instruction file with these five rules:\n1. Read the diff of the current commit before doing anything else.\n2. Update the README and docs only for what the diff changed.\n3. Add one line on why the change was made.\n4. Leave docs that the diff does not touch alone.\n5. Commit the doc changes together with the code, in the same commit.\nConstraints:\n- Do not rewrite or reformat unrelated documentation.\n- Keep each \"why\" line to one sentence.\n- Work in British English if my docs use it: <yes or no>.\n- If the diff changes nothing the docs describe, make no doc changes and say so.\nReturn: the full text of the skill file, where to save it so <Claude Code or my agent tool> picks it up, how to trigger it on each commit, and a short checklist for testing it on one repo for a week.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813d8c38e5b46394cd5c"
 }

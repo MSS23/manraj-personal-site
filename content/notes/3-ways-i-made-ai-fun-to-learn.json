@@ -21,18 +21,22 @@
   "cover": "/notes/3-ways-i-made-ai-fun-to-learn/cover.jpg",
   "views": 833,
   "guide": [
-    "Build a small app or site around something you already care about, using an AI coding assistant to do the heavy lifting. You need ChatGPT (Codex) or Claude Code, and an idea from your own interests.",
-    "1. Pick one thing you love, such as travel, collectables, food, finance or fashion, and write down the single problem you want solved.",
-    "1. Describe the project to ChatGPT (Codex) or Claude Code in plain English and ask for the smallest working version first.",
-    "1. Choose a simple shape: a social app for travel, a tracker that totals what a collection is worth, or a website for a local business you like.",
-    "1. Run what the assistant builds on your own computer and tell it what is wrong or missing, one change at a time.",
-    "1. Store your data (for example your collection and what you paid) in a database such as Supabase, so the tracker can add up value and cost.",
-    "1. Put the finished site online with Vercel so you can share a real link.",
-    "1. Keep going on the same project, since a project you care about is what keeps you learning.",
-    "Watch out: Don't learn AI just to learn it; pick a project you care about first, or you will stop when it gets hard.",
+    "This page gives you the three projects behind the post, so you can pick something you care about and build your own version with AI.",
+    "## The three projects",
+    "- A travel social media app, built because I love travelling. It joins my interest in travel with my interest in AI and technology.",
+    "- A Pokémon card portfolio tracker, built as a CRM-style system. It records what each card cost, how much I have invested and what the collection is worth now, so I know my allocation in Pokémon cards. It began as a personal project, and I was looking at building it out for enterprises that want to track stocks or cards in the same way.",
+    "- A gelato website for a gelateria I enjoy going to.",
+    "- The rule behind all three: start with what you care about and bring AI into it. Finance, fashion and football work too. Don't learn AI just to learn it, make it fun.",
+    "## How to set it up",
+    "1. Write down one thing you care about, such as travel, finance, fashion or football.",
+    "1. Pick one of the three shapes: an app, a tracker that follows what something costs and is worth, or a website for a place you like.",
+    "1. Describe it to ChatGPT (Codex) or Claude Code in a few plain sentences, with who it is for and what it should do.",
+    "1. Let the assistant build a first version and run it on your own machine.",
+    "1. Add one feature at a time, such as saved items, prices or photos, and test each before the next.",
+    "1. Publish it with a host such as Vercel once it works.",
+    "Watch out: don't learn AI for the sake of learning it. If the project isn't about something you care about, it turns into homework.",
     "## Prompt to build your own",
-    "```\nYou are helping me build my first AI-assisted project. I am not a professional developer, so explain each step in plain English and keep the code simple.\nProject: <describe the thing you want, e.g. a tracker for my <collection> that shows what it is worth, or a website for <local business I like>>.\nMy interest: <the topic I care about>.\nTools I have: <ChatGPT (Codex) or Claude Code>, a computer that can run <Node.js or Python>, and accounts on <Supabase for data, Vercel for hosting, or none yet>.\nWhat to build: the smallest working version first, with these features only: <feature 1>, <feature 2>, <feature 3>. Do not add anything else until I ask.\nConstraints: free tiers only, no secrets pasted into code, and keep the folder structure easy to follow.\nReturn: a short plan, the exact commands to run on my computer, the files with full code, how to test that it works, and the next three improvements I could ask for.\n```",
-    "I left out any step about going viral or posting the project, since the source only covers building it. Step 5 and 6 (Supabase, Vercel) are my suggestions as common routes. The post doesn't say which tools Manraj used for these three projects."
+    "```\nYou are helping me build a small project with AI so that learning it stays fun. I'm a beginner and I use <ChatGPT / Codex / Claude Code>.\nThe project: <a travel app / a tracker for my collection / a website for a place I like>. It is about <the thing I care about>, and the person using it is <me / customers / friends>.\nStart by asking me up to five short questions about what it should do. Then propose the smallest first version in plain English and list the screens or pages it needs. Build that first version using simple, popular tools, and tell me exactly how to run it on my computer. If it needs to store data, such as items, prices or amounts invested, suggest the simplest option and explain it in one line.\nConstraints: no jargon without a one-line explanation, build in small steps, and stop after each step so I can check it works before we move on. When the first version works, suggest three features I could add next, ordered from easiest to hardest, and explain how I could publish it for free or cheaply.\nReturn: the plan, the code, the run instructions, and the next three feature ideas.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48112bb28e915bf3d90ca"
 }

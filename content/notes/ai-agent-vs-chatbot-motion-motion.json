@@ -21,7 +21,23 @@
   "cover": "/notes/ai-agent-vs-chatbot-motion-motion/cover.jpg",
   "views": 861,
   "guide": [
-    "1. Pick one boring job you repeat every week, for example turning tomorrow's to-do list into calendar blocks.\n2. Write the job as instructions: the input (your list), the rule (one block per item, mornings first) and the output (events in your calendar).\n3. Give an AI tool access to the one place the result must land, your calendar, and nothing else.\n4. Ask for the to-do list, then add one line: \"Schedule each item into my calendar tomorrow.\"\n5. Check the calendar, not the chat. If nothing changed outside the chat window, you still have a chatbot.\n6. Fix the instructions where it got a time or a title wrong, then run the same job again tomorrow.\n7. Only when it works twice in a row, add a second job."
+    "This page shows how to set up your first AI agent: one that takes the job and does it outside the chat window, instead of only replying.",
+    "## The setup",
+    "- A chatbot replies: you ask, it answers, then it stops. Ask for tomorrow's to-do list and you get a list, and that is all.",
+    "- An agent has two things: the instructions and the job. The instructions say how to behave. The job is the outcome it must deliver.",
+    "- An agent takes that same to-do list and puts every item in your calendar. The list is the input, and the calendar is where the work lands.",
+    "- The test: did anything happen outside the chat window? If nothing did, it is a chatbot. If something did, it is an agent.",
+    "## How to set it up",
+    "1. Pick the one job you want handled, such as turning tomorrow's to-do list into calendar entries.",
+    "1. Write the instructions in plain English: what the agent reads, what it must produce, and what it must never touch.",
+    "1. Choose an assistant that can use tools, such as ChatGPT (Codex) or Claude Code.",
+    "1. Connect it to the app where the result should land, such as your calendar, so it can write there and not only talk.",
+    "1. Give it the same list you would normally ask a chatbot for, and ask it to put every item in the calendar.",
+    "1. Open the calendar and check that every item is there, with the right day and time.",
+    "1. Apply the test: did anything happen outside the chat window? If not, the connection is missing.",
+    "Watch out: a good answer in the chat is not proof of an agent. Only count it when the action happened in the other app.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build my first AI agent, not a chatbot. The agent must act outside the chat window.\nThe job: take <the input I give it, e.g. tomorrow's to-do list> and put every item into <the app where results should land, e.g. my calendar>.\nTools I have: <ChatGPT / Codex or Claude Code>, <the app and account I use>.\nPlease do the following:\n1. Write the agent's instructions in plain English: what it reads, what it creates, and what it must never change or delete.\n2. Explain how to connect the agent to <the app> so it can create entries itself, and what permissions it needs. Keep them as narrow as possible.\n3. Give me a short test plan: one sample input, what should appear in <the app>, and how I check that every item arrived.\n4. Tell me how to confirm that something happened outside the chat window.\nConstraints: no extra features, ask before anything that edits or deletes existing entries, and explain each step so a beginner can follow.\nReturn the instructions, the setup steps and the test plan.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cf87f0c231ff11d1f6"
 }

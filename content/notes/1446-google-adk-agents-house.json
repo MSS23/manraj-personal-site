@@ -7,7 +7,7 @@
   "episode": null,
   "pillar": null,
   "hook": "",
-  "keyword": null,
+  "keyword": "ADK",
   "summary": "Metricool: scheduled Wed 11 Nov 13:00 IG + TikTok",
   "body": [
     "Metricool: scheduled Wed 11 Nov 13:00 IG + TikTok"
@@ -20,6 +20,25 @@
   "slides": [],
   "cover": null,
   "views": 711,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the starting setup for building AI agents with Google's Agent Development Kit (ADK), the framework the post is about.",
+    "## The setup",
+    "- Google Agent Development Kit (ADK): an open-source framework for defining an AI agent in code, with its instructions, the tools it can call and the model behind it.",
+    "- Agent: one unit in ADK. You give it a name, a model and a plain-English instruction describing its job.",
+    "- Tools: ordinary functions the agent can call, such as looking something up or saving a result.",
+    "- Several agents: ADK lets one agent hand work to others, so each agent keeps a single job.",
+    "- Coding assistant: ChatGPT (Codex) or Claude Code writes the first version from the prompt at the bottom of this page.",
+    "## How to set it up",
+    "1. Install Python and create a clean project folder with its own virtual environment.",
+    "1. Install Google's ADK package with pip and add your model API key as an environment variable, never in the code.",
+    "1. Write one agent in ADK with a name, a model and a short instruction that states its single job.",
+    "1. Add one tool as a plain function with a clear description, so the agent knows when to call it.",
+    "1. Run the agent locally with ADK's built-in development interface and test it with a few real requests.",
+    "1. Add a second agent for a separate job and let the first agent pass work to it.",
+    "1. Deploy once it behaves, for example on Vercel or another host you already use, with the key stored as a secret.",
+    "Watch out: keep each agent to one job and test it on its own before you connect agents together, or you will not be able to tell which one is wrong.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build an AI agent with Google's Agent Development Kit (ADK) in Python. I am not a developer, so explain each step in plain English.\nGoal: <what the agent should do, in one sentence>.\nTools and accounts I have: <for example Python installed, a Gemini API key, Google Drive, Notion>.\nBuild the smallest working version:\n1. A project folder with a virtual environment, a requirements file and the exact install commands.\n2. One ADK agent with a name, a model and a clear instruction limited to a single job.\n3. One tool, written as a plain Python function with a docstring, that does <the one action the agent needs>.\n4. The command to run it locally in ADK's development interface, and three test requests to try.\n5. A short note on how to add a second agent for <a second job> and hand work to it.\nConstraints: keep the API key in an environment variable, ask me before adding any extra library, and keep the code short and commented. Return the file list, the full code for each file, the commands in order, and one thing to check if it fails.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813c87b1ccdab3fd7db5"
 }

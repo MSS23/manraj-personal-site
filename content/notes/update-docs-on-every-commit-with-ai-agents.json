@@ -20,6 +20,24 @@
   "slides": [],
   "cover": "/notes/update-docs-on-every-commit-with-ai-agents/cover.jpg",
   "views": 730,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the agent skill that updates a project's documentation every time someone commits code, so a new teammate gets the full context of the code base from day one.",
+    "## The skill",
+    "- The problem: several people push code to GitHub, the documentation falls behind, and someone joining three months in has none of the context the code has built up.",
+    "- The fix: an AI agent skill that updates the documentation every time someone commits code.",
+    "- The payoff: a new teammate can add value quickly instead of struggling with stale docs.",
+    "- The principle: once you understand how agents operate, put the right infrastructure in place so whoever joins can reach their full potential with AI agents.",
+    "- To use it, paste the prompt at the end of this page into ChatGPT (Codex) or Claude Code and it will build the skill for your project.",
+    "## How to set it up",
+    "1. Put your project in a GitHub repository that the whole team pushes to.",
+    "1. Decide which documents must always match the code, such as the README and any setup or architecture notes.",
+    "1. Write an agent skill in Claude Code or Codex that reads the latest commit and updates those documents to match.",
+    "1. Trigger the skill on every commit, for example with a Git hook or a step in your GitHub workflow.",
+    "1. Have the agent commit the updated documents, so the team can review them like any other change.",
+    "1. Ask a new teammate to read only the documents and tell you what is missing, then improve the skill.",
+    "Watch out: documentation is only useful to a new joiner if it is current, so make the update automatic on every commit rather than something people have to remember.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build an AI agent skill that keeps my project documentation up to date on every commit.\nMy setup: a GitHub repository called <repo name>, a team of <number> people who push code to it, and I use <Claude Code or ChatGPT Codex>. The documents that must always match the code are <list, e.g. README, setup guide, architecture notes>.\nBuild:\n1. A skill that reads the latest commit's changes, then updates only the documents that are affected, keeping the existing tone and structure.\n2. A trigger that runs the skill on every commit, using a Git hook or a GitHub workflow, whichever fits my setup better.\n3. A rule that the agent commits its documentation changes separately, so the team can review them.\nConstraints: never invent features that are not in the code, never delete documentation without saying why, and keep each update short.\nReturn the skill file, the trigger configuration, and step-by-step instructions to install both. Then give me a short checklist for testing it on one small commit.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481689e4cc56f85769578"
 }

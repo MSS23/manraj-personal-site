@@ -21,8 +21,23 @@
   "cover": "/notes/ai-engineer-infrastructure-nxtlvl-motion/cover.jpg",
   "views": 837,
   "guide": [
-    "1. Write down every tool your agent will touch and what data goes in and out of each.\n2. Read the documentation of each tool before you connect it: what it needs to log in, what limits it has, what format it returns.\n3. Find where the data actually lives. Enterprise databases can sit on PostgreSQL, on a separate database machine, or in a cloud environment such as Azure.\n4. Map how your agent will reach each system: which connection, which credentials, which permissions.\n5. Give the agent the context to finish the task: the table meanings, the rules and one worked example.\n6. Run one small task end to end before you build more.\nWatch out: a personal project with one data source hides all of this. Do not assume the enterprise setup will behave the same way.",
-    "## Prompt to build your own\n```\nI am a developer starting as an AI engineer. I will build an agent that works with <my company's systems>.\nList the tools and data sources it must reach: <databases, APIs, docs>.\nFor each one, give me a checklist: where it lives (cloud, separate machine, local), how to connect, what access I need, and which parts of its documentation I must read first.\nThen draw a simple map of how the agent reaches each system, and list the context the agent needs to finish <the task>: definitions, rules, one worked example.\nReturn: the checklist per system, the map as a text diagram, and the context file as markdown. Keep each part short.\n```"
+    "This page gives you the five things I had to learn in my first two weeks as an AI engineer, when the infrastructure turned out harder than the agent.",
+    "## The five things",
+    "- Know how your tools connect: use code to join one tool to the next.",
+    "- Read the docs of each tool: a side project was easy, but enterprise databases are not.",
+    "- Find where the data lives: so far I have met three setups, PostgreSQL, a separate database machine and Azure.",
+    "- Know how your agent reaches each one: each setup needs its own route in.",
+    "- Give it the context to finish the task: the agent needs enough background to complete the job, not just reach the data.",
+    "## How to set it up",
+    "1. List every tool in your workflow and write down which one hands data to which.",
+    "1. Write the code that joins each tool to the next, so the order of what talks to what is explicit.",
+    "1. Read the documentation for each tool before you connect it.",
+    "1. Find where your data actually lives and note whether it is PostgreSQL, a separate database machine or Azure.",
+    "1. Work out how your agent will reach each of those setups, and test that connection on its own before adding the agent.",
+    "1. Give the agent the context it needs to finish the task, then run one real task end to end.",
+    "Watch out: I am only two weeks in, so treat this as an early checklist, and expect enterprise databases to be harder than a side project.",
+    "## Prompt to build your own",
+    "```\nYou are helping me connect an AI agent to the systems my work depends on. I use <ChatGPT/Codex or Claude Code> and my data lives in <PostgreSQL / a separate database machine / Azure>. The task I want the agent to finish is <describe the task>.\nDo this in order:\n1. Ask me which tools are involved, then draw a simple list showing which tool hands data to which.\n2. Write the code that joins each tool to the next.\n3. For each data setup I named, explain how the agent should reach it, and point me to the part of that tool's documentation I should read first.\n4. Write a small test that checks each connection works before the agent is added.\n5. Draft the context the agent needs to finish the task: what the data means, what a finished result looks like and what it must not touch.\nConstraints: keep it simple, use only the tools I have listed, never put passwords or keys in the code (use environment variables), and tell me plainly where you are unsure rather than guessing.\nReturn the connection list, the code, the tests and the context text, each in its own section.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4810b82aad16f3eb7871c"
 }

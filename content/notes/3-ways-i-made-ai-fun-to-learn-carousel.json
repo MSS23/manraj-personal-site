@@ -20,6 +20,25 @@
   "slides": [],
   "cover": null,
   "views": 717,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you a way to make learning AI fun, built around the idea in the post: three ways to turn AI from homework into something you want to keep doing.",
+    "## The three ways",
+    "- The post's three specific ways are not in the source I was given, so this page doesn't name them. Choose your own three, each one a different way of learning with AI.",
+    "- Way one, learn by making: pick a small thing you want to exist and build it with ChatGPT (Codex) or Claude Code, so each lesson ends with something that works.",
+    "- Way two, learn by playing: turn the topic into a game, quiz or challenge that the assistant runs for you.",
+    "- Way three, learn by showing: explain what you built to someone else, or post it, so the learning is shared.",
+    "- Use the prompt at the end of this page to have your assistant turn these three into a plan for your topic.",
+    "## How to set it up",
+    "1. Write down one thing you want to learn about AI and one small result you want by the end of a week.",
+    "1. Open ChatGPT (Codex) or Claude Code and tell it your level, so it explains at that level.",
+    "1. Choose your first way and ask the assistant to turn the topic into a small, buildable task.",
+    "1. Choose your second way and ask the assistant to run it as a quiz or game, scoring your answers.",
+    "1. Choose your third way and decide where you will share the result, such as a note, a post or a message to a friend.",
+    "1. Keep a short log in Notion or any notes app of what worked and what felt boring.",
+    "1. Drop the way that felt like a chore and replace it with a new one.",
+    "Watch out: do not let the assistant do the work for you, because you only learn when you do the steps yourself and use the assistant to explain and check.",
+    "## Prompt to build your own",
+    "```\nYou are my AI learning coach. I want to learn <topic> and I am at <beginner / some experience> level. I have access to <ChatGPT (Codex) / Claude Code> and I can spend <time per day> on it.\nBuild me a one-week plan that uses three different ways of making learning fun:\n1. Learn by making: a small project I can finish, with <tool I have> doing the heavy lifting while I do the key steps myself.\n2. Learn by playing: a quiz or game you run with me, with scoring and gentle hints.\n3. Learn by showing: a short explanation or post I can share about what I built.\nConstraints: plain English, no jargon without a one-line explanation, one task per day, and each day must end with something I can see working or say aloud. Do not give me finished answers when I can try first; ask me questions and check my work instead.\nReturn: the seven-day plan as a table (day, way, task, what done looks like), the first day's task in full, and three questions to ask me so you can adjust the plan.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4816c85c0de381d8ad582"
 }

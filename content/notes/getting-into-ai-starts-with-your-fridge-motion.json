@@ -20,6 +20,27 @@
   "slides": [],
   "cover": "/notes/getting-into-ai-starts-with-your-fridge-motion/cover.jpg",
   "views": 808,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you ideas for your portfolio: four steps that take you from a hobby you already love to an AI project you can show an employer.",
+    "## The portfolio path",
+    "- Pick something you already love: the post's example is cooking. Starting from an interest you care about keeps you building.",
+    "- Take a photo of your fridge and ask AI what to cook: this is practice, not a job yet. It teaches you what AI can and cannot do with a photo.",
+    "- Build that idea into an app: let AI write the code. Your first app is your first portfolio piece.",
+    "- Put AI inside the app: it reads the photo and picks the dish. This is where the jobs are.",
+    "- The roles this points to are AI product builder and AI product manager. Both ask one thing: what did you build?",
+    "- The order matters: use AI first, then build with it.",
+    "The promised ideas list is not in the post beyond this fridge example. The final prompt below asks your assistant to turn your own interest into portfolio ideas.",
+    "## How to set it up",
+    "1. Choose one interest you already love, such as cooking, fitness, music or travel.",
+    "1. Open ChatGPT (or Codex) or Claude Code and use it by hand on that interest, for example by uploading a photo of your fridge and asking what to cook.",
+    "1. Note what worked and what did not, so you know what an app would need to do.",
+    "1. Ask ChatGPT (Codex) or Claude Code to write a simple app around that idea, and run it on your computer.",
+    "1. Add an AI model inside the app so it reads the user's photo and returns a decision, such as the dish to cook.",
+    "1. Publish the app on a host such as Vercel so you can share a link.",
+    "1. Write a short note on what you built, what it does and what you would improve.",
+    "Watch out: do not stop at step 2. Using AI is practice, not a job; the jobs come from building something with AI inside it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build an AI portfolio project. My interest is <your interest, for example cooking>. I have <ChatGPT / Codex / Claude Code> and can run code on my own computer. My technical level is <beginner / some coding>.\nDo this in order:\n1. Suggest five portfolio project ideas based on my interest. For each one, describe a simple version where a user uploads a photo and the app uses AI to read it and make a decision, in the way a fridge photo could lead to a dish suggestion.\n2. Ask me which idea I want, then explain in plain English how the pieces fit together: the app screen, the photo upload, the AI model that reads the photo and the result shown to the user.\n3. Write the code for a first working version, with every step needed to run it locally.\n4. Tell me how to publish it so I can share a link.\n5. Help me write a short summary of what I built, which I can use for an AI product builder or AI product manager application.\nConstraints: keep it small enough to finish in a weekend, use only tools I can get for free or cheaply, and explain each step so I can say what I built.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481919b93ca7e35e5c26e"
 }

@@ -20,6 +20,26 @@
   "slides": [],
   "cover": "/notes/grokbot-reel-ideas-motion-motion/cover.jpg",
   "views": 884,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the setup behind the post: a research bot that finds the best posts in your niche and saves them to Notion, so you stop scrolling competitors for reel ideas.",
+    "## The setup",
+    "- Research bot: you give it your niche (for example, AI creators on Instagram) and it does the competitor research for you.",
+    "- Best posts in your niche: the bot finds the strongest posts for that search, so you don't spend hours in competitors' feeds.",
+    "- Notion: the bot saves the results to Notion, one place to read them.",
+    "- Theirs and Mine: for each saved idea, you keep their version, then replace it with your own story in a Mine version.",
+    "- Your story: your own context is what makes the reel yours, and it is the one thing the bot cannot supply.",
+    "- Optional finish: the post's own reel was silent, scheduled with Metricool and given a trending sound in CapCut.",
+    "## How to set it up",
+    "1. Pick your niche and write it as one search phrase, such as \"AI creators on Instagram\".",
+    "1. Ask ChatGPT (Codex) or Claude Code to build a small research bot, or use an open-source agent framework, that searches that phrase and returns the best posts.",
+    "1. Create a Notion database for ideas with columns for the source post, their idea and your version.",
+    "1. Connect the bot to Notion so each run saves its results as new rows.",
+    "1. Run the bot, then read the saved posts and pick the ideas worth making.",
+    "1. For each pick, copy their idea into your own version, then swap it for your own story.",
+    "1. Film or build the reel from your version, and schedule it in Metricool if you want.",
+    "Watch out: don't post their idea as it is; the research is only the starting point, and your own story is what makes the reel yours.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a competitor research bot for short-form video ideas. I use <ChatGPT/Codex or Claude Code> and I have a Notion account.\nBuild a small bot that:\n1. Takes one niche search phrase, for example \"<my niche on Instagram>\".\n2. Finds the best-performing recent posts for that phrase on <platform>.\n3. Saves each result to a Notion database with these properties: source link, creator, the idea in one sentence, and an empty \"My version\" field.\nConstraints:\n- Use only public, supported tools and the official Notion API. Keep every key in environment variables, never in the code.\n- Do not copy posts word for word. The bot records the idea only, and I add my own story myself.\n- Keep it simple: one script I can run on demand, with clear error messages if the search or the Notion save fails.\nReturn: the full code, the exact Notion database setup, step-by-step instructions to run it, and a short test I can use to confirm the first result lands in Notion.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481999bd7c5d17b23ca70"
 }

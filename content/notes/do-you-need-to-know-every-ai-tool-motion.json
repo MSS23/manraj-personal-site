@@ -20,6 +20,26 @@
   "slides": [],
   "cover": "/notes/do-you-need-to-know-every-ai-tool-motion/cover.jpg",
   "views": 798,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the approach from the post: you don't need to know every AI tool, so pick one, use it for thirty days, then go back and re-test the ones you dropped.",
+    "## The approach",
+    "- You don't need to know every AI tool. Nobody does, and there is a new one every week.",
+    "- It's fine to skip tools. I use Claude every day and still haven't properly tried Google Antigravity.",
+    "- Pick one tool and use it for thirty days.",
+    "- Get comfortable with it and see what comes out of it.",
+    "- Go back to the tool you dropped a year or two ago. It may have been rebuilt since, and it might now sit at the centre of your workflow.",
+    "- One tool is enough. Then check the others again.",
+    "## How to set it up",
+    "1. Choose one AI tool you already have access to, such as Claude, ChatGPT or Google Antigravity.",
+    "1. Write down the date and commit to using only that tool for thirty days.",
+    "1. Use it every day on real work, so you get comfortable with it.",
+    "1. Keep a short note of what the tool produced and what you would not have managed without it.",
+    "1. List the AI tools you tried and dropped a year or two ago.",
+    "1. After the thirty days, re-test one dropped tool on the same kind of work and compare it with your note.",
+    "1. Decide whether it now belongs at the centre of your workflow, and repeat with the next tool when you want to.",
+    "Watch out: don't try to keep up with every new tool, because a tool you dropped a year or two ago may have been rebuilt since, so check it again instead of writing it off.",
+    "## Prompt to build your own",
+    "```\nYou are my AI tool coach. Help me stop chasing every new AI tool and follow a simple routine instead: use one tool for thirty days, then re-test one I dropped earlier.\nMy details:\n- Main tool I will commit to: <tool name>\n- My work or goals: <what I do and what I want AI to help with>\n- Tools I tried and dropped, with roughly when: <list>\n- Tools I have access to: <ChatGPT, Claude, Google Antigravity, other>\nBuild me:\n1. A thirty-day plan with one real task per week that I can do with my chosen tool.\n2. A simple log template where I record what the tool produced each day and what it saved me.\n3. A re-test checklist for one dropped tool, so I can compare it fairly against my log.\n4. A short decision question at the end: does this tool now belong at the centre of my workflow?\nConstraints: plain English, no jargon, no extra tools I haven't named, and keep each task small enough for one sitting. Return the plan, the log template and the checklist as copyable text.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481bf88f9ef41521c548c"
 }

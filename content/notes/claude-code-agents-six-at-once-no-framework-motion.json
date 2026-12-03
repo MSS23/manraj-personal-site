@@ -32,10 +32,25 @@
   "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
   "views": 701,
   "guide": [
-    "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.\n2. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each by typing claude.\n3. Give each session one clear job in its first message, and keep them on different files so they do not overwrite each other.\n4. Way two: in a single chat with Claude, ChatGPT or another LLM, add this line to your prompt: \"Please use a swarm of agents when performing this task.\"\n5. Say what each part is and what you want back, so the sub-agents know when they are done. If your tool has no sub-agents it will answer as one, so use separate terminals instead.\n6. Read the combined result yourself before you use it, and ask for a summary of what each agent did.",
-    "Watch out: parallel agents editing the same file is the usual way this goes wrong. Split the work by file or by folder.",
+    "This page gives you the swarm prompt for running several Claude Code agents at once with no framework, including the rules that stop them clashing over files.",
+    "## The swarm prompt",
+    "- Split the task into separate parts: the example is research, tests and docs.",
+    "- One terminal per part, with Claude Code started in each: six terminals gives you six agents running in parallel.",
+    "- Give every agent its own files: two agents editing one file will clash.",
+    "- Or let one prompt do the split: add the line \"Please use a swarm of agents when performing this task.\" and Claude Code spins up sub-agents.",
+    "- Read the combined result yourself and ask what each agent did.",
+    "- If your tool has no sub-agents, stick with separate terminals.",
+    "- The prompt below splits the work and flags conflicts. It is the final block on this page.",
+    "## How to set it up",
+    "1. Break your job into parts that do not wait on each other, such as research, tests and docs.",
+    "1. Open one terminal window for each part.",
+    "1. Start a Claude Code session in every terminal.",
+    "1. Give each session one job and the list of files it may touch, and tell it to leave everything else alone.",
+    "1. If you are short of windows, add \"Please use a swarm of agents when performing this task.\" to your prompt so Claude Code starts sub-agents.",
+    "1. Once the agents finish, read the combined result yourself and ask each one what it changed.",
+    "Watch out: two agents editing the same file will clash, so decide who owns which file before anything starts. A tool without sub-agents answers as a single agent, so use separate terminals there.",
     "## Prompt to build your own",
-    "```\nPlease use a swarm of agents when performing this task.\nThe task: <what you want done>.\nSplit it into <3 to 6> independent parts, one sub-agent per part:\n- <part 1: e.g. research the options>\n- <part 2: e.g. write the code or draft>\n- <part 3: e.g. check and test the result>\nRules: each sub-agent works only on its own part and its own files; none of them deletes or overwrites another's work.\nWhen every part is finished, combine the results into one answer, list what each sub-agent did, and flag anything that conflicts or that you are unsure about.\n```"
+    "```\nYou are helping me run several AI coding agents in parallel on one job, with no framework. I use <Claude Code or my coding tool> in a terminal, and my project is <describe project and goal>.\nDo the following:\n1. Split the job into separate parts that do not wait on each other. Suggest the split, for example research, tests and docs, and name each part.\n2. For every part, write a short brief I can paste into its own terminal session: one job, the files it may edit, and the files it must not touch.\n3. Check that no file is owned by more than one part. List any overlap and flag it as a conflict, then fix the split so each file has a single owner.\n4. If my tool supports sub-agents, also give me a single version of the prompt that ends with: \"Please use a swarm of agents when performing this task.\"\n5. If my tool has no sub-agents, say so and give only the separate-terminal briefs.\n6. After the work is done, give me a checklist for reviewing the combined result, including asking each agent what it changed.\nReturn the split, the briefs, the conflict check and the review checklist. Keep it plain and short.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48106bb01efaa26cd95b1"
 }

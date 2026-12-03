@@ -21,17 +21,22 @@
   "cover": "/notes/posthog-session-replay-carousel/cover.jpg",
   "views": 707,
   "guide": [
-    "Watch real visitors use your site with session replay, so you can see where they get stuck instead of guessing from page-view counts. You need a live website, a free PostHog account, and ChatGPT (Codex) or Claude Code to add the snippet.",
-    "1. Create a free account at PostHog and make a project for your site.",
-    "1. Copy the project's snippet or API key from PostHog's setup page.",
-    "1. Ask ChatGPT (Codex) or Claude Code to add the PostHog JavaScript snippet to your site's shared layout, so it loads on every page.",
-    "1. Switch on session recordings in PostHog's project settings.",
-    "1. Deploy the change, for example on Vercel, then browse your own site once to confirm a recording appears.",
-    "1. Open Session replay in PostHog and watch a few recordings of real visitors, noting where they hesitate, click repeatedly or leave.",
-    "1. Fix the one place people get stuck, then watch new recordings to check it worked.",
-    "Watch out: Session replay records what visitors type, so mask password, payment and personal fields using PostHog's privacy settings before you publish.",
+    "This page shows you how to stop reading page views and watch what visitors actually do on your site, using PostHog session replay.",
+    "## The setup",
+    "- PostHog: the analytics tool that collects what happens on your site.",
+    "- Session replay: PostHog's recordings of real visits. You watch where a visitor scrolls, clicks and stops, instead of only seeing a page view count.",
+    "Session replay is a PostHog setting, not a prompt or command. The prompt at the end builds the setup for your own site.",
+    "## How to set it up",
+    "1. Create a PostHog account and a new project for your site.",
+    "1. Copy the PostHog install snippet from the project's setup page.",
+    "1. Add the snippet to every page of your site, then publish the change.",
+    "1. Turn on session replay in the PostHog project settings.",
+    "1. Visit your own site once to check that a recording appears in PostHog.",
+    "1. Watch a handful of real recordings and note where visitors stop, hesitate or leave.",
+    "1. Fix the one place most visitors stall, then watch new recordings to see if it worked.",
+    "Watch out: a page view only tells you that someone arrived, not what they did, so judge the site by the recordings and keep password and payment fields masked.",
     "## Prompt to build your own",
-    "```\nYou are helping me add PostHog session replay to my website. My site is <describe site, e.g. a Next.js app> and I deploy it with <hosting, e.g. Vercel>. I have a PostHog account and my project API key is <PROJECT_API_KEY>, stored as an environment variable rather than written into the code.\nPlease:\n1. Install and initialise the PostHog JavaScript library in the shared layout so it runs on every page.\n2. Enable session recording.\n3. Mask all input fields by default, and block recording on these pages or elements: <list pages or fields with personal or payment data>.\n4. Keep the API key in an environment variable and show me where to set it in <hosting>.\nReturn the exact code changes file by file, the settings I need to switch on in the PostHog dashboard, and a short checklist to confirm that a recording appears after I deploy. Do not add any tracking beyond page views and session recording.\n```"
+    "```\nYou are helping me add PostHog session replay to my website so I can see what real visitors do instead of reading page view counts.\nMy site: <describe it: framework or site builder, where it is hosted>\nMy tools: <ChatGPT / Codex or Claude Code>, a PostHog account, and access to my site's code or settings.\nPlease:\n1. Explain in plain English what PostHog session replay records and what it does not.\n2. Give me step-by-step instructions to add the PostHog snippet to every page of my site.\n3. Show me how to turn on session replay in the project settings.\n4. Tell me how to mask sensitive fields such as passwords and payment details.\n5. Give me a quick way to check that a recording appears after I visit my own site.\n6. Give me a short checklist for watching recordings: where visitors stop, hesitate or leave, and which single fix to try first.\nConstraints: use my project key as the placeholder <POSTHOG_PROJECT_KEY> and never ask me to paste secrets into this chat. Keep it simple for a non-developer. Return the code changes first, then the checklist.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48133a453cb1b7d833bd0"
 }

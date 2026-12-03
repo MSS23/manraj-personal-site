@@ -20,6 +20,27 @@
   "slides": [],
   "cover": "/notes/google-adk-agents-the-one-tool-that-changed-how-i-work/cover.jpg",
   "views": 694,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page explains what Google's ADK (Agent Development Kit) is and how its parts fit together, and it points you to the docs.",
+    "## The ADK",
+    "- Agent Development Kit (ADK): Google's open-source framework for building AI agents. You can use it freely.",
+    "- Any model: you can plug in whichever model you want to power an agent.",
+    "- MCP servers: agents can connect to MCP servers, so they can use outside tools and data.",
+    "- Sub agents: one agent can have other agents under it and call them.",
+    "- The example from the post: a planning agent sits at the top and calls a script-writing agent, a research agent and a posting agent.",
+    "- The posting agent is there to publish your ideas or examples to platforms like YouTube, TikTok and Instagram.",
+    "- The docs: Google's own ADK documentation is where you go to learn the framework in full.",
+    "## How to set it up",
+    "1. Open Google's Agent Development Kit documentation and read how an agent is defined.",
+    "1. Choose the model you want your agents to run on and plug it into the ADK.",
+    "1. Connect any MCP servers your agents need, so they can reach the tools they will use.",
+    "1. Build one agent for each job: script writing, research and posting.",
+    "1. Build a planning agent on top and add the other three as its sub agents, so it can call each one.",
+    "1. Give the posting agent access to the platforms you want to publish to, such as YouTube, TikTok or Instagram.",
+    "1. Give the planning agent an idea and check that it calls the right sub agent at each stage.",
+    "Watch out: keep each sub agent to a single job and let the planning agent decide who gets called, rather than one agent doing everything.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a multi-agent setup with Google's open-source Agent Development Kit (ADK). I will work in <ChatGPT/Codex or Claude Code> and I am comfortable with <programming language or \"no code, explain every step\">.\nBuild a planning agent that calls these sub agents:\n1. A research agent that gathers information on <topic>.\n2. A script-writing agent that turns the research into <type of content, e.g. a short video script>.\n3. A posting agent that publishes the result to <platforms, e.g. YouTube, TikTok, Instagram>.\nRequirements:\n- Use any model I choose: <model name>.\n- Connect these MCP servers where useful: <MCP servers I have, or \"none yet\">.\n- Keep each sub agent to one job. The planning agent decides which one to call and in what order.\n- Follow the official ADK documentation for how agents and sub agents are defined.\nReturn the project structure, the code or configuration for each agent, a short explanation of how the planning agent hands work to each sub agent, and the steps to run it and test it with one example idea. Ask me about anything missing before you start.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4814ca8f8e8acb4332262"
 }

@@ -20,6 +20,24 @@
   "slides": [],
   "cover": null,
   "views": null,
-  "guide": null,
+  "guide": [
+    "This page gives you the prompt behind the post: a starting point for using an AI coding assistant to recompile an old game, instead of using it only to write emails.",
+    "## The prompt",
+    "- The idea from the post: AI can do more than write emails, and recompiling old games is one example.",
+    "- The prompt below asks an AI coding assistant to check what you have for an old game, work out how to build it again, and run it on a modern computer.",
+    "- Paste it into ChatGPT (Codex) or Claude Code, fill in the angle-bracket parts, and the assistant will plan and attempt the rebuild with you.",
+    "- The final block on this page is that exact prompt.",
+    "## How to set it up",
+    "1. Pick one old game you want running again and note its name, platform and year.",
+    "1. Gather what you legally have for it, such as source code you own, a open-source release or a decompilation project.",
+    "1. Open Claude Code or Codex in an empty folder and put those files in a separate subfolder.",
+    "1. Paste the prompt below with your details filled in.",
+    "1. Let the assistant list the tools and libraries it needs, then install them yourself after reading the list.",
+    "1. Run the build, paste any errors back to the assistant and repeat until the game launches.",
+    "1. Save the working build steps in a short README so you can repeat them.",
+    "Watch out: only work from files you have the right to use, and read every command the assistant suggests before you run it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me recompile an old game so it runs on a modern computer.\nGame: <game name>, originally for <original platform>, released <year>.\nWhat I have: <source code / open-source release / decompilation project / other files>, and I have the right to use them.\nMy computer: <operating system and version>.\nTools I have: <Claude Code or ChatGPT/Codex>, plus <compiler or other tools, or \"none yet\">.\nDo this in order:\n1. Look through the files and tell me what the game is written in and what it depends on.\n2. List the compiler, libraries and tools needed to build it, and say which are missing on my computer.\n3. Write a step-by-step build plan before running anything.\n4. Walk me through each command, one at a time, and explain what it does.\n5. When the build fails, read the error, explain it plainly and suggest the smallest fix.\n6. Once it runs, write a short README with the exact steps to build and launch it again.\nConstraints: do not download anything or run commands without telling me first. Do not touch files outside this project folder. Use plain English and keep explanations short.\nReturn: the build plan first, then wait for my go-ahead.\n```"
+  ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48130b89eeffb77a4177c"
 }

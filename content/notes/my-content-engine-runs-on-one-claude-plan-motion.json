@@ -20,6 +20,30 @@
   "slides": [],
   "cover": "/notes/my-content-engine-runs-on-one-claude-plan-motion/cover.jpg",
   "views": 773,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the five jobs my content engine runs from one Claude plan, and how to set up your own version.",
+    "## The setup",
+    "- One Claude plan (I use Claude Max) pays for everything, with no team and no stack of tools.",
+    "- Hermes, an agent that every job goes through. Each job starts as a message to it.",
+    "- Telegram is where I send those messages from.",
+    "- Job 1, Carousels: I text Hermes on Telegram and it builds the slides.",
+    "- Job 2, Video edits: Claude cuts the reel on my computer.",
+    "- Job 3, Ideas: it turns my notes into posts, then writes the hook in my voice.",
+    "- Job 4, Competitor research: I send a creator's reel and it breaks down their style.",
+    "- Job 5, Scraping: it pulls public data from the creators I watch, and that data feeds the same system.",
+    "- Review: I still check every post myself.",
+    "## How to set it up",
+    "1. Subscribe to one Claude plan and install Claude Code on the computer you will edit on.",
+    "1. Set up an agent that runs on your Claude plan, and keep every job behind that one agent.",
+    "1. Create a Telegram bot with BotFather and connect it to the agent, so a message starts a job.",
+    "1. Write one instruction per job: build carousel slides, cut a reel, turn notes into posts with a hook in your voice, break down a reel's style, and pull public data.",
+    "1. Point the ideas job at your own notes, and give it examples of your writing so the hooks sound like you.",
+    "1. Let the scraping job collect public data only, and feed the results back into the same system.",
+    "1. Send the agent a test message for each of the five jobs and fix any that fail.",
+    "1. Read every finished post yourself before it goes out.",
+    "Watch out: do not publish anything unchecked. The engine drafts and edits, and you approve every post.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a small content engine that runs on one Claude plan. I have a Claude subscription, Claude Code on my computer, a Telegram account and <my notes location>.\nBuild a single agent that I control by sending messages on Telegram. It must handle five jobs, each started by a message:\n1. Carousels: build the slides for a post on <topic>.\n2. Video edits: cut a reel from <my footage> on my computer.\n3. Ideas: turn my notes into post ideas, then write a hook in my voice using <examples of my writing>.\n4. Competitor research: when I send a creator's reel, break down their style.\n5. Scraping: pull public data only from <list of creators I watch>, and feed it back into the same system.\nConstraints: use only my Claude plan and free or public tools, no team, no paid stack. Nothing publishes by itself: every post comes back to me for approval first.\nReturn: the architecture in plain English, the setup steps in order, the instruction text for each of the five jobs, and a test message I can send for each one.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481819470f34f19c9f4cf"
 }

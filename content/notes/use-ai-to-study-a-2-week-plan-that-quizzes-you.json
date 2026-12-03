@@ -20,6 +20,25 @@
   "slides": [],
   "cover": "/notes/use-ai-to-study-a-2-week-plan-that-quizzes-you/cover.jpg",
   "views": 703,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the learning-plan prompt: a prompt that builds a weekly or 2-week learning plan from what you care about, then quizzes you on it at the end of each day.",
+    "## The learning-plan prompt",
+    "- Learning profile: a separate profile or project in your AI tool where you list what you care about and what has interested you recently.",
+    "- The plan: ask what the learning path looks like, and the AI builds a weekly or 2-week plan of what you need to learn.",
+    "- Daily instructions: each day the AI tells you what to read and which things to question yourself on.",
+    "- Documentation, tutorials and questions: studying here means reading documentation, watching tutorials and asking questions whenever you are curious.",
+    "- The daily quiz: once you say you have finished the day's learning, the AI starts quizzing you on what you learned.",
+    "- The prompt itself is the final block on this page; paste it into ChatGPT (Codex) or Claude Code.",
+    "## How to set it up",
+    "1. Create a separate profile, project or custom assistant in ChatGPT (Codex) or Claude Code and name it your learning block.",
+    "1. Write down the things you care about and what has interested you very recently.",
+    "1. Ask the AI what the learning path looks like and have it build a weekly or 2-week plan.",
+    "1. Each day, follow its answer: read what it tells you to read and question yourself on the topics it names.",
+    "1. Tell the AI when you have completed the day's learning.",
+    "1. Answer the quiz it then gives you on what you learned.",
+    "Watch out: the quiz only starts once you say you have finished, so do not skip that message.",
+    "## Prompt to build your own",
+    "```\nYou are my learning coach. Set up a learning profile for me, then run it day by day.\nMy interests: <things I care about and what has interested me recently>\nPlan length: <1 week or 2 weeks>\nTime per day: <minutes available>\nTool I am using: <ChatGPT (Codex) or Claude Code>\nDo this:\n1. Ask me up to three short questions if my interests are unclear, then wait for my answers.\n2. Build a weekly or 2-week learning plan, one entry per day. Each entry says what to read or watch (documentation, tutorials) and which things I should question myself on.\n3. At the start of each day, tell me that day's entry.\n4. Do not quiz me until I say \"I have completed today's learning\".\n5. When I say that, quiz me on what that day covered, one question at a time. Wait for my answer, tell me if I was right, and explain anything I got wrong.\n6. Keep a short running summary of what I have learned and what I got wrong, so the next day builds on it.\nKeep the plan realistic for my time per day, and use plain English. Return the full plan first, then wait for me to begin day 1.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cd87a8c619893b13c5"
 }

@@ -28,7 +28,27 @@
   "cover": "/notes/google-adk-agents-one-planner-beats-one-giant-agent-motion/cover.jpg",
   "views": 728,
   "guide": [
-    "1. Search \"Google Agent Development Kit (ADK)\" and open the official docs.\n2. Install the ADK and create your first agent with the quickstart.\n3. Pick the model you want to use; the ADK works with any model.\n4. Connect an MCP server if the agent needs outside tools.\n5. List every task in your workflow and group them into 3 jobs that need different instructions.\n6. Create one sub agent per job (for example script writing, research, posting) with a short prompt each.\n7. Create a planning agent and add the sub agents to it.\n8. Tell the planner only to decide who does what, never to do the work itself.\n9. Give the planner one idea and check which sub agent handled each step."
+    "This page gives you the Google ADK and the docs: a way to build one planning agent that calls small agents, instead of one giant agent.",
+    "## The setup",
+    "- Google's open-source Agent Development Kit (ADK): the framework you build the agents in.",
+    "- Any model: you can plug in whichever model you prefer.",
+    "- MCP servers: these are built in, so your agents can connect to outside tools.",
+    "- A planning agent: it decides who does what, and it never posts anything itself.",
+    "- A script-writing agent: it writes the script.",
+    "- A research agent: it does the research.",
+    "- A posting agent: it posts to YouTube, TikTok and Instagram.",
+    "- One job each: when something breaks, you know which agent it was.",
+    "## How to set it up",
+    "1. Install Google's Agent Development Kit and read its docs.",
+    "1. Pick the model you want the agents to use.",
+    "1. Build a script-writing agent, a research agent and a posting agent, each with one job.",
+    "1. Connect the posting agent to YouTube, TikTok and Instagram, using MCP servers where the tool you need offers one.",
+    "1. Build a planning agent and add the three agents to it as sub agents.",
+    "1. Tell the planner to decide which agent does each task and never to post anything itself.",
+    "1. Run a task end to end and watch which agent handles each step.",
+    "Watch out: do not build one giant agent that does everything; give each agent one job so a failure points straight at the agent that caused it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a multi-agent system with Google's open-source Agent Development Kit (ADK). I have <your coding assistant, e.g. ChatGPT Codex or Claude Code> and accounts for <the platforms you post to, e.g. YouTube, TikTok, Instagram>.\nBuild one planning agent that calls three sub agents: a script-writing agent, a research agent and a posting agent. Each sub agent has exactly one job. The planner decides which agent does what and must never post anything itself. Only the posting agent can post, to <your platforms>.\nConstraints:\n- Use ADK for the agents, with <your chosen model> as the model.\n- Use MCP servers for tool connections where a suitable one exists for <your tools>.\n- Keep each agent's instructions short and limited to its one job.\n- Make it easy to see which agent handled each step, so a failure points to one agent.\nReturn: the project structure, the code for the planner and each sub agent, the setup commands, and a short test run for the topic <your topic> that shows which agent did what. Ask me for any account details you need before you start.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cb84b9e8cc890e35be"
 }

@@ -30,8 +30,26 @@
   "cover": "/notes/stop-telling-your-agent-motion/cover.jpg",
   "views": 679,
   "guide": [
-    "1. Write the job in one sentence, including what a good answer looks like: \"Tell me tomorrow's forecast for <your city> in two lines.\"\n2. Open an AI tool that can search the web or use connected apps, such as Claude or ChatGPT.\n3. Give it the connection: turn on web search, or connect a weather service you trust.\n4. Leave the route out. Do not tell it which site to open or which step comes first.\n5. Ask the question plainly: \"What's the weather tomorrow?\"\n6. Check which day it used and which source it names. Open that source and compare.\n7. If it guessed, reply: \"Use your connection, check today's date, then answer again with the source.\"\nWatch out: start with read-only connections, and approve anything that sends, buys or deletes yourself.",
-    "## Prompt to build your own\n```\nHelp me set up a small AI agent with one job: <the question it should answer>. The AI tool I use: <Claude Code or ChatGPT / Codex>. The connection it can have: <web search, weather service or another read-only source>. Write the instruction around the job and the answer format, and leave the agent to choose its own steps. It must work out today's date first, name the source it used, and say it could not find the answer instead of guessing. Ask for my approval before any action that changes something. Return the setup steps, the instruction text and three test questions with what a correct answer looks like.\n```"
+    "This guide shows how to give an AI agent a job and a connection, then let it plan the steps to answer \"what's the weather tomorrow?\" without you telling it where to look.",
+    "## The setup",
+    "- The job: one plain-English question, \"What's the weather tomorrow?\", with no step-by-step instructions.",
+    "- The connection: a tool the agent is allowed to use, such as a weather API.",
+    "- Step 1, the agent works out today's date, so it knows which day \"tomorrow\" means.",
+    "- Step 2, it picks the connection you have given it, the weather API.",
+    "- Step 3, it goes to that connection and fetches the forecast.",
+    "- Step 4, it brings back an answer. Those are 4 steps you never had to type.",
+    "- Your part is 2 things: the job and the connection. Writing out every step, including where to look, is the habit to drop.",
+    "## How to set it up",
+    "1. Choose an agent tool you can use, such as ChatGPT / Codex, Claude Code or an open-source agent framework.",
+    "1. Pick a weather API and get its access details.",
+    "1. Register that API with the agent as a tool or connection it is allowed to call.",
+    "1. Write the job as one plain-English question: \"What's the weather tomorrow?\"",
+    "1. Run the agent without adding steps or telling it where to look.",
+    "1. Read what it did: it should work out today's date, choose the weather API, fetch the forecast and report back.",
+    "1. Reuse the pattern for other jobs by changing only the job and the connection you hand over.",
+    "Watch out: do not write out every step, including where to look, because the agent can plan those itself; give it only the job and the connection.",
+    "## Prompt to build your own",
+    "```\nBuild me a small AI agent that answers one question about the weather using a connection I provide, without me writing out the steps.\nWhat I have: <ChatGPT / Codex or Claude Code>, and access to <weather API name> with <API key or access method>.\nWhat to build:\n- An agent that accepts one plain-English job, for example \"What's the weather tomorrow in <my city>?\"\n- The weather API registered as a tool the agent may call.\n- No hard-coded steps. The agent should work out today's date itself, so it knows which day \"tomorrow\" means, choose the connection, fetch the forecast and report back.\nConstraints:\n- Keep my API key out of the code and out of anything I share; read it from a setting.\n- Give the agent only the job and the connection. Do not tell it where to look.\n- Keep it as small as possible.\nReturn: the full code, how to run it, and a short log showing the four things the agent did: the date it worked out, the connection it picked, the forecast it fetched and the answer it gave.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4810ca88ffdf709d5fdee"
 }

@@ -20,6 +20,25 @@
   "slides": [],
   "cover": "/notes/ai-recompile-games-motion-motion/cover.jpg",
   "views": null,
-  "guide": [],
+  "guide": [
+    "This page gives you the idea behind the post: people are using AI to recompile games, and you can ask the same question about something you assume can't be moved, then test it.",
+    "## The idea",
+    "- Recompiling a game with AI: the AI reads what the game does and how it plays out.",
+    "- The result: the game then runs natively on devices it was never built for.",
+    "- The gap in my own use: I had only used AI for my edits and my carousels, so this sat outside my own lane.",
+    "- The question to ask: what do you think can't be moved?",
+    "- The step after that: test it.",
+    "- Your one: pick a single thing from your own work and write it down in one sentence.",
+    "## How to set it up",
+    "1. List the jobs you already use AI for, so you can see where your own lane ends.",
+    "1. Write down one thing you assume can't be moved, such as a tool, a file or a process that only works in one place.",
+    "1. Describe in plain words what that thing does and how it behaves when it runs.",
+    "1. Give that description to ChatGPT (Codex) or Claude Code and ask whether AI could read it and rebuild it to run somewhere new.",
+    "1. Test the result on the device or platform you actually want it to run on.",
+    "1. Keep a note of what worked and what didn't, then pick your next one.",
+    "Watch out: do not stop at the jobs you already do with AI, and do not decide something can't be moved until you have tested it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me test whether something I assume cannot be moved can actually be moved with AI. I use <ChatGPT (Codex) or Claude Code>.\nThe thing: <describe it in one or two sentences>.\nWhat it does and how it behaves when it runs: <describe it in plain words>.\nWhere it works today: <current device or platform>.\nWhere I want it to run: <target device or platform>.\nWhat I already use AI for: <my current jobs>.\nDo this:\n1. Say what the AI would need to read or understand to rebuild this so it runs natively on the target, and what I must supply.\n2. Give me a step-by-step plan to try it, smallest first.\n3. Tell me how to test the result on the target and what a pass looks like.\n4. List what might stop it working, honestly, and how I would find out quickly.\nConstraints: use only tools I already have, keep the plan short, and do not assume anything about the thing that I have not told you. Ask me a question if something is missing. Return the plan as a numbered list.\n```"
+  ],
   "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4811ea9ebf29ab67cc1fe"
 }

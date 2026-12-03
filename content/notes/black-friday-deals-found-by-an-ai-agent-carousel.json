@@ -21,7 +21,23 @@
   "cover": null,
   "views": 647,
   "guide": [
-    "Versions: 1490-black-friday-ai-agent (house, 7 slides) and 1491-black-friday-ai-agent (manrajtalks, 9 slides). Source reel row: black-friday-ai-agent."
+    "Versions: 1490-black-friday-ai-agent (house, 7 slides) and 1491-black-friday-ai-agent (manrajtalks, 9 slides). Source reel row: black-friday-ai-agent.",
+    "This page gives you the prompt for an AI agent that finds Black Friday deals for you, ready to paste into ChatGPT (Codex) or Claude Code.",
+    "## The prompt",
+    "- The prompt is the final block on this page. Paste it into ChatGPT (Codex) or Claude Code.",
+    "- The agent: an AI assistant that searches for Black Friday deals on your behalf instead of you browsing shop by shop.",
+    "- Your brief: you say what you want to buy and your budget, and the agent works from that.",
+    "- The output: a short list of the deals it found, each with a link so you can check it yourself.",
+    "## How to set it up",
+    "1. Open ChatGPT (Codex) or Claude Code, whichever you already have, with web search switched on.",
+    "1. Write down what you want to buy, your maximum price and the shops you trust.",
+    "1. Paste the prompt from the end of this page and fill in the placeholders in angle brackets.",
+    "1. Run it and read the list it returns, opening every link yourself.",
+    "1. Tell the agent what to drop or look for next, and run it again.",
+    "1. Save the version of the prompt that works so you can reuse it.",
+    "Watch out: an agent can misread a price or miss that a deal has ended, so open each link and confirm the price before you buy.",
+    "## Prompt to build your own",
+    "```\nYou are a deal-finding agent. Search the web for current Black Friday deals on <what I want to buy>.\nMy limits:\n- Maximum price: <budget>\n- Shops I trust: <list of shops, or \"any well-known retailer\">\n- Must-have details: <size, model, features>\n- Country and currency: <for example UK, GBP>\nHow to work:\n1. Search for deals that match my limits. Use only pages you can actually open.\n2. For each deal, check the price on the shop's own page. Do not rely on a search snippet.\n3. Skip anything where the discount is unclear, the shop is unfamiliar, or the sale has ended.\n4. If you cannot confirm a price, say so instead of guessing.\nReturn a table with: product name, shop, price now, the usual price if shown, the date you checked, and the link. Put the best deal first and add one line explaining why. Finish with a short note on anything you could not verify.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481e3891ecd9e38d51817"
 }

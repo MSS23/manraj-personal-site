@@ -20,6 +20,23 @@
   "slides": [],
   "cover": "/notes/ai-agent-vs-chatbot-what-s-the-difference/cover.jpg",
   "views": 716,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the difference between an AI agent and an AI chatbot, using one everyday example: the same to-do list handled by each.",
+    "## The difference",
+    "- AI chatbot: replies to your request with an output or a response. Ask for a list of things for tomorrow's to-do list and it gives you the list, then stops. It tells you what to do in a listed format and does not action anything.",
+    "- AI agent: the brain, the thinking and the job. It has the instructions and performs a task. Given the same ask, it can work out what the list looks like and schedule those actions onto your calendar.",
+    "- The main difference: a chatbot hands you the answer, while an agent acts on it.",
+    "## How to set it up",
+    "1. Pick one small, repeatable job, such as turning a to-do list into calendar entries.",
+    "1. Write the instructions the agent will follow, saying what it should produce and what it should do with it.",
+    "1. Choose a tool to run it: ChatGPT (Codex), Claude Code, or an open-source agent framework.",
+    "1. Connect the agent to the app where the action happens, such as Google Calendar.",
+    "1. Give it the request, for example \"get a list of things for my to-do list for tomorrow\".",
+    "1. Check that it scheduled the items onto the calendar, not just listed them.",
+    "1. Adjust the instructions until the result is what you wanted, then add the next job.",
+    "Watch out: if all you get back is a list, you have a chatbot; an agent needs instructions and a connection to the app where the task happens, so it can do the job and not just describe it.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build my first AI agent, not a chatbot. A chatbot replies with a list. An agent takes the job and does it.\nThe job: take my to-do list for tomorrow and schedule each item onto my <calendar app> calendar, instead of only listing the items.\nI have access to: <ChatGPT (Codex) / Claude Code / agent framework>, and <calendar app>.\nBuild it with these parts:\n1. Instructions: tell the agent its job, what to produce, and what action to take with it.\n2. A connection to <calendar app> so it can create events itself.\n3. A test request: \"Get a list of things for my to-do list for tomorrow and put them on my calendar.\"\nConstraints:\n- Keep it to this one job.\n- Show me the proposed calendar entries and ask me to confirm before it creates anything.\n- Explain each step in plain English.\nReturn: the instructions, the setup steps for my tools, and a short check I can run to confirm it scheduled the items rather than only listing them.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48190996ec7c66a95388d"
 }

@@ -21,17 +21,22 @@
   "cover": null,
   "views": 719,
   "guide": [
-    "This turns a vague idea into a working build by making the AI ask you questions first, so it stops guessing. You need ChatGPT (or Codex) or Claude Code, and an idea you can describe in a sentence.",
-    "1. Open ChatGPT, Codex or Claude Code and state the idea in one or two plain sentences, without asking it to build anything yet.",
-    "1. Tell the assistant to interview you: one question at a time, and no building until it has asked everything it needs.",
-    "1. Answer each question honestly, including \"I don't know\", so it can suggest a default rather than invent one.",
-    "1. Let it cover who the thing is for, what goes in, what should come out, and what counts as done.",
-    "1. Ask it to summarise your answers as a short spec and correct anything it got wrong.",
-    "1. Only then tell it to build from that spec, and ask it to build the smallest working version first.",
-    "1. Test the result against the \"done\" line you agreed in step 4, and go back to the assistant with what is missing.",
-    "Watch out: if you skip the interview and ask for the whole build in one go, the AI fills every gap with its own guesses, and you only find out after it has built the wrong thing.",
+    "This page gives you the idea from the post: stop asking AI to build it, and let it interview you first.",
+    "## The idea",
+    "- Don't open with \"build me X\". A one-line request leaves the AI to guess everything you left out.",
+    "- Ask the AI to interview you instead. It asks the questions and you answer them.",
+    "- Build only once the interview is done, so the AI works from your answers and not from guesses.",
+    "- This works in ChatGPT (Codex) or Claude Code. The final block is a prompt that starts the interview.",
+    "## How to set it up",
+    "1. Open ChatGPT (Codex) or Claude Code in a fresh chat.",
+    "1. Write one or two sentences on what you want to make, and nothing more.",
+    "1. Tell the assistant not to build anything yet and to interview you first.",
+    "1. Answer the questions it asks, one at a time, in your own words.",
+    "1. Ask it to summarise your answers as a short brief and correct anything it got wrong.",
+    "1. Only then ask it to build from the approved brief.",
+    "Watch out: if you jump straight to \"build it\", the AI fills the gaps with guesses, so keep the interview before the build.",
     "## Prompt to build your own",
-    "```\nYou are my product interviewer and then my builder. I want to build <one-sentence description of what I want>. The people who will use it are <who it is for>. I have access to <ChatGPT / Codex / Claude Code, plus any other tools or accounts I use>.\nDo not write any code or produce any build yet. First, interview me. Ask one question at a time and wait for my answer before the next. Cover who it is for, what goes in, what should come out, what tools or accounts I already have, what must never happen, and how we will know it is done. If I say I do not know, propose a sensible default and ask me to confirm it. Stop asking when you could build it without guessing.\nThen write a short spec in plain English from my answers: the goal, the inputs, the outputs, the steps in order, and the definition of done. Ask me to confirm or correct it.\nOnce I confirm, build the smallest working version that meets the spec. Return the finished build, a short list of the steps to run it, and a list of anything you assumed. Use British spelling and plain English, and do not add features I did not ask for.\n```"
+    "```\nI want to build <what I want to make> for <who it is for>. I have access to <ChatGPT / Codex / Claude Code and any other tools I use>.\nDo not build anything yet. Interview me first. Ask one question at a time and wait for my answer before the next. Cover the goal, who it is for, what a good result looks like, what I already have, and any limits on time, budget or tools. If an answer is vague, ask a follow-up instead of assuming.\nKeep going until you have enough to build it without guessing. Then write a short brief of my answers and ask me to confirm or correct it. Once I confirm, build <the thing I want>, and tell me which of my answers each part of it came from.\nUse plain English and avoid jargon.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481448a3ce28fb95e6a81"
 }

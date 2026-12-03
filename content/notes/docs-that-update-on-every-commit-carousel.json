@@ -20,6 +20,23 @@
   "slides": [],
   "cover": null,
   "views": 685,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the agent skill idea from the post: a shared set of written instructions that an AI coding assistant follows, so everyone's code benefits the whole team.",
+    "## The agent skill",
+    "- The aim: make sure your code benefits everyone, not only the person who wrote it.",
+    "- The team: 5 developers working from the same instructions.",
+    "- The timeframe: 3 months in, long enough to see what the shared instructions fixed and what they missed.",
+    "- The skill: a written set of instructions the assistant (Claude Code, Codex or an open-source agent) loads when a task matches. It holds the team's rules so every developer's assistant behaves the same way.",
+    "## How to set it up",
+    "1. Write down the 5 to 10 rules you keep repeating in code reviews, such as naming, tests and error handling.",
+    "1. Save them as one skill file in the repository, so Claude Code or your chosen agent loads them when they apply.",
+    "1. Start the skill with a one-line description of when it should be used, so the assistant picks it up for the right tasks.",
+    "1. Add one short example of good output and one of bad output for each rule.",
+    "1. Ask every developer on the team to use the skill, then compare what the assistant produces for each person.",
+    "1. Review the skill with the team once a month and edit it when a rule keeps being broken or no longer helps.",
+    "Watch out: keep the skill about the team's shared standards, not one person's habits, or it will help the author and nobody else.",
+    "## Prompt to build your own",
+    "```\nYou are helping me write an agent skill for a small team of developers. We use <Claude Code / Codex / other agent> and our code lives in <GitHub / other repository>.\nGoal: a single skill file that makes everyone's code benefit the whole team, so the assistant produces consistent work whoever is using it.\nDo this:\n1. Ask me up to 5 questions about our stack, our review habits and the mistakes we repeat.\n2. Draft the skill file with: a one-line description of when to use it, then <number> rules, each with a short good example and a short bad example.\n3. Keep the file under <number> lines and write it in plain English.\n4. Suggest where in the repository to save it so every developer's assistant loads it.\n5. Give me a 3-task checklist to test that the skill changes the assistant's output.\nConstraints: do not add rules I have not mentioned, do not include secrets or private details, and flag anything you are unsure about.\nReturn the skill file, the save location and the test checklist.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dc9fdbc7a688457d27"
 }

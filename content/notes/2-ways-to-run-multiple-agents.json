@@ -28,15 +28,22 @@
   "cover": "/notes/2-ways-to-run-multiple-agents/cover.jpg",
   "views": 725,
   "guide": [
-    "1. Pick a task that splits into parts that do not depend on each other, for example research, writing tests and updating docs.",
-    "1. Way one: open one terminal window per part (up to six is easy to watch) and start a Claude Code session in each.",
-    "1. Give each session one clear job in its first message, and keep them on different files so they do not overwrite each other.",
-    "1. Way two: in a single chat with Claude, ChatGPT or another LLM, add this line to your prompt: \"Please use a swarm of agents when performing this task.\"",
-    "1. Say what each part is and what you want back, so the sub-agents know when they are done. If your tool has no sub-agents it will answer as one, so use separate terminals instead.",
-    "1. Read the combined result yourself before you use it, and ask for a summary of what each agent did.",
-    "1. Watch out: parallel agents editing the same file is the usual way this goes wrong. Split the work by file or by folder.",
+    "This page gives you the prompt for running multiple agents: two simple ways, six Claude Code terminals in parallel or one line that asks for a swarm of sub-agents.",
+    "## The prompt and the two ways",
+    "- Way 1, six terminals: open 6 terminals with a Claude Code session in each, so 6 agents run in parallel, each on its own piece of the work.",
+    "- Way 2, a swarm line: add \"please use a swarm of agents when performing this task\" to your prompt. Claude, ChatGPT or any LLM tool that supports sub-agents will spin them up for you.",
+    "- The prompt is the swarm line itself, and the final block below holds the exact wording to paste.",
+    "- The three-part routine: split your task into parts, give each terminal one part (or add the swarm line), then check the combined result.",
+    "## How to set it up",
+    "1. Write down the big task and split it into parts that do not depend on each other.",
+    "1. Open 6 terminals, one for each part, and start a Claude Code session in each.",
+    "1. Give each session one part of the task, so all 6 agents work in parallel.",
+    "1. Or, in a single Claude Code or ChatGPT session, add \"please use a swarm of agents when performing this task\" to your prompt and let the tool spin up sub-agents.",
+    "1. Read each agent's output when it finishes.",
+    "1. Check the combined result as a whole, and fix any gaps or clashes between the parts.",
+    "Watch out: the swarm line only works in a tool that supports sub-agents, and the results still need checking together at the end.",
     "## Prompt to build your own",
-    "```\nPlease use a swarm of agents when performing this task.\nThe task: <what you want done>.\nSplit it into <3 to 6> independent parts, one sub-agent per part:\n- <part 1: e.g. research the options>\n- <part 2: e.g. write the code or draft>\n- <part 3: e.g. check and test the result>\nRules: each sub-agent works only on its own part and its own files; none of them deletes or overwrites another's work.\nWhen every part is finished, combine the results into one answer, list what each sub-agent did, and flag anything that conflicts or that you are unsure about.\n```"
+    "```\nPlease use a swarm of agents when performing this task.\nTask: <describe the big task in one or two sentences>.\nI use <Claude Code / ChatGPT with Codex> and I have <number of terminals or sessions> available.\nDo the following:\n1. Split the task into independent parts, with no more than <number of parts> parts.\n2. If you support sub-agents, spin up one sub-agent for each part and run them in parallel. If you do not, tell me, and give me one separate prompt for each part so I can paste each into its own terminal session.\n3. When the parts are done, combine the results and check them together for gaps, clashes or repeated work.\nConstraints: <anything the agents must not touch, such as files, folders or tools>. Keep each part small enough to finish on its own.\nReturn: the list of parts, a short summary of what each agent did, the combined result, and anything I need to check by hand.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e48104a8f9d443dad59f17"
 }

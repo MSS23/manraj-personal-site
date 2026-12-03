@@ -20,6 +20,22 @@
   "slides": [],
   "cover": null,
   "views": 752,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the habit from the post: don't blindly vibe code, and make Claude explain why before you accept what it builds.",
+    "## The habit",
+    "- Don't accept code you can't explain: if Claude wrote it and you can't say why it works, you don't yet own it.",
+    "- Make Claude explain why: for each choice it makes, ask for the reason in plain English before you move on.",
+    "- Treat the explanation as part of the output: the code and the reasoning arrive together, and you review both.",
+    "## How to set it up",
+    "1. Open Claude Code, or ChatGPT (Codex) if that is what you use, in the project you are building.",
+    "1. Describe what you want built in plain English, as you would for any vibe-coding session.",
+    "1. Before it writes code, ask Claude to say what it plans to do and why it chose that approach.",
+    "1. After it writes code, ask Claude to walk through each change and give the reason for it.",
+    "1. Question anything you don't follow and ask for a simpler explanation until you can repeat it back.",
+    "1. Only then run, keep or ship the change.",
+    "Watch out: don't blindly vibe code. If you accept changes you can't explain, you can't fix them when they break.",
+    "## Prompt to build your own",
+    "```\nYou are my coding assistant. I am building <what you are building> using <your tools, e.g. Claude Code or ChatGPT Codex>. I am not an expert developer, and I want to understand everything you build rather than accept it blindly.\nWork in this order:\n1. Before writing any code, tell me in plain English what you plan to do and why you chose that approach over the alternatives.\n2. Write the code in small steps, not all at once.\n3. After each step, explain what each change does and why it is needed, in language a <your background, e.g. non-technical business owner> can follow.\n4. Flag anything that is a risk, a guess or a shortcut, and say why.\n5. Stop after each step and ask whether I understand before you continue.\nConstraints: no jargon without a one-line definition, and do not change files I have not asked you to change.\nReturn: the plan with reasons, then the code for the first step with an explanation of every change.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c9a592fae67d6eee6f"
 }

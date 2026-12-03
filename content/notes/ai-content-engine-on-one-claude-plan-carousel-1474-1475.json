@@ -18,6 +18,22 @@
   "slides": [],
   "cover": null,
   "views": 45,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows how to run an AI content engine on a single Claude plan, with one subscription doing the work instead of a pile of separate tools.",
+    "## The stack",
+    "- One Claude plan: the single subscription the whole content engine runs on, so there is one bill and one place to manage it.",
+    "- Claude Code: the part of that plan that works from your own machine, so the engine can read your notes and write its output as files. This is the only addition to the post's one-plan claim, and it ships with the Claude plan.",
+    "## How to set it up",
+    "1. Pick one Claude plan from Anthropic and sign up, so everything below draws on the same subscription.",
+    "1. Write down the content jobs you repeat each week, such as ideas, scripts, captions and replies.",
+    "1. Install Claude Code and open it in an empty folder that will hold the engine.",
+    "1. Save your notes, past posts and style rules in that folder as plain text files, so Claude can read them every time.",
+    "1. Ask Claude Code to do one job at a time against those files, and write each result to its own file.",
+    "1. Read and edit every output yourself before it goes anywhere public.",
+    "1. Once a job works reliably, ask Claude Code to write its steps into a short instruction file, so the next run starts from the same place.",
+    "Watch out: do not add a second paid tool for each job. The point is that one plan covers the engine, so check the plan's usage limits before you give it more work.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a small AI content engine that runs entirely on my one Claude plan. I use Claude Code, and I have no other paid AI tools.\nSet up a working folder for the engine. It should hold: a notes file with my ideas, a style file describing how I write (tone, spelling, words to avoid), and an output folder where each finished piece is saved as its own file.\nMy content jobs are: <list your repeated jobs, e.g. ideas, scripts, captions>. My platforms are: <your platforms>. My topic area is: <your topic>.\nBuild one reusable instruction file for each job, so I can run it again later and get the same kind of result. Each instruction file should read my style file and notes file first, then write the result to the output folder.\nConstraints: no extra paid services, no automatic posting, and I approve every output before it is published. Keep the setup as simple as it can be.\nReturn: the folder layout, the contents of every file you create, and a short list of the commands I run each week.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dda686ebf10f4aca32"
 }

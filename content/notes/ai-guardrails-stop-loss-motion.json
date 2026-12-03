@@ -20,6 +20,25 @@
   "slides": [],
   "cover": "/notes/ai-guardrails-stop-loss-motion/cover.jpg",
   "views": 1570,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page explains what AI guardrails are: the limits you set before an AI agent runs, so it can't cost you more than you chose to risk.",
+    "## The three guardrails",
+    "- Stop loss: a limit on how much a trading bot can lose. Without one, a bot holding $2k can lose all of it.",
+    "- Spend cap: a ceiling on what the AI is allowed to spend.",
+    "- Human sign-off: a point where a person must approve before the AI acts.",
+    "- Each one is set before the AI runs, not after something goes wrong.",
+    "- The same rule holds for any process you hand to AI.",
+    "## How to set it up",
+    "1. List every process you plan to hand to an AI agent, such as a trading bot, a spending task or an automated message.",
+    "1. Write down the most you are willing to lose or spend on each one before you start.",
+    "1. Set a stop loss in the trading platform or bot settings so the maximum loss is fixed in advance.",
+    "1. Set a spend cap in the billing or budget settings of any tool the agent can pay for.",
+    "1. Add a human sign-off step so a person approves any action above your limit.",
+    "1. Test the limits with a small amount before the agent runs on the real figure.",
+    "1. Press go only once all three limits are in place.",
+    "Watch out: a bot with no stop loss is not a bug, it is a missing limit, and you are the one responsible for what it does.",
+    "## Prompt to build your own",
+    "```\nYou are helping me set guardrails before I hand a process to an AI agent. The process is: <describe the process, e.g. a trading bot or automated spending>. The most I am willing to lose or spend is <amount and currency>. The tools I use are <list tools, e.g. my trading platform, ChatGPT or Claude Code, a spreadsheet>.\nBuild me a guardrail plan with three parts: a stop loss (a hard limit on how much can be lost), a spend cap (a ceiling on what the agent can spend), and a human sign-off (a step where I approve any action above a threshold). For each one, tell me exactly where to set it in my tools, what number to use based on my maximum, and how to test it with a small amount first.\nConstraints: every limit must be set before the agent runs, none may rely on the agent policing itself, and the plan must work without writing code unless I say otherwise.\nReturn a checklist I can follow in order, plus one sentence on what each guardrail protects me from.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48140ba88dc9830e598c3"
 }

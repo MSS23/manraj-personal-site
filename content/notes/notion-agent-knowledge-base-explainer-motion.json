@@ -20,6 +20,27 @@
   "slides": [],
   "cover": "/notes/notion-agent-knowledge-base-explainer-motion/cover.jpg",
   "views": 797,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page shows what the shared Notion workspace looks like: one place that three AI agents read and write, so none of them starts from zero.",
+    "## The workspace",
+    "- Three agents, one workspace: one writes content through Telegram, Claude handles actions and learning, and a third plans travel. They never talk to each other. They only read and write the same Notion workspace.",
+    "- A start page: every agent opens the same page first, so each one begins with the same context.",
+    "- A rulebook: one guide says where everything gets filed, so every agent saves things in the same places.",
+    "- A daily log: every run adds one row to a log, so any agent can see what has already been done.",
+    "- Corrections: when something is fixed, the rule behind the fix is saved too, so the mistake is not repeated.",
+    "- Skills: 27 skills, enabled for every agent.",
+    "- One guardrail: nothing is deleted without approval.",
+    "## How to set it up",
+    "1. Create one Notion workspace for all your agents and add a start page that holds who you are, what you are working on and where things live.",
+    "1. Write a single operating guide in Notion that says where each kind of output gets filed, and link it from the start page.",
+    "1. Create a Notion database for the daily log, with one row per agent run: date, agent, what it did and a link to the result.",
+    "1. Create a corrections page or database where each fix is saved as a rule the agents must follow next time.",
+    "1. Turn your repeatable instructions into Notion skills and enable the same set for every agent.",
+    "1. Connect each agent to the workspace (Claude through the Notion connector, others through the Notion API or an MCP server) and tell each one to open the start page first.",
+    "1. Add a rule to the guide that agents must ask before deleting, archiving or moving anything.",
+    "Watch out: do not let agents talk to each other or keep private memory, because the shared workspace is the only source of truth, and nothing gets deleted without your approval.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a shared Notion workspace that several AI agents read and write, so none of them starts from zero.\nI use <my agents, e.g. Claude Code, a Telegram bot, a travel planner> and I have a Notion account with <API access / MCP connector>.\nBuild this structure and return it as step-by-step setup instructions plus the text of each page:\n1. A start page every agent opens first, with my role, current projects and links to everything else.\n2. An operating guide that says where each type of output is filed.\n3. A daily log database with one row per agent run: date, agent, action, link to result.\n4. A corrections page where each fix is saved as a reusable rule.\n5. A list of <number> skills, written as short reusable instructions, enabled for every agent.\nConstraints: agents never talk to each other, they only read and write this workspace. Agents must ask me before deleting, archiving or moving anything. Never store passwords or API keys in Notion. Use plain English and keep each page short.\nAlso return a one-paragraph instruction I can paste into each agent telling it to open the start page first and log every run.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481439f85e29f26db71da"
 }

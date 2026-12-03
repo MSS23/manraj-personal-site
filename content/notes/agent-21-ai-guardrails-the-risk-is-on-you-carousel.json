@@ -21,17 +21,20 @@
   "cover": null,
   "views": 89,
   "guide": [
-    "This guide shows how to put guardrails around an AI tool before it can act on your behalf. You need an AI assistant (ChatGPT, Codex or Claude Code) and a list of the things you would not want it to do unchecked.",
-    "1. List what could go wrong if the AI acts on its own, such as sending the wrong email, deleting a file, spending money or posting something public.",
-    "1. Sort each risk by how hard it is to undo, and mark anything irreversible as needing your approval first.",
-    "1. Give the AI only the access it needs, using read-only permissions or a separate test account where the tool allows it.",
-    "1. Write the rules into the assistant's instructions (a custom instruction in ChatGPT, or a CLAUDE.md file in Claude Code), including what it must never do and when it must stop and ask.",
-    "1. Add a human approval step before any action that sends, publishes, pays or deletes, for example by having the assistant draft the action and wait for your confirmation.",
-    "1. Test the rules with a deliberately risky request and check that the assistant refuses or asks before acting.",
-    "1. Review what the AI actually did after each run and tighten the rules wherever it came close to crossing a line.",
-    "Watch out: the AI does not take responsibility for the risk, you do, so set the guardrails before you give it any access.",
+    "This page gives you the guardrails idea from the post: the risk of running AI is yours, so you set the limits before you run it.",
+    "## The guardrails",
+    "- The myth: \"AI is smart enough to handle the risk for you.\" It is not, so do not rely on it.",
+    "- The reality: the risk sits with you, not with the AI tool.",
+    "- The one rule: set guardrails first, before the AI runs, not after something goes wrong.",
+    "## How to set it up",
+    "1. Write down every task you want ChatGPT (Codex), Claude Code or any other AI agent to do for you.",
+    "1. Next to each task, note what could go wrong and who would be affected.",
+    "1. Set limits before the first run: give the AI access only to what the task needs, and work on a copy of your files or data.",
+    "1. Require your own approval before anything outward-facing happens, such as sending, publishing, deleting or spending.",
+    "1. Run it once, check the result yourself, and tighten the limits before you let it run again.",
+    "Watch out: do not assume the AI will catch its own risks. The post's point is that the risk is on you, so the guardrails go in before you run it.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up guardrails before I let an AI assistant work on <task, e.g. managing my inbox or publishing posts>. I use <ChatGPT, Codex or Claude Code>, and the assistant will have access to <tools or accounts it can touch>.\nFirst, list the realistic risks if the assistant acts without supervision, and rank each by how hard it is to undo. Then write a set of instructions I can paste into the assistant's settings. They must cover: what it may do freely, what it must never do, and which actions need my explicit approval before it proceeds (anything that sends, publishes, pays or deletes). Suggest the narrowest permissions I should grant for <tools or accounts>, such as read-only access or a test account.\nFinally, give me three deliberately risky test requests I can try to confirm the guardrails hold, and a short checklist for reviewing what the assistant did after each run. Keep everything in plain English, avoid jargon, and tell me clearly if any guardrail cannot be enforced by the tool and has to rely on my own checking.\n```"
+    "```\nYou are helping me put guardrails around an AI workflow before I run it. I use <ChatGPT / Codex / Claude Code> and the task is <describe the task, e.g. drafting and sending customer emails>.\nDo the following:\n1. Ask me up to five questions about what the AI will have access to (files, accounts, tools) and what could go wrong.\n2. List the risks for this task, who each one affects, and how serious it is.\n3. For each risk, propose one guardrail I can set before the first run: a permission limit, a test copy of the data, or a step where I must approve before anything is sent, published, deleted or paid for.\n4. Write a short checklist I can follow before every run, and a short review step for after each run.\nConstraints: <tools I have>, <what must never happen>, <who needs to approve>. Do not assume the AI will manage the risk itself; I carry the risk. Use plain English and keep the whole answer under one page.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7b177e145ee191406"
 }

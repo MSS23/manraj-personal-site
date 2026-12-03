@@ -20,16 +20,22 @@
   "cover": null,
   "views": 283,
   "guide": [
-    "This is a quick cross-check: you give an AI assistant your taxi booking and your flight details, and it flags anything that doesn't match, such as the wrong airport. You need ChatGPT or Claude, your taxi confirmation and your flight confirmation.",
-    "1. Open your taxi confirmation (email, app screen or text) and copy the pickup, drop-off, date and time.",
-    "1. Open your flight or train confirmation and copy the departure airport, terminal, date and time.",
-    "1. Paste both into ChatGPT or Claude and ask it to compare them line by line.",
-    "1. Ask it to list every mismatch (airport, terminal, date, time) and to say \"unclear\" where the text doesn't tell it, rather than guess.",
-    "1. Check any mismatch against the official booking with the taxi firm or airline, and correct it with them directly.",
-    "1. Repeat the check whenever a booking changes, and before any trip where a mistake would be costly.",
-    "Watch out: the assistant only knows what you paste in, and it can misread similar airport names, so treat its answer as a prompt to check the original booking, not as proof.",
+    "This page shows how an AI assistant caught a taxi heading to the wrong airport, and how you can set up the same check for your own trips.",
+    "## The check",
+    "- The situation: a taxi was heading to the wrong airport for the trip.",
+    "- The catch: an AI assistant spotted the mismatch before it cost the trip.",
+    "- The idea to copy: give an AI assistant the trip details and the taxi's destination, and have it compare the two.",
+    "- The prompt for this is the last block on this page.",
+    "## How to set it up",
+    "1. Collect your trip details in one place: the flight confirmation or booking email, with the airport name and code.",
+    "1. Collect the taxi details: the booking confirmation or the destination shown in the taxi app.",
+    "1. Open ChatGPT (Codex) or Claude Code and paste both sets of details in.",
+    "1. Ask the assistant to compare the airport on the flight with the airport the taxi is heading to, and to flag any mismatch.",
+    "1. Ask it to check the terminal or departure point too, because large airports have more than one.",
+    "1. Run the check again if the taxi is changed or rebooked.",
+    "Watch out: do not assume the taxi booking is right because it was confirmed. Compare it against the flight itself, and check the airport name and code, not just the city.",
     "## Prompt to build your own",
-    "```\nYou are helping me check a journey booking for mistakes before I travel. I will paste two things: my taxi or transfer confirmation and my <flight, train or ferry> confirmation.\nCompare them and return a table with these rows: pickup location, drop-off location (including the exact airport or station name and terminal), date, time, and passenger name. For each row, show what each document says and mark it as Match, Mismatch or Unclear.\nRules: use only the text I give you. If something is missing or ambiguous, mark it Unclear and say what I should look up. Do not guess, and do not assume two similarly named airports or stations are the same place. Pay particular attention to cities with more than one airport.\nAfter the table, give a short list of the mismatches in order of urgency, and a one-line message I could send to <taxi company or airline> to correct each one. Keep the language plain and British English.\nHere are my documents:\nTaxi: <paste taxi confirmation>\nTravel: <paste flight or train confirmation>\n```"
+    "```\nYou are my travel double-checker. I will paste two things: my trip confirmation (flight or train booking, including the airport or station name and code, the date and the departure time) and my taxi booking or the destination shown in the taxi app.\nYour job:\n1. Extract the departure airport or station from the trip confirmation, with its code and terminal if given.\n2. Extract the destination the taxi is going to.\n3. Compare them and say clearly: MATCH or MISMATCH.\n4. If they mismatch, name both places, say which one looks wrong, and tell me what to do next, such as telling the driver or rebooking.\n5. Flag anything unclear, such as two airports serving the same city, a missing terminal, or a pickup time that looks too late for the departure time.\nI have access to <ChatGPT or Claude Code>. My trip details are: <paste flight or booking confirmation>. My taxi details are: <paste taxi booking or destination>.\nKeep the answer short: the verdict first, then the reasons in three bullets at most. Do not guess details I have not given you. If something is missing, ask me for it.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f7b674dfdd69e94085"
 }

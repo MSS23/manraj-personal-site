@@ -20,6 +20,21 @@
   "slides": [],
   "cover": null,
   "views": 709,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the 30-day one-tool plan: you don't need to know every AI tool, you pick one and use it for 30 days.",
+    "## The 30-day one-tool plan",
+    "- One tool: choose a single AI tool and ignore the rest for the whole period.",
+    "- 30 days: commit to using that tool for 30 days before you judge it or consider switching.",
+    "- No need to know every AI tool: the plan assumes you will not keep up with every new release, and that is fine.",
+    "## How to set it up",
+    "1. Write down one task in your work or business that you repeat every week and would like AI to help with.",
+    "1. Choose one AI tool you can already get, such as ChatGPT (Codex) or Claude Code, and drop every other tool from your list for now.",
+    "1. Put a 30-day start date and end date in your calendar so the commitment has a clear finish.",
+    "1. Use the tool on your chosen task every day, and note in a document what worked and what did not.",
+    "1. On day 30, read your notes and decide whether to keep the tool, change how you use it, or pick a different one.",
+    "Watch out: don't switch tools halfway through because a new one is trending. The plan only works if you stay with one tool for the full 30 days.",
+    "## Prompt to build your own",
+    "```\nYou are my AI coach. I want to follow a 30-day plan using exactly one AI tool, <TOOL NAME>, instead of trying to learn every AI tool.\nMy role or business: <WHAT I DO>\nThe repeated task I want help with: <TASK>\nTime I can spend each day: <MINUTES>\nTools I already have: <ChatGPT / Codex / Claude Code / OTHER>\nBuild me a 30-day plan that uses only <TOOL NAME>. Constraints: plain English, no jargon, no extra tools, one small action per day, and a short note to write down each day about what worked and what did not. Keep each day's action to what fits in <MINUTES>.\nReturn: a table with one row per day (day number, the action, what to note down), a short review checklist for day 30, and three questions to ask myself on day 30 to decide whether to keep the tool, change how I use it, or pick another one.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481a58e3dd4b237d2f852"
 }

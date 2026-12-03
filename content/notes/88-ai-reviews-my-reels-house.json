@@ -21,17 +21,23 @@
   "cover": null,
   "views": 257,
   "guide": [
-    "Use AI to study creators you admire, turn what you learn into a checklist, then have it review your own videos against that checklist. You need a ChatGPT or Claude account, the videos or transcripts of creators you respect, and your own videos.",
-    "1. Pick a handful of creators whose videos you admire and collect a few of their best videos, as links, transcripts or screen recordings.",
-    "1. Give them to ChatGPT or Claude and ask what the videos have in common: how they open, how fast they move, how they are edited and how they close.",
-    "1. Ask the assistant to turn those findings into a checklist covering hooks, pacing and style.",
-    "1. Add your own video, as a transcript or an upload where the tool accepts video, and ask for a review against the checklist.",
-    "1. Ask for the answer as two short lists: \"do this\" and \"stop doing this\", each tied to a moment in your video.",
-    "1. Apply the changes in your editor, such as CapCut, and run the next video through the same review.",
-    "1. Update the checklist as you learn what works for your own audience.",
-    "Watch out: the checklist describes what makes other people's videos work, so use it to improve your own style and don't copy their scripts or delivery.",
+    "This page shows how to get AI to review your own reels against your competitors' reels, so you learn from their videos instead of only watching them.",
+    "## The review",
+    "- Your reels: the set of your own videos the AI judges, as transcripts, captions or the files themselves.",
+    "- Competitors' reels: the set of videos from accounts like yours that you have been watching, which the AI uses as the benchmark.",
+    "- The comparison: the AI reads both sets side by side and says where yours differ from theirs.",
+    "- The verdict: a review of your reels measured against theirs, so you can see what to change in the next one.",
+    "## How to set it up",
+    "1. Pick the reels to compare: a handful of your own and a handful from competitors you already watch.",
+    "1. Get each reel into a form an AI can read, such as a transcript, the caption and the hook, or the video file itself.",
+    "1. Put your reels and the competitors' reels in separate folders in Google Drive so the two sets stay apart.",
+    "1. Open Claude Code or ChatGPT (Codex) and give it both sets, labelled clearly as \"mine\" and \"theirs\".",
+    "1. Ask it to review each of your reels against theirs and name the specific differences.",
+    "1. Ask for a short list of changes to make in your next reel, ranked by how much they matter.",
+    "1. Make the next reel, then run the same review again to see whether the gap has closed.",
+    "Watch out: the review is only as honest as the instruction, so tell the AI to compare against the competitors' reels and not simply praise yours.",
     "## Prompt to build your own",
-    "```\nYou are my video coach. I make short videos about <your topic> for <platform>. I will give you material from creators I admire: <links, transcripts or recordings of their best videos>.\nStep 1: Analyse these videos and tell me what they have in common: how they open, how quickly they move, how they are edited and how they end.\nStep 2: Turn that into a checklist covering hooks, pacing and style. Keep it to no more than 10 items, each one a clear yes or no question I can check.\nStep 3: Review my video, <my transcript or recording>, against the checklist. Return two short lists, \"Do this\" and \"Stop doing this\". Tie each point to a specific moment in my video and say what to change.\nKeep my own voice and topic. Use the creators for structure and technique only, and do not copy their wording. Write in plain British English with no hype. If you cannot watch video, tell me and ask for transcripts instead.\n```"
+    "```\nYou are helping me review my short-form video against my competitors' videos.\nBuild a simple, repeatable review process I can run each time I publish a reel. I use <ChatGPT (Codex) or Claude Code> and keep files in <Google Drive or a local folder>.\nInputs: a set of my own reels, <number> of them, and a set of reels from competitors I watch, <number> of them. For each reel I will give you a transcript, the caption, the hook, or the video file, whichever <format> I can supply.\nTask: compare my reels against the competitors' reels. Do not simply praise mine. For each of my reels, say what the competitors do differently, covering the hook, the pacing, the structure and the ending. Then give me a ranked list of specific changes to make in my next reel, most important first.\nConstraints: base every point on the material I provide and do not invent details about the competitors. Write in plain English and keep the review short. If you need something from me, ask before you start.\nReturn: the review of each reel, the ranked list of changes, and a reusable prompt I can paste next time with the same instructions.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c09d74d92cfded3279"
 }

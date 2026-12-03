@@ -21,14 +21,26 @@
   "cover": "/notes/no-caption-advice-growth/cover.jpg",
   "views": 299,
   "guide": [
-    "This turns the idea in the post into a small accountability setup: you name a goal, tell someone, and log what you ship. You need a Notion account, a Telegram chat with one or two people you trust, and ChatGPT or Claude.",
-    "1. Write your goal in one sentence in a new Notion page, with the thing you will have finished and a date.",
-    "1. Send that sentence to one or two people in a Telegram chat and ask them to check in with you every week.",
-    "1. Add a Notion database with one row per week, holding what you built or did and what scared you about it.",
-    "1. Paste the week's rows into ChatGPT or Claude and ask it to point out where you held back and what you avoided.",
-    "Watch out: the embarrassed, nervous feeling in the post means you are challenging your self-image, so don't treat it as a reason to stop or to shrink the goal.",
+    "This page gives you the idea from the post: say your goals out loud to other people so they can hold you to account, and expect to feel nervous when you do.",
+    "## The accountability approach",
+    "- Expect the discomfort: on the way to your goals and dreams, you should feel slightly embarrassed, slightly nervous, or even stutter.",
+    "- Know what the feeling means: you are challenging the self image, the person you think you are today.",
+    "- Tell other people: once you say your goals to others, they can hold you to account as well.",
+    "- Count that as the challenge: saying it to others is how you challenge your own self image.",
+    "- Don't let your self image dictate the life you wish to live: staying the same costs you the life you could be building.",
+    "- Apply it to anything new: making new apps, making new things, or making active changes such as going to the gym.",
+    "- Use the feeling as a guide: don't let it deter you, and let it help you decide the path you take.",
+    "## How to set it up",
+    "1. Write down one goal you are working on, such as an app you want to build or a gym habit, in a note in Notion or any notes app.",
+    "1. Add a date by which you will show something real for it.",
+    "1. Choose one or two people you trust and tell them the goal and the date.",
+    "1. Send them the goal in a message on Telegram or WhatsApp, so it is written down and not only said.",
+    "1. Ask them to check in with you on the date and ask what you have done.",
+    "1. Notice the nervous or embarrassed feeling when you send it, and send it anyway.",
+    "1. On the date, reply with what you did, and then set the next goal and date.",
+    "Watch out: don't let the nervous or embarrassed feeling talk you out of telling people, because that feeling is your self image being challenged and it is not a reason to stop.",
     "## Prompt to build your own",
-    "```\nYou are my accountability coach and set-up assistant. I want to work towards <my goal, for example \"launch my first app\" or \"go to the gym three times a week\"> by <date>.\nTools I have: Notion, Telegram, and this chat.\nPlease do the following:\n1. Help me rewrite my goal as one clear sentence with a finish line and a date.\n2. Design a simple Notion database for weekly check-ins with these columns: week, what I did, what made me nervous or embarrassed, and what I will do next.\n3. Write the short message I will send to <names of one or two people I trust> on Telegram, asking them to hold me to account each week.\n4. Each week I will paste my Notion rows here. Reply with where I avoided something uncomfortable, and one action for the coming week.\nConstraints: keep it plain and practical. Do not give me motivational speeches. Tell me directly when my goal is too small or too vague.\nReturn: the rewritten goal, the Notion column list, the Telegram message, and the exact wording I should paste in each week.\n```"
+    "```\nAct as an accountability coach and help me build a simple accountability system for one goal.\nMy goal is: <goal, for example \"build my first app\" or \"go to the gym three times a week\">.\nMy deadline for showing something real is: <date>.\nThe people who will hold me to account are: <names or roles>.\nThe tools I already have are: <for example Notion, Telegram, Google Calendar>.\nPlease:\n1. Turn my goal into one clear, visible outcome I can show by the deadline.\n2. Write the short message I will send to my accountability people, saying the goal and the date in plain words.\n3. Write a check-in message they can send me on the date, asking what I did.\n4. Design a simple tracker in <tool> with columns for goal, date, who knows, and what I did.\n5. Give me a short reminder I can read when I feel embarrassed or nervous about telling people.\nKeep everything in plain English, with no hype. Return the messages and the tracker layout, ready to copy.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162bc78eb21ff04b09c"
 }

@@ -20,6 +20,23 @@
   "slides": [],
   "cover": null,
   "views": 33,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows how to message an AI agent on a computer that stays at home, so it can edit your videos while you are away.",
+    "## The setup",
+    "- A PC at home that never travels: it stays switched on and does the editing work.",
+    "- An AI agent on that PC: it takes your instruction and edits the video.",
+    "- Telegram: the chat you message from anywhere, which passes your request to the agent at home and sends the result back.",
+    "## How to set it up",
+    "1. Pick the always-on computer at home that will do the editing, and set it not to sleep.",
+    "1. Install an AI agent on it, such as Claude Code, Codex or an open-source agent framework, and give it a folder for your raw clips.",
+    "1. Create a Telegram bot with BotFather and keep its token private.",
+    "1. Connect the bot to the agent so a message in the chat becomes an instruction the agent acts on.",
+    "1. Teach the agent your edit with a clear written brief, using a tool like ffmpeg for the cuts.",
+    "1. Have it send the finished video back through Telegram so you can check it from your phone.",
+    "1. Test it on a short clip while you are still at home, before you travel.",
+    "Watch out: let the bot answer only your own Telegram account, because anyone who can message it can instruct a computer in your house.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a remote video-editing assistant. I have a computer at home that stays switched on, and I want to message it from my phone through Telegram while I am away.\nBuild this for me:\n1. A small program on my home computer that connects to a Telegram bot I create with BotFather, using the token stored as an environment variable, never written into the code.\n2. It must accept messages only from my own Telegram user ID: <my Telegram user ID>. Ignore everyone else.\n3. When I send a message such as \"edit <clip name>\", it finds the clip in <my clips folder>, edits it with ffmpeg following this brief: <my editing brief, for example cut silences, add captions, trim to <length>>, and saves the result in <my output folder>.\n4. It sends the finished video back to me in the same chat, or a clear error message if something fails.\nMy tools: <my operating system>, <ChatGPT/Codex or Claude Code>, ffmpeg installed.\nReturn the full code, the setup steps in order, how to keep it running after a restart, and a short checklist for testing it before I leave.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48105811fd6469cd64a70"
 }

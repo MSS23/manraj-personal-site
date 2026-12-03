@@ -27,17 +27,23 @@
   "cover": "/notes/ai-edits-on-holiday-motion/cover.jpg",
   "views": 262,
   "guide": [
-    "This sets up an AI agent that does jobs for you while your main PC stays at home and you are away. You need a PC that stays on at home, an old laptop, an open-source agent framework (for example Hermes), Telegram, and Notion if you want board clean-up.",
-    "1. Leave your powerful PC at home, switched on, as the machine that does the heavy work.",
-    "1. Set up an old laptop and connect it to the home PC over a remote connection, so the laptop is only your way in and the PC supplies the power and compute.",
-    "1. Install an open-source agent framework on the home PC and give it the jobs you want done, such as video edits and Notion board clean-up.",
-    "1. Create a bot with Telegram's BotFather and connect it to the agent framework, so the agent can message you and you can message it.",
-    "1. Make each finished edit arrive in Telegram as a preview video rather than a final post.",
-    "1. Watch the preview on your phone and reply yes or no, so nothing goes out without your approval.",
-    "1. Keep Claude Code on the home PC for building and fixing the setup, and use Telegram for day-to-day control.",
-    "Watch out: running Claude Code directly from a phone was too finicky and struggled, so use Telegram as the phone-side control and keep the real work on the home PC.",
+    "This page shows how to keep AI agents working while you're on holiday: an old laptop connected to your PC at home, an agent harness running the jobs, and Telegram previews you approve from your phone.",
+    "## The setup",
+    "- Home PC: stays at home and does all the work. All the power and compute stays there.",
+    "- Old laptop: connects to the PC at home, so you control it from wherever you are.",
+    "- Hermes (an AI agent harness): runs the jobs on top of that connection. It handles video edits, Notion board clean-up and Telegram messages.",
+    "- Telegram: every edit lands there as a preview. You watch it on your phone and say yes or no.",
+    "- Claude Code on your phone: the first thing tried, then dropped. It was finicky and struggled, which is why the laptop and harness setup exists.",
+    "## How to set it up",
+    "1. Pick the machine that will do the heavy work and leave it running at home.",
+    "1. Take an old laptop and connect it to that machine, so the laptop is your way in and the compute stays at home.",
+    "1. Install an open-source agent harness, such as Hermes, on top of that connection.",
+    "1. Set up the jobs you want it to run, such as video edits, Notion board clean-up and Telegram messages.",
+    "1. Create a Telegram bot with BotFather and connect it to the harness so it can message you.",
+    "1. Make every edit arrive in Telegram as a preview, so you can watch it on your phone and reply yes or no.",
+    "Watch out: don't try to run Claude Code straight on your phone as your main route. It was too finicky and struggled, so keep the compute at home and use the phone only to approve.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a remote AI agent setup so my jobs keep running while I am away from home.\nMy setup: a PC at home that stays on, an old laptop I can carry, a Telegram account, and <list any other tools, e.g. Notion, ffmpeg, CapCut>. My main job to automate is <describe job, e.g. editing videos from raw clips>. My operating system is <Windows/macOS/Linux>.\nBuild this:\n1. An open-source agent framework, such as Hermes Agent, running on the home PC, with the job above set up as a task it can run.\n2. A secure remote connection from the old laptop to the home PC, so the PC does all the processing.\n3. A Telegram bot that the agent uses to send me updates and receive my replies.\n4. A step where every finished result is sent to me in Telegram as a preview, and nothing is published or changed until I reply yes. If I reply no, it should ask what to change.\nConstraints: keep every token and password in environment variables, never in the code. Only my Telegram account may control the bot. Explain each step in plain English and tell me how to test it.\nReturn the setup steps in order, any code or config files in full, and a short checklist to confirm it works while I am away.\n```"
+    "```\nYou are helping me set up a way to run AI agents while I'm away from home. I have a desktop PC that stays at home, an old laptop, a phone with Telegram, and an account with <ChatGPT/Codex or Claude Code>. I want the PC to do all the work and the phone to be only for approving results.\nBuild this with me step by step:\n1. Connect the old laptop to my home PC so the compute stays on the PC. Use <remote access method I prefer>.\n2. Install an open-source agent harness on top of that, such as Hermes, and explain how to start it.\n3. Configure jobs for <job 1, for example video edits>, <job 2, for example tidying my Notion board> and sending Telegram messages.\n4. Create a Telegram bot and wire it so every finished edit arrives as a preview I can watch on my phone and approve or reject with a reply.\nConstraints: do not run Claude Code directly on my phone. Keep all tokens and keys in environment variables, never in the code. Give me commands for <Windows/Mac/Linux>.\nReturn a numbered setup plan, the exact commands, and a short test I can run to confirm a preview reaches my phone.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817b9ccbe6afcbf3c66f"
 }

@@ -7,7 +7,7 @@
   "episode": null,
   "pillar": null,
   "hook": "",
-  "keyword": null,
+  "keyword": "REEL IDEAS",
   "summary": "Metricool: scheduled Tue 10 Nov 13:00 IG + TikTok",
   "body": [
     "Metricool: scheduled Tue 10 Nov 13:00 IG + TikTok"
@@ -20,6 +20,26 @@
   "slides": [],
   "cover": null,
   "views": 725,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows how to set up a bot that suggests reel ideas and how to schedule the finished reel to Instagram and TikTok with Metricool.",
+    "## The idea list",
+    "The post's source gives a title and a schedule, not a list of individual ideas. This is what it names:",
+    "- A reel-ideas bot, called a \"grokbot\" in the post's title. It takes a topic and returns ideas for short videos.",
+    "- Metricool, which holds the finished reel and publishes it.",
+    "- Two destinations, Instagram and TikTok, with the same reel going to both.",
+    "- One fixed posting slot: Tuesday 10 November at 13:00.",
+    "The final prompt below is what you paste into an assistant to build the bot.",
+    "## How to set it up",
+    "1. Choose the chat assistant your bot will run on, such as ChatGPT (Codex) or Claude Code.",
+    "1. Write down who the reels are for and what you post about, so the bot suggests ideas that fit you.",
+    "1. Tell the bot to return a short list of reel ideas, each with a one-line hook.",
+    "1. Pick one idea from the list and record the reel.",
+    "1. Create a Metricool account and connect your Instagram and TikTok accounts to it.",
+    "1. Upload the reel to Metricool and write the caption.",
+    "1. Schedule the post to both Instagram and TikTok for the slot you want, for example Tuesday at 13:00.",
+    "Watch out: schedule one reel to both platforms in a single Metricool post, and check the date and time before you confirm, because the post goes out at the slot you set.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a small assistant that suggests short-video (reel) ideas. I use <ChatGPT or Claude Code> and I post to <Instagram, TikTok or both>.\nBuild me a reusable prompt, plus a short guide to using it, that does the following:\n- Asks me for my topic area, my audience and the tone I want.\n- Returns <number> reel ideas, each with a one-line hook, a one-sentence outline and a suggested length in seconds.\n- Avoids ideas that need paid tools or footage I do not have. I have <phone camera, screen recording, editing app>.\n- Lets me say \"more like number 3\" to get variations.\nThen explain how to schedule the finished reel in Metricool: connect my <Instagram and TikTok> accounts, upload the video, write the caption, and pick a date and time such as <day and time>.\nKeep the language plain and British. Do not invent features of any tool. If you are unsure how a tool works, say so. Return the reusable prompt first, then the scheduling steps as a numbered list.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4815ab32cdb5a18860968"
 }

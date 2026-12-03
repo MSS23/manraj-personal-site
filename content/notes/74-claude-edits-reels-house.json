@@ -21,17 +21,22 @@
   "cover": null,
   "views": 734,
   "guide": [
-    "This shows how to have Claude add icons, on-screen text, motion graphics and transitions to a talking-head video, so you don't need an editing course. You need Claude Code (or ChatGPT/Codex), ffmpeg, your raw clip and CapCut for the final polish.",
-    "1. Film your clip as normal and save it to one folder on your computer, along with any logos or icons you want to use.",
-    "1. Install ffmpeg, then open Claude Code in that folder so it can read your clip and run commands.",
-    "1. Ask Claude to transcribe the clip with a speech-to-text tool, so it has the words with timestamps.",
-    "1. Describe the look you want (icons, captions, background elements, transitions) and ask Claude to write the motion graphics as code, such as HTML and CSS animation, rendered to video frames.",
-    "1. Have Claude use ffmpeg to lay those graphics over your clip, timed to the words it transcribed.",
-    "1. Watch the result, tell Claude what to change (timing, size, wording), and rerun until it looks right.",
-    "1. Open the final file in CapCut for any last touches, then export for Instagram and TikTok.",
-    "Watch out: The post says the newest Claude model (Opus 5.5) is what makes the motion design good, so use the strongest model available and check every cut yourself before posting.",
+    "This page shows how to have Claude Code do the editing of your short-form reels, and how the finished videos reach Instagram and TikTok.",
+    "## The setup",
+    "- Claude Code: the assistant that does the editing. You describe the cut you want in plain English and it carries out the steps on your files.",
+    "- Google Drive: the shared folder where your raw clips go in and the finished videos come out, so you can review them from your phone.",
+    "- Metricool: the scheduler that takes the finished video and publishes it to Instagram and TikTok.",
+    "## How to set it up",
+    "1. Install Claude Code on the computer where your raw clips live.",
+    "1. Create a Google Drive folder with one place for raw clips and one for finished videos.",
+    "1. Write down your look once (captions, fonts, colours, pacing) and give it to Claude Code as standing instructions.",
+    "1. Ask Claude Code to edit a clip to that look and save the result in the finished folder.",
+    "1. Watch the result in Google Drive and send back any changes in plain English.",
+    "1. Connect your Instagram and TikTok accounts to Metricool.",
+    "1. Schedule the approved video in Metricool with your caption.",
+    "Watch out: review every finished video yourself before it is scheduled, because the assistant can get captions or cuts wrong.",
     "## Prompt to build your own",
-    "```\nYou are my video-editing assistant. I have a vertical talking-head clip at <path to clip> and want you to turn it into a finished short-form reel with icons, on-screen text, background graphics and transitions.\nTools I have: <Claude Code or ChatGPT/Codex>, ffmpeg installed, and CapCut for final touches.\nPlease do this:\n1. Transcribe the clip with word-level timestamps, using <speech-to-text tool you prefer>.\n2. Propose a short edit plan: which words get captions, where icons or background graphics appear, and where transitions go. Wait for my approval.\n3. Build the graphics as code (for example HTML and CSS animation rendered to a transparent video or image sequence) in the style of <describe the look, colours and fonts>.\n4. Use ffmpeg to overlay the graphics on my clip, timed to the transcript, and export a 9:16 file at <resolution>.\n5. Keep captions inside the area that platform interface buttons do not cover.\nReturn the final video file, the commands you ran, and a list of settings I can change to adjust timing, size and style. Do not overwrite my original clip.\n```"
+    "```\nYou are my video editing assistant. I am a <your role> who posts short vertical videos to <Instagram / TikTok>.\nBuild a repeatable workflow in which you edit my raw clips into finished reels. I use Claude Code or ChatGPT (Codex), Google Drive for storing clips, and Metricool for scheduling.\nDo the following:\n1. Ask me for my look: caption style, fonts, colours, pacing, and anything that must never appear on screen.\n2. Write that look into a standing instructions file you will read before every edit.\n3. Take a raw clip from <input folder> and edit it with ffmpeg to that look: trim dead air, add captions, export 9:16.\n4. Save the finished video to <output folder> and tell me what you changed, as bullet points.\n5. Wait for my approval before anything is scheduled.\nConstraints: plain English, no paid tools beyond what I already have, and never publish anything without my approval.\nReturn: the standing instructions file, the exact steps to run the workflow, and a short checklist for reviewing each video before I schedule it in Metricool.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813087c6c541604615b6"
 }
