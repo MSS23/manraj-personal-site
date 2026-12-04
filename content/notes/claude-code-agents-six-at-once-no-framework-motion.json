@@ -30,7 +30,7 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
-  "views": 701,
+  "views": 703,
   "guide": [
     "This page gives you a way to run several AI agents at the same time, so one job is split into parts that work in parallel.",
     "## The setup",

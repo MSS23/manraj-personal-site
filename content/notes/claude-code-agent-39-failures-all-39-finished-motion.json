@@ -30,7 +30,7 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agent-39-failures-all-39-finished-motion/cover.jpg",
-  "views": 666,
+  "views": 668,
   "guide": [
     "This page gives you the five checks to run when your Claude Code agent reports a failed run, plus the prompt to build them.",
     "## The five checks",

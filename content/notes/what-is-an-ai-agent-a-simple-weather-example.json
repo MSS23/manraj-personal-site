@@ -27,7 +27,7 @@
   },
   "slides": [],
   "cover": "/notes/what-is-an-ai-agent-a-simple-weather-example/cover.jpg",
-  "views": 680,
+  "views": 681,
   "guide": [
     "This page gives you the step-by-step guide to what an AI agent is, using one everyday weather example: how it takes your input, decides where to get the answer, and comes back with it.",
     "## The three stages of an AI agent",

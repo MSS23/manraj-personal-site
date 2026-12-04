@@ -2,7 +2,7 @@
   "slug": "my-ai-tech-stack-claude-grok-and-hermes",
   "title": "My AI tech stack: Claude, Grok and Hermes",
   "kind": "reel",
-  "date": "2026-12-04",
+  "date": "2026-12-03",
   "series": "The Stack",
   "episode": null,
   "pillar": "Claude & skills",
@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": "/notes/my-ai-tech-stack-claude-grok-and-hermes/cover.jpg",
-  "views": null,
+  "views": 612,
   "guide": [
     "My AI stack is three tools and each one has one job: Claude does the work, Grok runs my personal planning, Hermes makes my content. This page is the setup: what each tool does, how the three connect, and how to copy it.",
     "## The stack at a glance",
