@@ -1,0 +1,40 @@
+{
+  "slug": "my-4-ai-assistants-one-job-for-each-part-of-my-life",
+  "title": "My 4 AI assistants: one job for each part of my life",
+  "kind": "reel",
+  "date": "2026-12-05",
+  "series": "The Stack",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "Muse came out in the UK literally yesterday, which is crazy because I've been using so many different AI assistant and personal assistant tools. (on screen: my 4 AI assistants)",
+  "keyword": "AGENTS",
+  "summary": "My 4 AI assistants: how do you split yours?\nI give each one a job:\n1. Grokbot: content\n2. Hermes: video editing (with Claude) and general chat\n3. Instinct: my personal emails, drafts, labels and birthday reminders\n4. Muse, new in the UK: email for this account\nThey can share one knowledge space in Notion, but I mostly keep them separate.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai @notionhq\nSave this for your own setup. One umbrella or separate? Comment AGENTS for the setup guide. Follow @manrajtalks",
+  "body": [
+    "My 4 AI assistants: how do you split yours?\nI give each one a job:\n1. Grokbot: content\n2. Hermes: video editing (with Claude) and general chat\n3. Instinct: my personal emails, drafts, labels and birthday reminders\n4. Muse, new in the UK: email for this account\nThey can share one knowledge space in Notion, but I mostly keep them separate.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai @notionhq\nSave this for your own setup. One umbrella or separate? Comment AGENTS for the setup guide. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiassistant",
+    "aiagents",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dghjk4DgRqs/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7715402722215742742"
+  },
+  "slides": [],
+  "cover": "/notes/my-4-ai-assistants-one-job-for-each-part-of-my-life/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. List the areas of your life that eat your time: for example content, personal email, and a business inbox.",
+    "1. Give each area its own AI assistant with one job, and write that job in one sentence at the top of its instructions.",
+    "1. Connect each assistant only to the accounts it needs (the content one to your drafts, the email one to one inbox), never to all of them.",
+    "1. Set what each one may do on its own (draft, label, remind) and what needs your yes first (send, post, delete).",
+    "1. If you want them to know the same facts, give them one shared knowledge page in Notion they can read, and keep private details out of it.",
+    "1. Once a week, ask each assistant what it did and where it got stuck, and tighten its one-sentence job.",
+    "1. Watch out: one assistant with access to everything is the easy setup and the risky one. Separate jobs keep a mistake small.",
+    "## Prompt to build your own",
+    "```\nHelp me design a small team of AI assistants, one per area of my life.\nMy areas: <content, personal email, business inbox, ...>.\nTools I already use: <Notion, Gmail, Telegram, Claude, ...>.\nFor each area, give me:\n1. A one-sentence job for that assistant.\n2. The accounts it should connect to, and the ones it must never touch.\n3. What it may do alone and what needs my approval first.\n4. The first three instructions I should paste into it.\nThen tell me whether a shared knowledge page in Notion would help, what should go in it, and what must stay out of it.\nKeep it simple enough to set up in one evening.\n```"
+  ],
+  "guideUrl": null
+}
