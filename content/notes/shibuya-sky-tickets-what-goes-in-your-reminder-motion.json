@@ -41,5 +41,5 @@
     "## Prompt to build your own",
     "```\nI want tickets for <attraction> on <visit date>. I live in <time zone> and plan to buy from <official site or seller>.\nFind the official rule for when tickets for that date go on sale and link the page you took it from.\nConvert that moment into my time zone and show the working, including daylight saving.\nThen set one reminder <how long> before release containing: the direct booking link, the account or sign-up I need, and the local time to act.\nDo not buy anything or enter payment details. If you cannot confirm the rule, say so instead of guessing.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481d89f00f641477ab4c1"
 }
