@@ -1,0 +1,45 @@
+{
+  "slug": "shibuya-sky-tickets-what-goes-in-your-reminder-motion",
+  "title": "Shibuya Sky tickets: what goes in your reminder?",
+  "kind": "motion",
+  "date": "2026-12-05",
+  "series": "Travel with AI",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "Shibuya Sky tickets need more than a reminder.",
+  "keyword": "SHIBUYA",
+  "summary": "Shibuya Sky tickets need more than a reminder.\nA saved date still leaves you hunting on the day. Put 3 things in the alert: the booking link, the account to create and the hour in your own time zone. Grokbot gave me all 3 on my Japan holiday, and I got in.",
+  "body": [
+    "Shibuya Sky tickets need more than a reminder.\nA saved date still leaves you hunting on the day. Put 3 things in the alert: the booking link, the account to create and the hour in your own time zone. Grokbot gave me all 3 on my Japan holiday, and I got in.",
+    "Release is 14 days ahead at midnight Japan time, so 3pm UK the day before in winter. Confirm it on the official page.",
+    "Save this for your next timed booking. Which \"just set a reminder\" style tip would you call out? Tell me below.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with Grokbot.",
+    "Comment SHIBUYA and I'll send you the steps. Follow @manrajtalks"
+  ],
+  "tags": [
+    "shibuyasky",
+    "japantravel",
+    "aiagents",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dgk4q5ygiSm/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7715882211307719958"
+  },
+  "slides": [],
+  "cover": "/notes/shibuya-sky-tickets-what-goes-in-your-reminder-motion/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Choose your visit date, then open the official Shibuya Sky ticket page and read when sales for that date start. At the time of writing, guides put it 14 days ahead at midnight Japan time (3pm UK the previous day in winter, 4pm in summer).",
+    "1. Give your AI agent, such as Grokbot, the visit date, your time zone and where you plan to buy.",
+    "1. Ask for one reminder that carries all three things: the direct booking link, what to sign up to, and the time to act in your own time zone.",
+    "1. Ask it to show the page it took the release rule from, and open that page yourself.",
+    "1. Create your account and save your details before release day.",
+    "1. Check the reminder is set to arrive before tickets open.",
+    "1. When it arrives, open the link and book your time slot straight away.",
+    "Watch out: agents can get time zones wrong. Never rely on a time you have not matched against the official page, and do the payment yourself.",
+    "## Prompt to build your own",
+    "```\nI want tickets for <attraction> on <visit date>. I live in <time zone> and plan to buy from <official site or seller>.\nFind the official rule for when tickets for that date go on sale and link the page you took it from.\nConvert that moment into my time zone and show the working, including daylight saving.\nThen set one reminder <how long> before release containing: the direct booking link, the account or sign-up I need, and the local time to act.\nDo not buy anything or enter payment details. If you cannot confirm the rule, say so instead of guessing.\n```"
+  ],
+  "guideUrl": null
+}
