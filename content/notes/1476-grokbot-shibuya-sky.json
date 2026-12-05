@@ -18,6 +18,15 @@
   "slides": [],
   "cover": null,
   "views": null,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "1. Pick your visit date. Shibuya Sky tickets open 2 weeks before it at midnight Japan time (3pm UK the previous day in winter, 4pm in summer). Check the official ticket page in case this changes.",
+    "1. Choose where to buy: the official Shibuya Sky website (it has a separate page for overseas visitors) or an authorised seller such as Klook.",
+    "1. Paste this prompt into your AI agent, such as Grokbot, and fill in the <brackets>: \"You are my booking reminder assistant. I want tickets for <attraction> on <visit date>. I live in <my time zone> and I plan to buy from <official site or seller>. Find the official rule for when tickets for that date go on sale and show me the page you took it from. Convert the release time into my time zone, allowing for daylight saving, and show the calculation. Set a reminder for <how long> before release that includes the direct booking link. List what I should do beforehand, such as creating an account, saving details and checking ID rules. Do not buy anything or enter payment details. If you cannot confirm the release rule, say so instead of guessing.\"",
+    "1. Open the official page the agent cites and check its release time and time zone yourself, because an agent can get these wrong.",
+    "1. Confirm the reminder is set for before tickets open and includes the direct booking link.",
+    "1. Create your account before release day so you are not signing up while slots go.",
+    "1. When the reminder arrives, open the link and book your entry time straight away.",
+    "1. Before you travel, read the entry rules on your ticket. Overseas bookings can require your original passport at the gate."
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481ea9bbdff206c3c789b"
 }
