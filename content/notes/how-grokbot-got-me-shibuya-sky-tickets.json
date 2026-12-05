@@ -28,14 +28,26 @@
   "cover": "/notes/how-grokbot-got-me-shibuya-sky-tickets/cover.jpg",
   "views": null,
   "guide": [
-    "1. Pick your visit date. Shibuya Sky tickets open 2 weeks before it at midnight Japan time (3pm UK the previous day in winter, 4pm in summer). Check the official ticket page in case this changes.",
-    "1. Choose where to buy: the official Shibuya Sky website (it has a separate page for overseas visitors) or an authorised seller such as Klook.",
-    "1. Paste this prompt into your AI agent, such as Grokbot, and fill in the <brackets>: \"You are my booking reminder assistant. I want tickets for <attraction> on <visit date>. I live in <my time zone> and I plan to buy from <official site or seller>. Find the official rule for when tickets for that date go on sale and show me the page you took it from. Convert the release time into my time zone, allowing for daylight saving, and show the calculation. Set a reminder for <how long> before release that includes the direct booking link. List what I should do beforehand, such as creating an account, saving details and checking ID rules. Do not buy anything or enter payment details. If you cannot confirm the release rule, say so instead of guessing.\"",
-    "1. Open the official page the agent cites and check its release time and time zone yourself, because an agent can get these wrong.",
-    "1. Confirm the reminder is set for before tickets open and includes the direct booking link.",
-    "1. Create your account before release day so you are not signing up while slots go.",
-    "1. When the reminder arrives, open the link and book your entry time straight away.",
-    "1. Before you travel, read the entry rules on your ticket. Overseas bookings can require your original passport at the gate."
+    "This page shows you how to use a personal AI agent to book Shibuya Sky tickets for the time you want. The agent reminds you when to book, sends the direct link and gives you the deadline.",
+    "At a glance: 15 minutes · Beginner · You need: A personal AI agent, An account with the booking service the agent names",
+    "## The three steps",
+    "- Give your agent your visit date: Tell it you need Shibuya Sky tickets for that day, so it can work out when booking opens.",
+    "- Ask for a reminder and the booking link: Tickets open two weeks ahead, so ask for the reminder when you are about 17 days out. The agent replies with a direct link and tells you what to sign up to.",
+    "- Sign up, then book on time: Create the account the agent points you to, then book before the deadline it gives you, for example 2pm UK time.",
+    "- Klook as a fallback: Klook is a good service, but the right time slot was hard to get there. The agent pointed to a different booking service that worked better for timing.",
+    "## Why it works",
+    "Timed tickets are won or lost on one thing: knowing when the window opens and being ready for it. Your agent holds the date, does the counting and turns a vague plan into one reminder with a link and a deadline. You only have to act on it.",
+    "## How to set it up",
+    "1. Open your personal AI agent and tell it the date you want to visit Shibuya Sky.",
+    "2. Tell it that tickets open two weeks ahead and ask it to work out when you need to book.",
+    "3. When you are about 17 days out, ask the agent for a reminder.",
+    "4. Open the direct link it sends and sign up to the booking service it names.",
+    "5. Note the deadline it gives you, for example 2pm UK time.",
+    "6. Follow the steps on the booking service and book your ticket before that deadline.",
+    "Watch out: Do not leave the sign-up until the deadline. Create the account as soon as you get the link, and check the booking time in your own time zone.",
+    "## Prompt to build your own",
+    "```\nYou are my travel booking assistant. I want tickets for <attraction> on <visit date>.\nTickets open <number> weeks before the visit date, and I live in <my time zone>.\nDo the following:\n1. Work out the exact date the booking window opens.\n2. Tell me which booking service to use and why, and give me the direct link.\n3. List what I need to sign up to before the window opens.\n4. Give me the booking deadline in <my time zone>, with the time written out.\n5. Write a short reminder message I can send to myself, with the link and the deadline in it.\nKeep each step to one or two sentences. If you are not sure about a date, a service or a price, say so instead of guessing, and tell me where to check on the official site.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e48134ad18c5c67930007f"
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e48134ad18c5c67930007f",
+  "guideTitle": "Book Shibuya Sky tickets at the right time"
 }

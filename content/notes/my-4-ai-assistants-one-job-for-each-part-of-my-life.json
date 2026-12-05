@@ -26,16 +26,29 @@
   "cover": "/notes/my-4-ai-assistants-one-job-for-each-part-of-my-life/cover.jpg",
   "views": 631,
   "guide": [
-    "1. List the areas of your life that eat your time: for example content, personal email, and a business inbox.",
-    "1. Give each area its own AI assistant with one job, and write that job in one sentence at the top of its instructions.",
-    "1. Connect each assistant only to the accounts it needs (the content one to your drafts, the email one to one inbox), never to all of them.",
-    "1. Set what each one may do on its own (draft, label, remind) and what needs your yes first (send, post, delete).",
-    "1. If you want them to know the same facts, give them one shared knowledge page in Notion they can read, and keep private details out of it.",
-    "1. Once a week, ask each assistant what it did and where it got stuck, and tighten its one-sentence job.",
-    "1. Watch out: one assistant with access to everything is the easy setup and the risky one. Separate jobs keep a mistake small.",
+    "This page gives you a four-assistant setup where each AI assistant has one job: content, video editing and chat, personal email, and a separate account's email.",
+    "At a glance: 30 minutes · Beginner · You need: Grokbot, Hermes, Claude, Instinct, Muse, Notion (optional)",
+    "## The setup",
+    "- Grokbot: handles your content work.",
+    "- Hermes: edits your video, working with Claude, and covers general chat.",
+    "- Claude: does the video editing work that Hermes runs.",
+    "- Instinct: handles your personal email, including drafting replies, labelling messages and reminding you about birthdays.",
+    "- Muse: handles the email for one separate account, such as the one you post content from. It is new in the UK.",
+    "- Notion: an optional shared knowledge space the assistants can all connect to. You can also keep them apart.",
+    "## Why it works",
+    "Each assistant sees only one area of your life, so its job stays clear and its output is easy to check. Separate jobs also stop personal email, content and video work from mixing. You choose whether to link them through one shared space or keep them apart, and you can change that later.",
+    "## How to set it up",
+    "1. Write down the areas of your life you want help with: content, video, personal email and a second account's email.",
+    "2. Give your content work to Grokbot.",
+    "3. Give video editing and general chat to Hermes, and set it up to work with Claude.",
+    "4. Give your personal email to Instinct: drafts, labels and birthday reminders.",
+    "5. Give the email for your second account to Muse.",
+    "6. Decide whether to connect the assistants to one shared knowledge space in Notion, or keep them separate.",
+    "7. Use each assistant for its own job for a week, then move any job that sits badly.",
+    "Watch out: connecting every assistant to one Notion space is optional, and keeping them mostly separate keeps each job clear.",
     "## Prompt to build your own",
-    "```\nHelp me design a small team of AI assistants, one per area of my life.\nMy areas: <content, personal email, business inbox, ...>.\nTools I already use: <Notion, Gmail, Telegram, Claude, ...>.\nFor each area, give me:\n1. A one-sentence job for that assistant.\n2. The accounts it should connect to, and the ones it must never touch.\n3. What it may do alone and what needs my approval first.\n4. The first three instructions I should paste into it.\nThen tell me whether a shared knowledge page in Notion would help, what should go in it, and what must stay out of it.\nKeep it simple enough to set up in one evening.\n```"
+    "```\nYou are helping me split my work across several AI assistants, one job each.\nMy areas of work are: <your areas, for example content, video editing, personal email, a second account's email>.\nThe assistants I can use are: <assistants you have, for example Grokbot, Hermes with Claude, Instinct, Muse>.\nI may also use Notion as a shared knowledge space: <yes or no>.\nBuild me a plan that:\n1. Gives each area to exactly one assistant, and explains the choice in one sentence.\n2. Lists what each assistant should and should not handle.\n3. Says whether the assistants should share one Notion space or stay separate, and why.\n4. Gives me a short first-week routine for checking that each assistant is doing its own job.\nKeep the plan under 400 words. Use plain English and short sentences. If an assistant is missing for an area, say so and suggest which of my existing assistants should cover it. Return the plan as a table, followed by the routine as a numbered list.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42c0d01124e481068eebf4bae68ce023",
-  "guideTitle": ""
+  "guideTitle": "Split your life across four AI assistants"
 }

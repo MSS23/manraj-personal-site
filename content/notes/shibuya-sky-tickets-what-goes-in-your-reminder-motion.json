@@ -30,16 +30,26 @@
   "cover": "/notes/shibuya-sky-tickets-what-goes-in-your-reminder-motion/cover.jpg",
   "views": null,
   "guide": [
-    "1. Choose your visit date, then open the official Shibuya Sky ticket page and read when sales for that date start. At the time of writing, guides put it 14 days ahead at midnight Japan time (3pm UK the previous day in winter, 4pm in summer).",
-    "1. Give your AI agent, such as Grokbot, the visit date, your time zone and where you plan to buy.",
-    "1. Ask for one reminder that carries all three things: the direct booking link, what to sign up to, and the time to act in your own time zone.",
-    "1. Ask it to show the page it took the release rule from, and open that page yourself.",
-    "1. Create your account and save your details before release day.",
-    "1. Check the reminder is set to arrive before tickets open.",
-    "1. When it arrives, open the link and book your time slot straight away.",
-    "Watch out: agents can get time zones wrong. Never rely on a time you have not matched against the official page, and do the payment yourself.",
+    "This page gives you the steps to set an alert for Shibuya Sky tickets that holds everything you need on release day, not just the date.",
+    "At a glance: 20 minutes · Beginner · You need: Grokbot, the official Shibuya Sky booking page, a reminder app",
+    "## The three things in the alert",
+    "- Booking link: the exact page where tickets go on sale, so you are not searching for it when the clock starts.",
+    "- Account to create: the booking account you must already hold, set up before release day so you are not registering while tickets sell out.",
+    "- The hour in your own time zone: the release moment converted to your local clock. Release is 14 days ahead at midnight Japan time, which is 3pm UK time the day before in winter. Confirm it on the official page.",
+    "## Why it works",
+    "A saved date tells you when, but not where or what to have ready. Putting the link, the account and the local hour in one alert turns a reminder into a checklist you can act on in seconds. The same pattern works for any timed booking.",
+    "## How to set it up",
+    "1. Open the official Shibuya Sky booking page and note the release rule: 14 days ahead at midnight Japan time.",
+    "2. Ask Grokbot for the booking link, the account you need to create and the release hour in your own time zone.",
+    "3. Check the hour Grokbot gives you against the official page.",
+    "4. Create the booking account now, before release day.",
+    "5. Add a reminder in your reminder app for your local release hour.",
+    "6. Paste the booking link and the account details into the reminder itself.",
+    "7. Open the reminder on release day and work straight through the three items.",
+    "Watch out: a reminder with only a date still leaves you hunting on the day, so check that all three items are in the alert and that the hour is in your own time zone.",
     "## Prompt to build your own",
-    "```\nI want tickets for <attraction> on <visit date>. I live in <time zone> and plan to buy from <official site or seller>.\nFind the official rule for when tickets for that date go on sale and link the page you took it from.\nConvert that moment into my time zone and show the working, including daylight saving.\nThen set one reminder <how long> before release containing: the direct booking link, the account or sign-up I need, and the local time to act.\nDo not buy anything or enter payment details. If you cannot confirm the rule, say so instead of guessing.\n```"
+    "```\nYou are helping me prepare for a timed ticket release. I use Grokbot and a reminder app. The event is <event name>. Tickets are released <release rule, for example \"14 days ahead at midnight in the venue's time zone\">. My time zone is <my time zone>.\nBuild me a single alert with exactly three things:\n1. The official booking link for <event name>.\n2. The account I must create on that booking site, with the steps to create it before release day.\n3. The release hour converted into my own time zone, showing the working so I can check it.\nConstraints: use only the official booking page as the source, tell me clearly if you cannot confirm a detail there, and do not guess. Return the alert as short text I can paste into my reminder app, followed by a one-line instruction to confirm the release hour on the official page.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481d89f00f641477ab4c1"
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481d89f00f641477ab4c1",
+  "guideTitle": "Never miss a timed ticket release again"
 }

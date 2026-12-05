@@ -19,14 +19,26 @@
   "cover": null,
   "views": null,
   "guide": [
-    "1. Pick your visit date. Shibuya Sky tickets open 2 weeks before it at midnight Japan time (3pm UK the previous day in winter, 4pm in summer). Check the official ticket page in case this changes.",
-    "1. Choose where to buy: the official Shibuya Sky website (it has a separate page for overseas visitors) or an authorised seller such as Klook.",
-    "1. Paste this prompt into your AI agent, such as Grokbot, and fill in the <brackets>: \"You are my booking reminder assistant. I want tickets for <attraction> on <visit date>. I live in <my time zone> and I plan to buy from <official site or seller>. Find the official rule for when tickets for that date go on sale and show me the page you took it from. Convert the release time into my time zone, allowing for daylight saving, and show the calculation. Set a reminder for <how long> before release that includes the direct booking link. List what I should do beforehand, such as creating an account, saving details and checking ID rules. Do not buy anything or enter payment details. If you cannot confirm the release rule, say so instead of guessing.\"",
-    "1. Open the official page the agent cites and check its release time and time zone yourself, because an agent can get these wrong.",
-    "1. Confirm the reminder is set for before tickets open and includes the direct booking link.",
-    "1. Create your account before release day so you are not signing up while slots go.",
-    "1. When the reminder arrives, open the link and book your entry time straight away.",
-    "1. Before you travel, read the entry rules on your ticket. Overseas bookings can require your original passport at the gate."
+    "This page gives you a starting point for building a small bot that uses Grok, set up in the same order as the video.",
+    "At a glance: 45 minutes · Intermediate · You need: A Grok (xAI) account, Claude Code or ChatGPT (Codex), a code editor",
+    "## The setup",
+    "- Grok: the model your bot sends its questions to and gets its answers from.",
+    "- A coding assistant (Claude Code or ChatGPT with Codex): writes and edits the bot's code for you, so you describe the result instead of typing it all.",
+    "- A small script: the bot itself, which takes an input, calls Grok and returns the reply.",
+    "- The final prompt on this page: paste it into your assistant to get a working first version.",
+    "## Why it works",
+    "A bot is a loop. It takes a message, sends it to a model, and returns the answer. Once that loop runs, you can change what goes in and what happens to the output without rebuilding anything. Your coding assistant writes the loop, so you spend your time on what the bot should do.",
+    "## How to set it up",
+    "1. Create an account with xAI and generate an API key for Grok.",
+    "2. Store the key as an environment variable on your machine, never inside the code.",
+    "3. Open Claude Code or ChatGPT (Codex) in an empty project folder.",
+    "4. Paste the prompt at the end of this page and let the assistant build the first version.",
+    "5. Run the bot with one simple input and check that Grok answers.",
+    "6. Change the bot's instructions one line at a time until the replies match what you want.",
+    "Watch out: never paste your API key into a chat, a screenshot or a public repository. If it leaks, revoke it and create a new one.",
+    "## Prompt to build your own",
+    "```\nBuild a small command line bot that sends a message to Grok through the xAI API and prints the reply.\nContext: I use <Claude Code or ChatGPT Codex> on <Windows, macOS or Linux>, and I prefer <Python or JavaScript>. I have an xAI API key stored in an environment variable called <KEY_NAME>.\nRequirements:\n- Read the key only from the environment variable. Never hard-code it.\n- Accept my message as a command line argument.\n- Use a system prompt I can edit in one place at the top of the file. Start with: <what the bot should do>.\n- Handle errors clearly: missing key, network failure and rate limits should each print a short, plain message.\n- Keep it to one file, with no extra dependencies unless they are essential.\nReturn the full code, the exact commands to install and run it, and one example run with its expected output. Then list three small changes I could make next.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481ea9bbdff206c3c789b"
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481ea9bbdff206c3c789b",
+  "guideTitle": "Build your own Grok-powered bot"
 }

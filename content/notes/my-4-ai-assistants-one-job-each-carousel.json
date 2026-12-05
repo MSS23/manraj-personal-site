@@ -19,8 +19,30 @@
   "cover": null,
   "views": 647,
   "guide": [
-    "Versions: 1478-my-four-ai-assistants (house, 7 slides) and 1479-four-ai-assistants-manrajtalks (manrajtalks, 8 slides). Source reel row: my-four-ai-assistants."
+    "This page gives you the setup behind four AI assistants that each do one job, so you can build your own team of assistants without any of them doing everything badly.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Claude Code, a notes tool such as Notion",
+    "## The setup",
+    "The video's idea is four assistants with one job each. The source does not name the four jobs, so you choose them from your own week. This is the structure to fill in.",
+    "- Assistant 1: takes one recurring job you do every week, such as research, and does only that.",
+    "- Assistant 2: takes a second, different job, such as writing, and does only that.",
+    "- Assistant 3: takes a third job, such as building or fixing things, and does only that.",
+    "- Assistant 4: takes a fourth job, such as checking or organising the output of the others, and does only that.",
+    "- One instruction set per assistant: a short written brief that says what the job is, what it receives and what it hands back.",
+    "## Why it works",
+    "A single assistant asked to do everything has to guess which job you mean, and its answers drift. An assistant with one job and a short brief gets the same kind of task every time, so its output becomes predictable and easy to check. You can also improve one assistant without breaking the other three.",
+    "## How to set it up",
+    "1. List the tasks you repeat every week and circle the four that take the most time.",
+    "2. Give each of the four tasks a single job title, such as \"researcher\" or \"editor\".",
+    "3. Write a brief for each job in ChatGPT (Codex) or Claude Code: what it receives, what it returns and what it must never do.",
+    "4. Save each brief as its own saved assistant, project or instruction file, so it opens ready for its job.",
+    "5. Store the four briefs together in Notion so you can find and edit them in one place.",
+    "6. Run each assistant on one real task and note where its answer missed what you wanted.",
+    "7. Tighten the brief to fix that miss, then run it again.",
+    "8. Pass work between assistants by hand first, and only automate a handover once it works reliably.",
+    "Watch out: do not let one assistant take on a second job. The point is one job each, so a new job needs a new assistant.",
+    "## Prompt to build your own",
+    "```\nYou are helping me set up four AI assistants, each with exactly one job.\nMy four recurring jobs are: <job 1>, <job 2>, <job 3>, <job 4>.\nI use <ChatGPT, Codex or Claude Code> and I keep notes in <Notion or another notes tool>.\nFor each job, write a brief I can paste into a saved assistant or project. Each brief must state:\n- the single job and what is out of scope\n- the input it receives, with an example\n- the exact format of its output\n- three rules it must follow, and one thing it must never do\nThen write a short handover note for each assistant explaining what it passes to the next one, if anything.\nConstraints: keep every brief under 150 words, use plain English, and do not give any assistant a second job. Return the four briefs first, then a one-page checklist I can use to test each assistant on a real task.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481ab9a6bf8cbc3316b4b",
-  "guideTitle": ""
+  "guideTitle": "Split your work across four focused AI assistants"
 }
