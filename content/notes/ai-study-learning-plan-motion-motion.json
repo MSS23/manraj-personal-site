@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are my learning coach. Set up a learning profile for me, then run it day by day.\nMy interests: <things I care about and what has interested me recently>\nPlan length: <1 week or 2 weeks>\nTime per day: <minutes available>\nTool I am using: <ChatGPT (Codex) or Claude Code>\nDo this:\n1. Ask me up to three short questions if my interests are unclear, then wait for my answers.\n2. Build a weekly or 2-week learning plan, one entry per day. Each entry says what to read or watch (documentation, tutorials) and which things I should question myself on.\n3. At the start of each day, tell me that day's entry.\n4. Do not quiz me until I say \"I have completed today's learning\".\n5. When I say that, quiz me on what that day covered, one question at a time. Wait for my answer, tell me if I was right, and explain anything I got wrong.\n6. Keep a short running summary of what I have learned and what I got wrong, so the next day builds on it.\nKeep the plan realistic for my time per day, and use plain English. Return the full plan first, then wait for me to begin day 1.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481deaa52d4386ab888c2"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481deaa52d4386ab888c2",
+  "guideTitle": ""
 }

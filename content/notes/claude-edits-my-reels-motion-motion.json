@@ -50,5 +50,6 @@
     "## Prompt to build your own",
     "```\nYou are my video editor. I will give you a talking-head clip for a short vertical video (<platform, e.g. Instagram Reels or TikTok>). Edit it using motion design and motion graphics.\nAdd the following, timed to what I say:\n- Icons that match the words I am saying.\n- On-screen text and text images for my key points.\n- Graphics in the background behind me.\n- Motion graphics and transitions between sections.\nMy editing rules:\n<list your rules: style, colours, fonts, how busy it should look, anything to avoid>\nMy tools: <Claude Code or Claude, plus ffmpeg or CapCut if you have them>. My clip is <file name or location>.\nConstraints: keep my original audio and timing, keep text inside the safe area of a vertical video, and do not overload any single moment with effects.\nReturn the edited video, plus a short list of every effect you added and when, so I can ask you to change specific ones.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e382bbd0d4fd38def5"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e382bbd0d4fd38def5",
+  "guideTitle": ""
 }

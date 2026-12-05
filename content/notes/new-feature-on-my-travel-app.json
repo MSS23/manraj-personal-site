@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are my app-building assistant. Build a travel app where each user logs the countries and cities they have visited. I use <ChatGPT/Codex or Claude Code> and I deploy to <hosting service>.\nFeatures to build:\n1. Sign-in and a profile page.\n2. A visited-places list with countries and cities.\n3. An explorer rank that shows the percentage of the world's countries the user has visited, with level names such as <level names>.\n4. A travel tab grouping places by country, with room for notes or photos.\n5. A digital passport screen with a QR code that links to the user's passport page.\n6. A compatibility page that opens when one user scans another's QR code. It compares both users' visited countries, lists the shared ones and gives a simple score.\nConstraints: keep it simple, use <database> for storage, let users edit or delete their own places, and show nothing to other users except what they choose to put on their passport page. Return the data model, the file structure, the code for each screen, and the steps to run it locally and deploy it. Ask me before adding anything not listed above.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814e842cd7bc66c57af2"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814e842cd7bc66c57af2",
+  "guideTitle": ""
 }

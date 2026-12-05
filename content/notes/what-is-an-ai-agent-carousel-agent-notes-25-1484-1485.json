@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build my first AI agent. I am not a developer, so explain each step in plain English.\nBuild a small agent that answers one question: <my question, e.g. \"Do I need an umbrella in <my city> today?\">.\nThe agent must work in four steps and print each one as it happens:\n1. Understand the question and decide which tool it needs.\n2. Call the tool: <a free public weather API or other data source I have access to>.\n3. Read the tool's result and check it answers the question.\n4. Reply to me in one or two plain sentences.\nConstraints:\n- Use <ChatGPT/Codex or Claude Code> and <my programming language, or \"whichever is simplest\">.\n- One tool only, with no extra features.\n- Keep any API key in an environment variable, never in the code.\n- If the tool fails or returns nothing, say so instead of guessing.\nReturn the full code, the exact commands to run it, and a short test: three example questions with the answers I should expect.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4817db97ae52fca603931"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4817db97ae52fca603931",
+  "guideTitle": ""
 }

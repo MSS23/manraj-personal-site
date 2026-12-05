@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a travel cross-check in Notion. I use Notion and Notion AI, and I also have <ChatGPT or Claude Code>. My trip is <destination and dates>. My bookings are <flights, taxi, hotel>, and the confirmations arrive in <email or app>.\nDesign a simple setup that:\n1. Gives me a Notion page template for one trip, with fields for each flight (airport, date, time) and each booking (type, pick-up location, drop-off location, date, time).\n2. Lists how to connect my booking sources to Notion so the details land in that page.\n3. Gives me one reusable question to ask Notion AI that compares every booking's location and time against the flights and flags any mismatch, such as a taxi booked to the wrong airport.\n4. Says what the check cannot see, so I know when to verify by hand.\nConstraints: use only the tools I have, keep it to one page per trip, and use plain English. Do not ask for passwords or payment details. Return the page template, the setup steps in order, and the exact question to ask Notion AI.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481918919ed475f56b21a"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481918919ed475f56b21a",
+  "guideTitle": ""
 }

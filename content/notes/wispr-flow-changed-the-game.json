@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up a voice-first way of building apps. I have <ChatGPT/Codex or Claude Code>, a <Windows/Mac> computer, and a speech-to-text app called <Wispr Flow or similar>.\nBuild me a short working routine and a reusable template for spoken instructions to my coding assistant. I am working on <describe my app>.\nReturn:\n1. A step-by-step routine: start dictation with a shortcut, describe one change, stop dictation, check the transcript, send it, then review the app.\n2. A fill-in template for a spoken change request that names the screen, the element, what is wrong and what I want instead.\n3. Three worked examples written for <my app>.\n4. A checklist for reading the transcript before sending, covering misheard words and missing details.\nConstraints: plain English, one change per request, and never use AI to write personal messages to people. Ask me up to three questions first if you need more detail.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816794e8c03a1b8e094d"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816794e8c03a1b8e094d",
+  "guideTitle": ""
 }

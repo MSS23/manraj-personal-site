@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me get an Android APK of my app onto my own phone so I can check how the Android version looks.\nMy app: <describe the app and the framework or language it uses>\nMy computer: <Windows, Mac or Linux>\nMy phone: <Android phone model>\nTools I have: <ChatGPT/Codex or Claude Code>, <Google Drive or a USB cable>\nDo this:\n1. Read my project and tell me which build route gives an installable APK for this framework.\n2. Give me the exact commands to run, one at a time, with what each one does.\n3. Tell me where the finished APK file will be created.\n4. Explain how to move it to my phone and how to allow installing it, using plain steps.\n5. Tell me what to look at in the Android version first, such as layout, buttons and text size, and how to note changes for the next session.\nConstraints: no paid services unless unavoidable (say so if so), no changes to my existing code unless the build needs them, and ask me before changing anything. Return a numbered checklist I can follow, plus a short list of common build errors and their fixes.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481928485d16b8d9114e1"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481928485d16b8d9114e1",
+  "guideTitle": ""
 }

@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nI want to build <what I want to make> for <who it is for>. I have access to <ChatGPT / Codex / Claude Code and any other tools I use>.\nDo not build anything yet. Interview me first. Ask one question at a time and wait for my answer before the next. Cover the goal, who it is for, what a good result looks like, what I already have, and any limits on time, budget or tools. If an answer is vague, ask a follow-up instead of assuming.\nKeep going until you have enough to build it without guessing. Then write a short brief of my answers and ask me to confirm or correct it. Once I confirm, build <the thing I want>, and tell me which of my answers each part of it came from.\nUse plain English and avoid jargon.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481448a3ce28fb95e6a81"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481448a3ce28fb95e6a81",
+  "guideTitle": ""
 }

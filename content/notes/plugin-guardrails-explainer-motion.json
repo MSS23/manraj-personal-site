@@ -51,5 +51,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a Claude Code plugin that stops broken pull requests reaching GitHub.\nMy project: <language and framework>\nMy repository host: GitHub\nMy team size: <number of developers>\nWhat \"works as intended\" means for us: <for example tests pass, build succeeds, linter is clean>\nBuild a plugin that Claude loads whenever a session is active. When anyone commits, the plugin must run the checks above automatically, so nobody has to remember. The pull request must only be opened on GitHub once every check passes. If a check fails, show the author which one and why, so they can fix it first.\nConstraints:\n- No new process for the team to follow; it runs on its own at commit time.\n- Reviewers still review the pull request as normal.\n- Use only tools I already have: <list, e.g. Claude Code, git, GitHub CLI>.\nReturn: the plugin's file layout, the full contents of each file, the steps to install it for the whole team, and one test I can run to prove a failing commit is blocked from reaching GitHub.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481718d4bd85cd697ffaf"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481718d4bd85cd697ffaf",
+  "guideTitle": ""
 }

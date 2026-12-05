@@ -41,5 +41,6 @@
     "## Prompt to build your own",
     "```\nHelp me design a small team of AI assistants, one per area of my life.\nMy areas: <content, personal email, business inbox, ...>.\nTools I already use: <Notion, Gmail, Telegram, Claude, ...>.\nFor each area, give me:\n1. A one-sentence job for that assistant.\n2. The accounts it should connect to, and the ones it must never touch.\n3. What it may do alone and what needs my approval first.\n4. The first three instructions I should paste into it.\nThen tell me whether a shared knowledge page in Notion would help, what should go in it, and what must stay out of it.\nKeep it simple enough to set up in one evening.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e48175a7a4ef2e676fa140"
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e48175a7a4ef2e676fa140",
+  "guideTitle": ""
 }

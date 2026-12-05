@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are my build assistant. Help me set up an AI agent that edits my short-form video reels when I send it a text message, then schedules the finished reel.\nWhat I have: <AI agent tool, for example Claude Code or Codex>, <messaging app>, <video editing tool>, and a Metricool account connected to <Instagram and TikTok accounts>.\nBuild this flow:\n1. The agent listens for my messages on <messaging app>.\n2. When I describe an edit, it finds the right raw clip in <clips folder>.\n3. It edits the clip following my rules: <cuts, captions, aspect ratio, maximum length>.\n4. It saves the result to <output folder> and sends the finished reel back to me in the chat.\n5. Only after I reply \"approved\", it schedules the reel through Metricool for <date and time>.\nConstraints: nothing is scheduled or published without my approval, and the agent must keep my original clips untouched. Keep API keys and tokens in environment variables, never in the code.\nReturn: a short architecture diagram in text, the step-by-step setup commands, the agent instructions file, and a checklist to test the flow with one clip before I use it for real.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a29042c028cd26bee8"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a29042c028cd26bee8",
+  "guideTitle": ""
 }

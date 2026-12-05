@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me reduce my Vercel build minutes so I stop getting surprise bills. I deploy a website or web application on Vercel from a GitHub repository, and I am not an expert, so explain each step in plain English.\nPlease do the following:\n1. Tell me exactly where in the Vercel dashboard I set the build machine to its lowest setting for <project name>, and what trade-off I accept (slower deployments).\n2. Help me add a rule so that not every GitHub push triggers a Vercel build. My repository is <repository name> and the pushes that should deploy are <for example: only the main branch, or only changes to the app folder>.\n3. Give me the exact settings, or the ignore-build configuration, needed for that rule, and show a short example for my project type, <framework, for example Next.js>.\n4. List the checks I should run afterwards to confirm builds are being skipped when they should be, and where to see my build minute usage.\nKeep the answer short, number the steps, and flag anything that could stop a needed deployment from running.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814fb55bc2737c3b8208"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814fb55bc2737c3b8208",
+  "guideTitle": ""
 }

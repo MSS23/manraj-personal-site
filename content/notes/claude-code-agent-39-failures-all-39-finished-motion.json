@@ -55,5 +55,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a failed-run checker for my Claude Code agent. When a run reports an error, the checker must first test whether the work was actually finished before anything is rerun.\nBuild a script in <language> that runs these five checks in order:\n1. Read the end of the session transcript from <transcript location> and look for a final answer written just before the error.\n2. Accept an answer only if it belongs to the current run, and ignore anything older.\n3. Look for the output file at <output path> and treat a missing file as a failure.\n4. Run my validation checks on the file: <list of checks, for example no black ending, keyword present, guide present>. Use ffmpeg for any video checks.\n5. If the reply is empty, retry up to <retry cap, for example 3> times, then send an alert to my phone through <alert channel, for example Telegram>.\nAlso log every run where check one found a finished answer, so I can count how many reported failures were really complete.\nI use <tools I have, for example Claude Code, Python, ffmpeg, Telegram>. Keep it simple and readable, with each check as its own function. Return the full code, a short explanation of how the checks connect, and how to test it with a run that reported an error but had finished.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481d4a367f6f754629ab1"
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481d4a367f6f754629ab1",
+  "guideTitle": ""
 }

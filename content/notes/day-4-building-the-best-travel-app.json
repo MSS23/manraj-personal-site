@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are my senior developer. Help me build a social travel app called <app name>. Users can connect with friends and family, talk to each other, and share albums of places they have been. The app also shows a travel compatibility score between two connected users. It has one standout feature built around <scanning feature, e.g. scanning something users already have>.\nI have <ChatGPT or Claude Code>, a Supabase account and a Vercel account. I am not an experienced developer, so explain each step in plain English.\nConstraints: build the smallest working version first, with sign-up, albums, friend connections and the compatibility score. Keep a clear place to add paid pro features later. Do not store passwords or keys in the code.\nReturn: 1) a short plan in order, 2) the database tables for Supabase, 3) the code for the first working version, 4) step-by-step instructions to deploy it on Vercel, 5) a monthly cost estimate so I know what hosting will cost.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817fab68c03394eef8e4"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817fab68c03394eef8e4",
+  "guideTitle": ""
 }

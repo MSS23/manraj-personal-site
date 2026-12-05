@@ -44,5 +44,6 @@
     "## Prompt to build your own",
     "```\nYou are my senior full-stack developer. Help me build a shareable travel memories app, working in small steps I can show publicly each day.\nThe app needs:\n1. A globe where a user marks the places they have travelled.\n2. Sharing, so one user can share their globe with another person.\n3. A compatibility view that compares two users' travel history and shows how well they would travel together, explained in plain language.\n4. Simple accounts and saved trips.\nMy tools: <ChatGPT/Codex or Claude Code>, <Vercel for hosting>, <Supabase for accounts and data>. My experience level: <beginner/intermediate>.\nConstraints: keep the first version small, no features beyond the three above, and tell me what you are assuming before you build.\nReturn: a step-by-step build plan split into days, the data tables you would create, the first day's code, and a short list of what I should post publicly after each day to explain the app and collect feedback.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48101ab5ff2625af2e22f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48101ab5ff2625af2e22f",
+  "guideTitle": ""
 }

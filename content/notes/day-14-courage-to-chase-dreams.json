@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me write a short WhatsApp message to share something I've built with my contacts. The product is <what you built, one sentence>. People can <sign up here: link / try the demo account: link and login>. I'm on day <number> of building it in public.\nWrite three versions of the message in my voice (<casual / professional / funny>). Each should be under 60 words and should: say I've built this; say it might be of interest; invite them to tell me if it is; point them to the sign-up or demo account; and make clear there is no pressure to reply.\nThen give me:\n1. A one-line reply I can send to people who respond with interest.\n2. A one-line reply for people who say it's not for them.\n3. A simple checklist for sending to my contacts in batches and tracking who replied, using <Google Sheets / Notion / notes app>.\nUse British spelling, no hype, no emoji. Do not invent features or numbers; only use what I've given you.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813da08dc76c2659adf0"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813da08dc76c2659adf0",
+  "guideTitle": ""
 }

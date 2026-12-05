@@ -48,5 +48,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a simple AI agent that answers weather questions by calling a weather API itself.\nWhat to build: an agent that takes a plain-language request from me, works out the date it needs, decides to call a weather API, fetches the result and replies with a short answer in plain English.\nTools I have: <ChatGPT (Codex) or Claude Code>, and an API key for <weather API provider>.\nConstraints:\n- Give the agent the weather API as a tool it can call, and tell it today's date at the start of every request.\n- The agent must choose when to call the API; I should not have to fetch the data myself.\n- Keep the API key out of the code and out of anything I share, and load it from an environment variable.\n- Handle a failed call by telling me the API could not be reached, rather than inventing a forecast.\nShow the three stages in the output: my input, which source the agent chose, and the final answer.\nReturn: the full code, the exact steps to run it on my machine, and one example request such as \"What is the weather in <my city> tomorrow?\" with the expected output.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481f7a30fe967ae9388dc"
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481f7a30fe967ae9388dc",
+  "guideTitle": ""
 }

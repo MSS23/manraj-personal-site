@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add a read-only demo account and a \"Try demo account\" entry point to my web app, so visitors can see everything without signing up.\nMy app: <describe your app in one sentence>\nMy stack: <for example Next.js, Supabase, Vercel>\nMy headline feature: <the feature that sells the app>\nBuild this:\n1. A demo user in the database with realistic sample content.\n2. Read-only enforcement at the database level (row-level security or equivalent), so the demo user can view everything but cannot create, edit or delete anything.\n3. A \"Try demo account\" button on the landing page that signs the visitor in as the demo user with no form.\n4. A visible banner inside the app saying it is a read-only demo, with a sign-up link.\n5. A short Product Hunt launch checklist: tagline, description, first comment and the assets I need.\nConstraints: no secrets in client code, the demo user must not be able to reach other users' private data, and keep the changes small.\nReturn the migration or schema changes, the code for the button and sign-in route, how to test read-only is enforced, and the checklist.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816a97d2dd262d06292b"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816a97d2dd262d06292b",
+  "guideTitle": ""
 }

@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a Claude skill so I stop re-prompting for the same task. The task I repeat is <task, e.g. writing LinkedIn posts in my voice>. I use <Claude Code or ChatGPT / Codex>.\nBuild the skill as a folder of instructions that Claude reads every time. Create:\n1. A clear skill name for <task>.\n2. An instruction file with my rules: tone <describe tone>, structure <describe structure>, words and habits to avoid <list>.\n3. A place for my own finished examples, and an instruction to read them and match their tone before writing.\n4. The single line I will type to call the skill, for example \"use the skill to write about <topic>\".\nAsk me for anything you need first, such as my rules and three to five of my real examples. Do not invent rules or examples I have not given you. Keep everything plain English and short.\nReturn the folder structure, the full text of each file, and the one-line call. Then show how to test it with <topic> and how to improve the rules if the result does not sound like me.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48105b2d7cb60e7a82e22"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48105b2d7cb60e7a82e22",
+  "guideTitle": ""
 }

@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me turn a prompt I keep retyping into a Claude skill.\nHere is the prompt I currently retype: <paste your prompt>.\nWhat it is for: <task or outcome>.\nWhat a good result looks like: <your criteria>.\nBuild one SKILL.md file with three parts: a name, a one-sentence description of when to use it, and clear step-by-step instructions based on my prompt. Keep the instructions specific enough that I get the same kind of result every time. Do not add steps I have not described.\nI use <Claude Code or Claude's skills settings>. Tell me exactly where to save the file, how to run the skill with one command, and how to test it against my old prompt.\nReturn: the full SKILL.md text in one code block, then the save location, the command, and a three-point checklist for deciding when something else is worth turning into a skill.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812cbf1df84ce74f73da"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812cbf1df84ce74f73da",
+  "guideTitle": ""
 }

@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build an AI agent skill that keeps my project documentation up to date on every commit.\nMy setup: a GitHub repository called <repo name>, a team of <number> people who push code to it, and I use <Claude Code or ChatGPT Codex>. The documents that must always match the code are <list, e.g. README, setup guide, architecture notes>.\nBuild:\n1. A skill that reads the latest commit's changes, then updates only the documents that are affected, keeping the existing tone and structure.\n2. A trigger that runs the skill on every commit, using a Git hook or a GitHub workflow, whichever fits my setup better.\n3. A rule that the agent commits its documentation changes separately, so the team can review them.\nConstraints: never invent features that are not in the code, never delete documentation without saying why, and keep each update short.\nReturn the skill file, the trigger configuration, and step-by-step instructions to install both. Then give me a short checklist for testing it on one small commit.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813d8c38e5b46394cd5c"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813d8c38e5b46394cd5c",
+  "guideTitle": ""
 }

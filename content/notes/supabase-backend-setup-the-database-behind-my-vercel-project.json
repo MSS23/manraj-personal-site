@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add a database backend to a web app. I already deploy my app on Vercel and I want to use Supabase as the database, connected directly into the Vercel project.\nMy app: <describe the website or web app>\nWhat it creates and needs to keep: <for example, reports, orders or sign-ups>\nTools I have: <ChatGPT / Codex or Claude Code>, a Vercel account, a Supabase account.\nPlease do the following:\n1. Propose a simple Supabase table for the data above, with column names and types.\n2. Give me the steps to create the Supabase project and the table.\n3. Show how to connect the Supabase project to my Vercel project, so the connection details are stored in Vercel and not written into my code.\n4. Write the code that saves each new item to Supabase when it is created, and reads it back to show on the page.\n5. Give me a short checklist to confirm on the live Vercel site that a new item appears as a row in Supabase.\nUse plain English, keep the code minimal, and tell me exactly where each piece of code goes. Do not add any other services.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810b93abdc10acf6ffd9"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810b93abdc10acf6ffd9",
+  "guideTitle": ""
 }

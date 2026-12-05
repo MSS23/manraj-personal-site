@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a phone-controlled reel editing assistant. I will message it from my phone, and it will edit a video and schedule it for me.\nTools I have: <chat app on my phone>, <agent framework or Claude Code or Codex>, <video editing tool, for example ffmpeg or CapCut>, a Metricool account connected to <my Instagram and TikTok accounts>.\nBuild this:\n1. A bot that receives a message and a raw video from me in <chat app>.\n2. An edit step that applies <my edit rules, for example cut silences, add captions> and returns a finished reel.\n3. A reply that sends the finished reel back to me in <chat app> and waits for me to approve it.\n4. After I approve, a step that schedules the reel through Metricool to <Instagram and TikTok> at <day and time>.\nConstraints: nothing is scheduled without my approval, secrets live in environment variables and never in the code, and every step reports success or failure back to me in the chat.\nReturn: a short plan, the setup steps in order, the code for each part, and a checklist to test one reel from message to scheduled post.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48152993eceafa02b2580"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48152993eceafa02b2580",
+  "guideTitle": ""
 }

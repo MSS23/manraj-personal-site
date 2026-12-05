@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are my requirements interviewer. I want to build <what I want to build>. My end goal is: <the target I will judge the result against>. I have access to <my tools, for example ChatGPT, Claude Code, an AWS, GCP or Microsoft account>, and my experience level is <beginner / some experience / experienced>.\nDo not build anything yet. Interview me, one question at a time, going back and forth. Start from the end goal and walk me backwards: what the architecture should look like, which service provider or cloud platform I should use (AWS, GCP or Microsoft), and what each part is for. Give me your advice and the reasons for it at each step, and ask me questions wherever I am unsure.\nConstraints: <budget, deadline, anything that must or must not be used>. Explain every choice in plain English so I understand the structure well enough to diagnose problems myself.\nWhen I say I am done, return the finished requirements as a clear written document: the end goal, the architecture, the chosen platform, and the parts to build, in order. Then wait for my go-ahead before you build anything.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481309ba5ec0f7560a8c3"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481309ba5ec0f7560a8c3",
+  "guideTitle": ""
 }

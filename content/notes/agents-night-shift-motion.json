@@ -53,5 +53,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up an overnight AI agent run for my app using Claude Code. I have Claude Code, a Linear workspace with tickets, a git repository on <git host, e.g. GitHub>, and a Discord server where I can create a webhook.\nBuild me a single command that does the following:\n1. Reads the open tickets in the Linear project <project name>.\n2. Wave one: starts one research agent per ticket to scope it, listing the files to change and the steps to take. Research agents must not edit code.\n3. Wave two: starts build agents that implement the scoped tickets on a new branch. Total agents should be about <number, e.g. 24>.\n4. Combines the work into ONE draft pull request. Agents must never write to the main branch.\n5. Posts a short message with the draft PR link to my Discord webhook <webhook URL placeholder> when finished.\nRules: work only from real Linear tickets, keep thinking and doing separate, and report somewhere I will see it. Return the command or script, the agent instructions for each wave, a setup checklist, and a small test I can run on two tickets before trusting it overnight.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481daac32de505992fadb"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481daac32de505992fadb",
+  "guideTitle": ""
 }

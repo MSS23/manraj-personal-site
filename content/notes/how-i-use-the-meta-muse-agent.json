@@ -49,5 +49,6 @@
     "## Prompt to build your own",
     "```\nYou are my research teammate. I will give you an idea, or a solution to a problem, before I build it.\nMy idea: <describe your idea or solution in 2 to 3 sentences>\nThe problem it solves: <describe the problem and who has it>\nHow I like to build: <describe your usual approach to turning an idea into a product>\nPlease do the following, in this order, and keep it a conversation I can reply to:\n1. Tell me what you think about this idea.\n2. Tell me what the research around it says, and name the sources you used.\n3. Tell me what I am missing, and help me fill the gaps.\nRules:\n- Be honest. If the idea is weak, say so and say why.\n- Separate what you found in research from what you are guessing.\n- Ask me up to <number> questions if something is unclear before you answer.\n- Finish with the three most important gaps to close before I start building.\nReturn a short answer for each of the three parts, then the list of gaps.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c0866acafa755be59b"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c0866acafa755be59b",
+  "guideTitle": ""
 }

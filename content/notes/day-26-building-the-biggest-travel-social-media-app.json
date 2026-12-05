@@ -45,5 +45,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a travel social app. I use <ChatGPT/Codex or Claude Code> and can host on <Vercel or similar>, with a database such as <Supabase or similar>.\nBuild it as a mobile-first web app first, then plan the Android version. The app has four bottom buttons:\n1. Globe: an interactive globe of the places I have visited.\n2. Feed: the home screen, showing other users' globes that I can open.\n3. <your fourth button>.\n4. Profile: a wrapped summary of my travel, a passport of my trips, and a QR code that other users can scan with their camera to connect with me.\nConstraints: keep the first version small, make it work well on a phone screen, and do not store anything sensitive beyond what the features need.\nReturn: a short build plan, the data tables needed, the screens in the order to build them, the code for the first screen, and a checklist for testing the app on my own Android phone and preparing for the Google Play Store. Ask me anything unclear before you start.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481bc8abae978075d3ff7"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481bc8abae978075d3ff7",
+  "guideTitle": ""
 }

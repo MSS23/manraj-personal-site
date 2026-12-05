@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me tidy a slow laptop without buying a new one. Sort the files on my laptop and in my Google Drive.\nWhere to look:\n- Laptop folders: <folders on my laptop to sort>\n- Google Drive folders: <Google Drive folders to sort>\nRules:\n1. Group files into clear, sensible folders so I can find things again.\n2. Do not delete anything. If you are not sure a file is needed, move it to a folder called \"to be deleted\" (one on my laptop, one in Google Drive) and leave it there.\n3. Do not touch system files, installed programs, or anything in <folders to leave alone>.\n4. Work in small steps and tell me what you are about to move before you move it.\nWhen you finish, return:\n- A short list of the folders you created and what each one holds.\n- A list of everything you moved into \"to be deleted\", with the reason for each file.\n- A reminder that I will review \"to be deleted\" and delete files by hand.\nAsk me first if anything is unclear.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7af28d33189a498f0"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7af28d33189a498f0",
+  "guideTitle": ""
 }

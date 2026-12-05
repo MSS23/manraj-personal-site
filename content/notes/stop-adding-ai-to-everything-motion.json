@@ -48,5 +48,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me use AI in a process. The process is: <describe the process>. My situation is: <for example, I repeat it weekly / I am new to it / I want it automated>.\nFirst, tell me which of three approaches fits best: (1) AI as a step inside the process, (2) AI to explain and help me understand the process, or (3) AI to build the process as a software tool, a Claude routine or an n8n automation. Give your reasons in two or three sentences.\nThen do the approach you chose:\n- For (1), show exactly where in the process AI belongs and write the prompt for that step.\n- For (2), explain the process step by step in plain English, with a short glossary.\n- For (3), propose the simplest build using the tools I have: <ChatGPT / Claude Code / n8n / other>, and list the build steps.\nKeep it simple, assume I am not technical, avoid jargon, and flag anything I need to check by hand. Return a short plan I can follow today.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48183aa11e0820618d134"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48183aa11e0820618d134",
+  "guideTitle": ""
 }

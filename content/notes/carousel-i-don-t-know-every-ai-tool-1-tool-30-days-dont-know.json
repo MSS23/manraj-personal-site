@@ -34,5 +34,6 @@
     "## Prompt to build your own",
     "```\nYou are my AI coach. I want to follow a 30-day plan using exactly one AI tool, <TOOL NAME>, instead of trying to learn every AI tool.\nMy role or business: <WHAT I DO>\nThe repeated task I want help with: <TASK>\nTime I can spend each day: <MINUTES>\nTools I already have: <ChatGPT / Codex / Claude Code / OTHER>\nBuild me a 30-day plan that uses only <TOOL NAME>. Constraints: plain English, no jargon, no extra tools, one small action per day, and a short note to write down each day about what worked and what did not. Keep each day's action to what fits in <MINUTES>.\nReturn: a table with one row per day (day number, the action, what to note down), a short review checklist for day 30, and three questions to ask myself on day 30 to decide whether to keep the tool, change how I use it, or pick another one.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481a58e3dd4b237d2f852"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481a58e3dd4b237d2f852",
+  "guideTitle": ""
 }

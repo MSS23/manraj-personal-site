@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a small web app with no servers I have to look after. I use Supabase for the backend (database, auth and API) and Vercel for hosting. I will build with <ChatGPT (Codex) or Claude Code>.\nThe app should: <one sentence describing what the app does and who uses it>.\nPlease do the following:\n1. Propose the database tables I need for <my data, for example customers, bookings or notes>, and write the SQL to create them.\n2. Add Row Level Security policies so each signed-in user can only read and change their own rows.\n3. Set up Supabase Auth with <email and password or magic link>.\n4. Build a simple front end in <framework, for example Next.js> that reads and writes the data through the Supabase client.\n5. Explain how to deploy it on Vercel and which environment variables to add.\nConstraints: use only the publishable key in the browser, never the service-role key. Keep the code minimal and explain each step in plain English.\nReturn the SQL, the code files, and a short checklist for deploying.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0bb6ac0017f896faf"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0bb6ac0017f896faf",
+  "guideTitle": ""
 }

@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me design a personal and project systems setup. I want to replace guesswork with measurable inputs that produce results.\nMy areas: <health, app or business, other>.\nTools I already use: <for example ChatGPT, Claude Code, Notion, Google Drive, Telegram>.\nMy current habits in each area: <describe how you operate now>.\nPlease do the following:\n1. For each area, identify the few inputs that drive the result, for example daily protein and carbs for health, or error alerts and user feedback for an app.\n2. Design a simple tracking sheet or database in <tool> where I record those inputs and my target for each.\n3. For my app, <app name or type>, set out how to add error and downtime monitoring that alerts me, and how to send every piece of user feedback automatically to me in <Telegram, email or Notion>.\n4. Suggest one old habit to replace with a new rule, with the rule written as a single sentence, and a weekly check to see whether it is working.\nKeep it practical and use only tools I already have. Return a step-by-step setup plan, the tracking template, and a short weekly review checklist. Ask me questions if any placeholder is unclear.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811d8667e05a852428fd"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811d8667e05a852428fd",
+  "guideTitle": ""
 }

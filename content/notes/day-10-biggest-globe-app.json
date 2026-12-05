@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are my pair programmer. I am building a travel app in public and posting an update each day. I use <ChatGPT/Codex or Claude Code> and I am a <beginner/intermediate> developer.\nHelp me run a daily build loop for <my app idea>:\n1. Give me a simple template for a numbered daily update (\"Day <number>\") covering bugs fixed, feedback received, and what I build next.\n2. Help me keep a bug list: ask me to paste any errors, then explain each cause in plain English and suggest the smallest fix.\n3. Help me turn viewer comments into a ranked feature list, with the feature people responded to most at the top.\n4. For the top feature, <describe the feature, for example scanning for possible friends or connections>, outline the screens and data it needs and a first version I can build today.\nConstraints: plain English, small steps, no extra tools beyond <tools I already have>, and ask me a question if anything is unclear before you write code.\nReturn: the daily update template, a bug-fix checklist, the ranked feature list, and a step-by-step plan for the top feature.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811f8695c402ffc1c969"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811f8695c402ffc1c969",
+  "guideTitle": ""
 }

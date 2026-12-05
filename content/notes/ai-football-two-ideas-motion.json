@@ -45,5 +45,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a small machine learning project about football. I have <ChatGPT/Codex or Claude Code> and can run Python on <my computer>.\nGoal: predict <player market value | the opposition's formation> using Premier League data.\nPlease:\n1. Suggest where I can get Premier League data for this, and say which columns I would need. Do not assume lower-league data is available.\n2. List the variables the model should use to predict <target> and explain why each matters.\n3. Write simple, commented Python that loads the data, trains a machine learning model and predicts <target>.\n4. Show how to compare predictions with the real <values | formations> so I can see how well it works.\n5. Tell me in plain English what the result means and whether it could improve an existing process or create a new one.\nConstraints: I am a beginner, so keep the code short and explain each step. Use only free tools. Ask me questions before you start if anything is unclear.\nReturn: the data plan, the variable list, the full code, and a short summary of the results.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c4818dcfbf6cb47931"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c4818dcfbf6cb47931",
+  "guideTitle": ""
 }

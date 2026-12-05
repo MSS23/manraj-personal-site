@@ -45,5 +45,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up a way to run AI agents while I'm away from home. I have a desktop PC that stays at home, an old laptop, a phone with Telegram, and an account with <ChatGPT/Codex or Claude Code>. I want the PC to do all the work and the phone to be only for approving results.\nBuild this with me step by step:\n1. Connect the old laptop to my home PC so the compute stays on the PC. Use <remote access method I prefer>.\n2. Install an open-source agent harness on top of that, such as Hermes, and explain how to start it.\n3. Configure jobs for <job 1, for example video edits>, <job 2, for example tidying my Notion board> and sending Telegram messages.\n4. Create a Telegram bot and wire it so every finished edit arrives as a preview I can watch on my phone and approve or reject with a reply.\nConstraints: do not run Claude Code directly on my phone. Keep all tokens and keys in environment variables, never in the code. Give me commands for <Windows/Mac/Linux>.\nReturn a numbered setup plan, the exact commands, and a short test I can run to confirm a preview reaches my phone.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817b9ccbe6afcbf3c66f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817b9ccbe6afcbf3c66f",
+  "guideTitle": ""
 }

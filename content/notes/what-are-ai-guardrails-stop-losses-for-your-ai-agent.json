@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add guardrails to an AI agent I am building. The agent will <describe what the agent does, e.g. trade, send emails, edit files>. I use <ChatGPT/Codex or Claude Code> and <the tools or accounts the agent connects to>.\nBuild the guardrails as part of the code, not as an afterthought. Include:\n1. A hard cap on what the agent can spend, lose or change: <maximum amount or limit>.\n2. A stop loss or equivalent kill switch that halts the agent automatically when losses or errors reach <threshold>.\n3. A dry-run mode that uses fake or minimal amounts, which must be passed before real use.\n4. A log of every action the agent takes, and an alert to me at <email or messaging app> when a limit is hit.\n5. A manual stop I can trigger at any time.\nConstraints: keep the code simple, explain each guardrail in plain English, and never let the agent change its own limits.\nReturn the code, a short list of the guardrails and what each one protects against, and how I test each one before going live.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48153bb60ddcb462e1682"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48153bb60ddcb462e1682",
+  "guideTitle": ""
 }

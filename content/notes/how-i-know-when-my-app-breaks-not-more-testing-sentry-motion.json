@@ -49,5 +49,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add error tracking to my web app using Sentry.\nMy app: <describe the app and its framework, for example a Next.js site>.\nHosting: <Vercel, or your host>.\nI use: <ChatGPT (Codex) or Claude Code> and I have a Sentry account with a project already created.\nPlease:\n1. Add the Sentry SDK to the app so unhandled errors are logged to Sentry.\n2. Read the Sentry connection details from environment variables called <your variable name>, and never hard-code them.\n3. Show me where to add those variables in <my host> settings.\n4. Add one deliberate test error I can trigger and then remove.\n5. Explain how to set up Sentry to watch <my live site address> and alert me when it is no longer reachable.\n6. Give me a short checklist to test it, including stopping the deployment and confirming Sentry reports it.\nKeep the changes small, explain each file you touch, and tell me what to check in Sentry afterwards.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481229065fcdf2fced7ba"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481229065fcdf2fced7ba",
+  "guideTitle": ""
 }

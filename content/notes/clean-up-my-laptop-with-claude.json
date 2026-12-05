@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me tidy my files. I use Claude Code in the terminal on <my operating system>, and I also have Google Drive.\nTask: sort and organise the files in these locations: <folder paths on my computer>, <hard drive names or paths>, and <Google Drive folder>.\nRules:\n- Never delete anything. Do not run any command that deletes, overwrites or empties the bin.\n- Create a folder called \"To Be Deleted\" in <location>. Move into it any file that looks unneeded, such as duplicates, old installers, temporary files or things you cannot identify.\n- Organise everything else into clear folders with plain names, grouped by <my preferred grouping, e.g. type or project>.\n- Do not rename or move files in <folders to leave alone>.\n- Work in small batches. Before each batch, show me what you plan to move and wait for my yes.\nWhen finished, return:\n1. A summary of the folders you created and how many files went into each.\n2. A list of everything placed in \"To Be Deleted\" with a one-line reason for each file.\n3. Anything you were unsure about, left where it was.\nI will review \"To Be Deleted\" myself and delete files manually.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ce9031c1eab2229e00"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ce9031c1eab2229e00",
+  "guideTitle": ""
 }

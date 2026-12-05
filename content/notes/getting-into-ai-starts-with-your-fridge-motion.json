@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build an AI portfolio project. My interest is <your interest, for example cooking>. I have <ChatGPT / Codex / Claude Code> and can run code on my own computer. My technical level is <beginner / some coding>.\nDo this in order:\n1. Suggest five portfolio project ideas based on my interest. For each one, describe a simple version where a user uploads a photo and the app uses AI to read it and make a decision, in the way a fridge photo could lead to a dish suggestion.\n2. Ask me which idea I want, then explain in plain English how the pieces fit together: the app screen, the photo upload, the AI model that reads the photo and the result shown to the user.\n3. Write the code for a first working version, with every step needed to run it locally.\n4. Tell me how to publish it so I can share a link.\n5. Help me write a short summary of what I built, which I can use for an AI product builder or AI product manager application.\nConstraints: keep it small enough to finish in a weekend, use only tools I can get for free or cheaply, and explain each step so I can say what I built.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481919b93ca7e35e5c26e"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481919b93ca7e35e5c26e",
+  "guideTitle": ""
 }

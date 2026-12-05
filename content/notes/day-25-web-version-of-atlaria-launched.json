@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me launch the web version of my app and handle the bugs that real users find. My app is <app name and one-line description>, built with <framework or stack>, and hosted on <hosting provider>. I have accounts for Sentry, Linear and Product Hunt.\nPlease:\n1. Explain how to add Sentry error logging to my stack, with the exact install and setup steps and the code to add.\n2. Explain how to set up a Linear team and a simple ticket template for bugs, with a title, what happened, where it happened and how many users it affects.\n3. Give me a launch-day checklist covering the days before and after launching on Product Hunt. It should include checking Sentry for new errors, turning real bugs into Linear tickets and ordering fixes by how many users each one affects.\n4. Suggest a quick test to confirm Sentry receives an error from the live site.\nKeep it beginner friendly and use British English. Return numbered steps and any code in separate code blocks. Do not assume I know the tools.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48155ad65f3132b252773"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48155ad65f3132b252773",
+  "guideTitle": ""
 }

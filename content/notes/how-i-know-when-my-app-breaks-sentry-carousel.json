@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up Sentry monitoring for my live app, so I find out when it breaks instead of relying only on tests. My app is <describe app: framework, language>. It is hosted on <hosting, e.g. Vercel> and its public address is <site URL>. I have a Sentry account and I use <ChatGPT/Codex or Claude Code> to edit my code.\nPlease:\n1. Tell me the exact command to run Sentry's setup wizard for my framework, and what each step it asks for means.\n2. Show any code or config changes the wizard makes, and explain them in plain English.\n3. Explain how to add a Sentry uptime monitor for my site, with an alert sent to <email or channel>.\n4. Give me a safe way to test the alert, such as pausing my site briefly, and how to confirm Sentry reported it.\n5. Explain how to cause a harmless error in my app and find it as an issue in Sentry.\nConstraints: do not commit secrets or the DSN to a public repository, use environment variables, and keep every step small enough to finish in one sitting. Return a numbered checklist I can follow, with the commands in code blocks.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481369827fbd77e443a77"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481369827fbd77e443a77",
+  "guideTitle": ""
 }

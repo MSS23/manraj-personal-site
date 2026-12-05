@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me turn user feedback into a prioritised fix list for my app, <app name>.\nI have collected feedback as WhatsApp replies from a broadcast I sent to about <number> contacts. I will paste the raw replies below. I am building with <your tools, e.g. ChatGPT or Claude Code> and my app is <web / iOS / Android>.\nPlease:\n1. Group the replies into three lists: crashes and bugs, feature ideas, and general comments.\n2. Merge duplicates and count how many people raised each item.\n3. Rank the crashes by how many people hit them and how badly they block use.\n4. Rank the ideas by how often they came up and how much work they look like.\n5. Give me a short plan for the next <number> days, fixes first, then the two best ideas.\n6. Draft a short, friendly thank-you message I can send back to the group, saying what I fixed.\nConstraints: plain English, British spelling, do not invent feedback I did not paste, and flag anything unclear so I can ask the person.\nReplies:\n<paste replies here>\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481369cbaf118fafd33c0"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481369cbaf118fafd33c0",
+  "guideTitle": ""
 }

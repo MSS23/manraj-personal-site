@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a personal operating system in Notion. I have a Notion workspace and access to Claude with permission to create and edit my Notion pages.\nBuild one hub page that works as a home screen, with a tile linking to each area below:\n1. A quarter goal: one number I am chasing this quarter and this week's experiment.\n2. Money: a monthly check on whether I hit my savings target, shown as a tick or a cross.\n3. Content: a database of video ideas, each with a hook, a script, image suggestions and camera angles for a talking-head video.\n4. Competitors: a page tracking what other creators in <my niche> are doing.\n5. Apps: a database of bugs and features, grouped by project.\n6. Career and learning: a page for <my career goals and what I am learning>.\n7. Travel: an itinerary page I can share on its own.\nAbout me: <describe my life, goals, projects and content in a few sentences>.\nKeep the layout simple enough to use on a phone. Do not share anything publicly. Return the list of pages you created and how they link together.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481fa82c2e4fe575f191b"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481fa82c2e4fe575f191b",
+  "guideTitle": ""
 }

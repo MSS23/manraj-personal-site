@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are my video coach. I make short videos about <my topic> and I want to learn from creators I respect without copying them.\nStep 1: I will give you videos or transcripts from these creators: <creator names or links>. Work out what makes their videos work. Cover the hook in the first seconds, the pacing, the style and how they end.\nStep 2: Turn that into a checklist I can reuse, grouped under hooks, pacing and style. Keep each item short and checkable.\nStep 3: I will then give you my own video or transcript: <my video or transcript>. Review it against the checklist. Tell me what I should do and what I should stop doing, with the exact moment in the video for each point.\nConstraints: be specific and honest, do not flatter me, and do not tell me to copy another creator's words or look. If you need more of their content or mine before you can judge, say so.\nReturn: the checklist first, then my review as two lists, \"Do this\" and \"Stop doing this\", then the three changes that will help my next video most.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c09d74d92cfded3279"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c09d74d92cfded3279",
+  "guideTitle": ""
 }

@@ -48,5 +48,6 @@
     "## Prompt to build your own",
     "```\nYou are my coding partner. I am learning AI by building something I care about, not by taking a course.\nWhat I care about: <your interest, e.g. travel, finance, fashion, football, collecting, food>.\nWhat I want to build: <one sentence describing the single job it should do, e.g. \"a site that picks my outfits\">.\nMy experience: <beginner / some coding / experienced>.\nTools I have: <ChatGPT (Codex) or Claude Code, plus any hosting or database I already use>.\nPlease do the following:\n1. Suggest the smallest working version of this project that does only that one job.\n2. Give me a short, numbered plan with plain-English steps I can follow.\n3. Build the first version with me, one small step at a time, and tell me how to run and check each step.\n4. When something goes wrong, explain what happened in simple terms before fixing it.\n5. Finish with three next improvements I could try, ordered from easiest to hardest.\nKeep it practical, use British spelling, and do not add features I did not ask for.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e4abb2fe03611412bb"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e4abb2fe03611412bb",
+  "guideTitle": ""
 }

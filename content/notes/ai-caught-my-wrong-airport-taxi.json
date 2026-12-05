@@ -48,5 +48,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up an AI travel check in Notion. I have a Notion workspace and I use <ChatGPT, Codex or Claude Code>. My trip is <destination and dates>.\nBuild me this:\n1. A trip page structure in Notion with the itinerary, flights and other bookings (<hotel, taxis, trains, tickets>) in one place.\n2. A day-by-day breakdown with recommendations.\n3. A \"check beforehand\" section at the bottom of the page. It should list the usual checks (passport, packing) and compare my bookings against each other. For example, it should check that each taxi goes to the right airport, terminal and time for the matching flight.\nConstraints:\n- The AI may read my Notion pages and write the trip page only.\n- It must never book, change or cancel anything. It only flags problems for me to check.\n- Each flag must say which booking it concerns and what looks wrong.\nReturn: the page structure, the exact prompt I should give my AI each time I add a booking, and a short checklist for connecting the AI to Notion.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481d0ad4fc9e647c09719"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481d0ad4fc9e647c09719",
+  "guideTitle": ""
 }

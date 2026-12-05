@@ -57,5 +57,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a personal operating system in Notion. I have a Notion workspace and I use Claude, and I want you to build the whole thing so I don't build it by hand.\nBuild these parts:\n1. One board where every idea I have lands. Each idea gets a script, a list of what goes on screen (the shots) and the camera angle.\n2. Four areas in the same workspace: content, career, learning and travel.\n3. A place that tracks the creators I watch, so I can see what they post without scrolling. The creators are: <list of creators and their channels>.\n4. Each trip as its own page that I can send to anyone. My trips are: <list of trips>.\nMy focus is <what I make or do>. My career goal is <career goal>. I'm currently learning <topics>.\nConstraints: keep the structure simple, use plain page and database names, and don't add anything I haven't asked for. Ask me before you share any page outside my workspace.\nReturn a short list of what you created, where each part lives in my workspace, and how I add a new idea to the board.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812dba43feb96bb588b1"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812dba43feb96bb588b1",
+  "guideTitle": ""
 }

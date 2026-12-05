@@ -51,5 +51,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up guardrails for AI agents that work for me overnight. I use <coding assistant, e.g. Claude Code or Codex> on <my own PC or server>, with <git host, e.g. GitHub> for code, and <posting tool, e.g. Metricool> for social posts.\nBuild a guardrail setup that enforces these five rules:\n1. Agents never write to the main branch. Every agent opens a pull request and I merge it.\n2. Agents never delete anything, not a file and not a database row.\n3. Agents never post anything without my approval. They only create drafts.\n4. Agents never pay for anything or message a person unless I asked for that exact thing.\n5. My data stays on my machine. Emails, client details and numbers must never be sent to a search tool or any outside service.\nFor each rule, give me: the setting or permission that enforces it (branch protection, token scopes, tool allow and deny lists, database roles), the exact steps to apply it in <my tools>, and one test I can run to prove it works. Also write a short standing-instructions file I can put in my project so every agent run starts with these rules. Keep it in plain English and tell me which rules can only be enforced by permissions, not by instructions.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812ea79bc006b11f3b59"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812ea79bc006b11f3b59",
+  "guideTitle": ""
 }

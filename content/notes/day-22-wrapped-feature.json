@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a travel social app. The core idea: a user has a globe showing every place they have been, each place opens to a photo album, and a timeline lets them watch the globe fill in trip by trip. A wrapped feature replays their whole journey.\nI have <ChatGPT/Codex or Claude Code> and can build with <my web or mobile stack>. I am a <beginner/intermediate> developer.\nBuild it in this order:\n1. A data model for places, trips (with dates) and photos.\n2. An album screen for each place.\n3. A globe that plots each place.\n4. A timeline that plays the globe through trips in date order.\n5. A wrapped replay of the full journey.\n6. Sample data: <number> years of trips across <number> countries.\nConstraints: keep it simple, use only free tools, and make the albums easy to open and share. Explain each step in plain English, and tell me how to run it locally.\nReturn: the project structure, the code for each step, and a short list of what to test before sharing it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816ca9bcc444f2dbde95"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816ca9bcc444f2dbde95",
+  "guideTitle": ""
 }

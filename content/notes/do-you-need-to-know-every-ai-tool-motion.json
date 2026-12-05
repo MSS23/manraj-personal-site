@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nAct as a practical coach helping me get comfortable with AI tools without trying to learn them all. I use <list of AI tools I have tried> and I want to focus on <one tool I have chosen> for 30 days. My main use is <work task or personal project>. Build me a simple 30-day plan with a short daily or weekly task using that tool on my real work, plus a single check-in at the end of each week asking what came from it. Add a one-off session of about an hour to explore <a tool I don't know well>, with three questions to answer about what it is for. Add a step to retry <a tool I dropped a year or two ago> and a short note on what has changed since. Finish with a table listing each tool I tried, the purpose it serves for me, and whether it has helped at work or on personal projects. Keep it in plain English, with no more than one page, and ask me up to three questions before you start if you need more detail.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481bf88f9ef41521c548c"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481bf88f9ef41521c548c",
+  "guideTitle": ""
 }

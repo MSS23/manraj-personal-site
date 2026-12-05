@@ -38,5 +38,6 @@
     "## Prompt to build your own",
     "```\nHelp me build an Instagram competitor research workflow for generating reel ideas.\nMy niche is <niche>. I have a Notion workspace and I use Grokbot as my AI research tool. I already follow these Instagram creators in my niche: <list of creators>.\nDesign a workflow that:\n1. Uses Grokbot to go through those creators' reels and videos, and picks out the best-performing topics and angles in my niche, so I don't have to watch everything by hand.\n2. Saves each idea to a Notion database with fields for: the topic, the creator it came from, the angle they took, and why it seems to work.\n3. Adds a field called \"My story\" where I write my own experience that relates to the topic, so the reel isn't a copy.\n4. Lets me mark which ideas I'll turn into a reel next.\nConstraints: the output must never be a copy of another creator's content. Each idea must be a starting point that I add my own story to. Keep it simple enough to run in under an hour a week.\nReturn: the Notion database layout, the exact instructions to give Grokbot, and a short step-by-step routine I can follow each week.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481999bd7c5d17b23ca70"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481999bd7c5d17b23ca70",
+  "guideTitle": ""
 }

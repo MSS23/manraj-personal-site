@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a travel web app. I'm using <ChatGPT (Codex) or Claude Code> and I'm comfortable with <my experience level>.\nGoal: a web app where I share experiences, moments and memories from my travels with the people important to me. It should have:\n1. A globe or map of the places I've been, one pin per place.\n2. A travel timeline by year, so I can compare where I was in <first year> with <latest year>.\n3. Support for revisiting a place, so I can see how it changed between visits.\n4. A Spotify Wrapped-style recap of my travel timeline, built from the same data.\nConstraints: keep it simple, start with a working first version I can run locally, and use only <hosting and storage tools I have>. Each place should store a name, a date, a short note and photos. Use my own sample trips: <list of 3 trips with years and places>.\nFirst, propose the data model and the screens in plain English and wait for my approval. Then build one screen at a time. Return the project structure, the exact commands to run it, and a short list of what to test after each step.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481bcb42cfce971e98d8e"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481bcb42cfce971e98d8e",
+  "guideTitle": ""
 }

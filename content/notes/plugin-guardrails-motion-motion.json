@@ -50,5 +50,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a Claude Code plugin that checks my code on every commit and only lets the pull request go to GitHub once the checks pass.\nMy project: <language and framework>\nMy repository host: GitHub\nHow I verify the project works today: <test, build and lint commands I run by hand>\nErrors that keep reaching my pull requests: <examples>\nBuild the plugin so that:\n- It is a Claude Code plugin: a bundle of tools and rules that Claude loads every session.\n- Every commit triggers it automatically.\n- It runs my verify and check commands and confirms everything works.\n- The pull request is only created or pushed to GitHub when every check passes, and it is blocked with a clear message when one fails.\n- It makes no changes outside this repository and stores no secrets in the plugin files.\nReturn: the plugin file structure, the full contents of each file, step-by-step instructions to install it, and a test I can run with a deliberately broken commit to prove the pull request is blocked.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b29f9bc43d558b7c93"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b29f9bc43d558b7c93",
+  "guideTitle": ""
 }

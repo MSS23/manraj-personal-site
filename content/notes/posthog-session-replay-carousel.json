@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add PostHog session replay to my website so I can see what real visitors do instead of reading page view counts.\nMy site: <describe it: framework or site builder, where it is hosted>\nMy tools: <ChatGPT / Codex or Claude Code>, a PostHog account, and access to my site's code or settings.\nPlease:\n1. Explain in plain English what PostHog session replay records and what it does not.\n2. Give me step-by-step instructions to add the PostHog snippet to every page of my site.\n3. Show me how to turn on session replay in the project settings.\n4. Tell me how to mask sensitive fields such as passwords and payment details.\n5. Give me a quick way to check that a recording appears after I visit my own site.\n6. Give me a short checklist for watching recordings: where visitors stop, hesitate or leave, and which single fix to try first.\nConstraints: use my project key as the placeholder <POSTHOG_PROJECT_KEY> and never ask me to paste secrets into this chat. Keep it simple for a non-developer. Return the code changes first, then the checklist.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48133a453cb1b7d833bd0"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48133a453cb1b7d833bd0",
+  "guideTitle": ""
 }

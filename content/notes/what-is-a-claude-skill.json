@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a reusable Claude skill: a markdown file of instructions that makes Claude complete a task I repeat in the same way every time.\nThe task I repeat is: <the task, for example writing LinkedIn posts>.\nMy tools: <ChatGPT (Codex) or Claude Code>.\nMy past work to learn from: <paste 3 to 5 examples of my best previous output>.\nPlease do the following:\n1. Read my examples and describe the style, voice and tone they share.\n2. Write one markdown skill file named <skill name>.md containing exactly seven clear instructions for the task, based on that style, voice and tone.\n3. Add my examples below the instructions as the good examples to copy.\n4. Add one line at the top saying when this skill should be used.\nConstraints: plain English, British spelling, no hype, and do not invent facts about me. Keep every instruction short and specific enough to follow without guessing.\nReturn the finished markdown file in a single code block, then give me one sentence I can paste into a chat to make Claude use the skill each time.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ecb6a5e7c6c98ec42a"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ecb6a5e7c6c98ec42a",
+  "guideTitle": ""
 }

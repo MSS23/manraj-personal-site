@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me add usage tracking and error monitoring to my app. My app is <describe the app in one line> and it is built with <framework, for example Next.js or React Native>. I host it on <host, for example Vercel>, and I have free accounts on PostHog and Sentry.\nPlease do the following:\n1. Add PostHog to the app using its official SDK, with session recordings switched on.\n2. Add Sentry to the app using its official SDK, so unhandled errors are reported.\n3. Read the keys from environment variables, never hard-code them, and show me where to set them locally and on <host>.\n4. Add one deliberate test error and one custom PostHog event so I can confirm both tools receive data.\n5. Tell me how to remove the test error once it works.\nConstraints: use only these two tools, keep the code changes as small as possible, and do not collect personal data beyond what PostHog collects by default. Return the exact files to change with the code for each, then a short checklist for confirming data appears in both dashboards.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481569907d0bb8a642d34"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481569907d0bb8a642d34",
+  "guideTitle": ""
 }

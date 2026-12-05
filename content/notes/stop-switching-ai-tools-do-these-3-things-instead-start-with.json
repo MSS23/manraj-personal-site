@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me start a 30-day AI routine. I use <AI tool I have chosen, e.g. ChatGPT or Claude> and I will stay with it for 30 days without switching.\nBuild me a simple starter plan with three parts:\n1. A short list of the tasks I hate doing that I could hand off, based on my role: <my job and the work I do each week>. Ask me questions first if you need more detail.\n2. Guidance on how to talk to you like a colleague: give me three example messages I can adapt for my own tasks.\n3. A reusable context prompt, written in the first person, that says who I am, what I work on and how I like answers to be written. Keep it under 150 words so I can save it in <where I keep notes, e.g. Notion> and paste it at the start of every new chat.\nUse plain English and British spelling. Do not recommend any other AI tool. Return the three parts under clear headings, with the context prompt in its own block so I can copy it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162aa89c0163115ee12"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162aa89c0163115ee12",
+  "guideTitle": ""
 }

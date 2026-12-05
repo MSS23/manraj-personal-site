@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are a senior mobile developer helping me take my working web application to Android and iOS.\nMy web app: <describe what it does and the tech it is built with>.\nTools I have: <ChatGPT/Codex or Claude Code>, my web app's code, and a phone for testing: <Android or iPhone>.\nDo this:\n1. Read my code and list the features that already work as intended.\n2. Separate \"launch version\" from \"later list\". Put over-complicated features, such as heavy animations and nice-to-have additions, on the later list.\n3. Recommend one approach for building Android and iOS versions of the launch version only, and say why.\n4. Give me a step-by-step plan to get it running on my own phone.\n5. Give me a checklist of the Apple App Store and Google Play compliance requirements to check before I submit.\nConstraints: plain English, no extra features, and keep the first version as small as possible.\nReturn: the launch list, the later list, the build plan, and the compliance checklist.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481478c84d1501ff05026"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481478c84d1501ff05026",
+  "guideTitle": ""
 }

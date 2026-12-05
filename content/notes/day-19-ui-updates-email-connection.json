@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a social media app for <topic, e.g. travel>. I am working on it in public and posting daily progress. I use <ChatGPT/Codex or Claude Code> and my app is built with <framework or stack>.\nDo three things:\n1. Review the interface code for <screen names, e.g. settings, bottom navigation bar> and suggest small clean-ups to toggles and bars so they look consistent. Show the exact changes.\n2. Add Google sign-in so a user can log in with a Gmail account. Explain each step I need to do in the Google developer console and in my app, and tell me how to test it with a real account.\n3. Write a short feedback form and a bug-report template I can send to <number> friends who are testing the app, then explain how to sort their replies into bugs and liked features.\nConstraints: keep changes small, do not add new libraries unless necessary, and never put secrets in the code. Return the code changes, the setup steps in order, and a short checklist for testing.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ed8eb4de0f113d6784"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ed8eb4de0f113d6784",
+  "guideTitle": ""
 }

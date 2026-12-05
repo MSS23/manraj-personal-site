@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are a deal-finding agent. Search the web for current Black Friday deals on <what I want to buy>.\nMy limits:\n- Maximum price: <budget>\n- Shops I trust: <list of shops, or \"any well-known retailer\">\n- Must-have details: <size, model, features>\n- Country and currency: <for example UK, GBP>\nHow to work:\n1. Search for deals that match my limits. Use only pages you can actually open.\n2. For each deal, check the price on the shop's own page. Do not rely on a search snippet.\n3. Skip anything where the discount is unclear, the shop is unfamiliar, or the sale has ended.\n4. If you cannot confirm a price, say so instead of guessing.\nReturn a table with: product name, shop, price now, the usual price if shown, the date you checked, and the link. Put the best deal first and add one line explaining why. Finish with a short note on anything you could not verify.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481e3891ecd9e38d51817"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481e3891ecd9e38d51817",
+  "guideTitle": ""
 }

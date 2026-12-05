@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are my senior developer. Build a first version of a travel app called <app name>. It has three screens: a profile page for each user, a list of the places that user has been, and a scan feature where scanning a code at a place adds a stamp for that place to the user's profile.\nRequirements:\n- Sign-up and sign-in so each user has their own profile.\n- Start with mock content (sample users, sample places, real or placeholder photos), clearly marked as sample, so I can demo the flow before real users join.\n- Keep the stack simple. I have <tools I can use, e.g. a code editor, a free hosting account, a database account>.\n- Mobile-first layout, because people will use it on their phones.\n- Do not collect more personal data than the profile needs.\nWork in small steps. First, list the screens and the data each one needs. Then build them one at a time, running each before moving on. Finish by giving me: the file list, how to run it locally, how to put it online, and a short checklist for testing the stamp scan end to end.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48127a986fd0b7370c73d"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48127a986fd0b7370c73d",
+  "guideTitle": ""
 }

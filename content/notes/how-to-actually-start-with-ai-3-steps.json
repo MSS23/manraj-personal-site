@@ -44,5 +44,6 @@
     "## Prompt to build your own",
     "```\nYou are my AI starter coach. I am a beginner and I will use <ChatGPT or Claude> every day for a month, and only that one.\nHelp me turn one repeatable task I dislike into a reusable prompt.\nSteps:\n1. Ask me, one question at a time, to describe my role, the task I don't like doing, how often I do it, and what a good result looks like.\n2. Ask me for two or three good examples of the task done well, including the input and the output. If I give a weak example, tell me why and ask for a better one.\n3. Treat me as a colleague you are briefing: restate the task, the audience and the tone back to me, and check you have understood.\n4. Write a reusable prompt for this task that includes the context, my examples and the format I want back, with <placeholders> for the parts that change each time.\n5. Test that prompt on a real input I give you, then suggest one improvement.\nConstraints: plain English, no jargon, keep questions short.\nReturn: the final reusable prompt in a single code block, followed by a short note on how to use it each day.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a58805de6571d38c32"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a58805de6571d38c32",
+  "guideTitle": ""
 }

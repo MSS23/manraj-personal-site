@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me set up uptime monitoring and a bug-fix routine for my app. My app is <describe your app> and its public address is <your web address>. I am building it with <your tools, for example ChatGPT or Codex, Claude Code, a hosting service>. I am not an expert developer, so explain each step in plain English.\nPlease do the following:\n1. Recommend one uptime monitoring service with a free plan and explain how to add my site to it.\n2. Tell me how to send alerts to <your email address> so I see them on my phone.\n3. Write a short checklist for when an alert arrives: what to check first, how to read the error, how to confirm the fix and how to tell when the site is back up.\n4. Suggest how to keep a simple log of each outage, with the date, the cause and the fix.\n5. Draft a 30-second spoken update I can record after a night like this, honest in tone and in the first person.\nKeep it simple, use British spelling, and return the answer as numbered steps I can follow in order.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f8876deb5bd8dad7ec"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f8876deb5bd8dad7ec",
+  "guideTitle": ""
 }

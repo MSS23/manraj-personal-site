@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nHelp me build a workflow where I edit videos by replying to a message on Telegram.\nI have: a computer at home that stays on, Claude Code installed, an open-source AI agent framework, a Telegram account, Google Drive and CapCut.\nBuild this:\n1. The agent sends me a preview of my video on Telegram, labelled with its version number (for example, version 3).\n2. I reply to that message with the changes I want.\n3. The agent starts Claude Code on my computer, gives it my reply and the current video, and has it make the edits.\n4. The agent sends the new version (version 4) back to me on Telegram.\n5. The agent also saves that version into a Google Drive folder called \"<folder name>\", so I can open it in CapCut and do a final voice clean-up myself.\nConstraints: keep all tokens and keys in environment variables, never in the code. Only accept messages from my own Telegram account. Never overwrite an earlier version; save each one as a new numbered file.\nReturn: a step-by-step setup guide for <my operating system>, the code for the Telegram bot and the agent hook, and a short test I can run to check each step works.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481968e3bc730b3a14198"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481968e3bc730b3a14198",
+  "guideTitle": ""
 }

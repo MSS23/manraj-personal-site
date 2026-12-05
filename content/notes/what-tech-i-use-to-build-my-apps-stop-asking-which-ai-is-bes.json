@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are my assistant for choosing which AI model builds which part of my app. I have a <Claude plan> and a <ChatGPT plan>. My app is <one-line description of the app> and its features are <list of features>. Make Claude the default model for building nearly everything, and pick at most <number> features where GPT is a better fit, for example a feature that is interactive or simulation-like. For each feature, return: the feature name, the model to use, a one-sentence reason, and the exact first prompt I should paste into that model to start building it. Keep the plan short and plain English, in British spelling. Do not add tools I have not listed. Finish with a short note on how I should check whether the second model was worth using, judged on <my success measure>.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4819eb493c1e884fc70ce"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4819eb493c1e884fc70ce",
+  "guideTitle": ""
 }

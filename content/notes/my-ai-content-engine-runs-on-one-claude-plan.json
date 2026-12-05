@@ -45,5 +45,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a personal content engine that I control from Telegram. I already have a Claude subscription (<my Claude plan>), a Telegram account, and a computer I can leave running (<my operating system>).\nBuild me a setup where I message a Telegram bot and an open-source agent framework (<agent framework, for example Hermes agent>) does the work using my Claude plan. It should handle five jobs: editing my videos (<my editing tool, for example ffmpeg or CapCut>), building carousels for <my platforms>, breaking down a creator's Instagram video (their style, what they do, what they are trying to say), turning that breakdown into ideas for my next posts, and saving data scraping and competitor research into the same place as those ideas (<where I keep notes, for example Notion>).\nConstraints: keep all tokens and keys in environment variables, never in the code; only respond to my own Telegram account; ask me before posting anything publicly.\nReturn: a step-by-step setup plan, the folder structure, the code or config for each job, and a short test message I can send the bot to check each one works.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c8a62edbcb1546c78b"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c8a62edbcb1546c78b",
+  "guideTitle": ""
 }

@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me plan the launch and distribution of my app. The app is <app name and one-line description>, and a working alpha is live on the web at <link>. I plan to build iOS and Android versions later.\nI have access to GitHub, ChatGPT or Claude Code, and Notion.\nBuild me a launch plan with these parts:\n1. A shortlist of places to post the app, drawn from the places listed in a GitHub repo of places to post a startup, which I will paste in as <list of places>. Pick the ones that fit <my audience>.\n2. For each place, a short post I can paste, with the app name, one sentence on what it does, and the link.\n3. A simple feedback tracker I can keep in Notion, with columns for source, feedback, feature requested and how many times it was asked.\n4. A short note on when to start the iOS and Android build, based on the feedback.\nConstraints: plain English, no hype, only places I paste in, and keep each post under <word limit> words. Return the shortlist, the posts and the tracker layout.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810ea55ee4b7e4cf695c"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810ea55ee4b7e4cf695c",
+  "guideTitle": ""
 }

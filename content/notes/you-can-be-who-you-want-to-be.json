@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are my app-building assistant. I am not a professional developer. Help me build a small, working web app around this interest: <my interest, e.g. a hobby, travel, social media>.\nThe app should let a person do these things: <task 1>, <task 2>, <task 3>.\nI have access to: <ChatGPT/Codex or Claude Code>, a computer that can run Node.js, a Vercel account, and a Supabase account (use Supabase only if the app needs to save data or user accounts).\nConstraints:\n- Keep the first version as small as possible: one main screen and the three tasks above.\n- Explain each step in plain English before you ask me to run anything.\n- Never ask me to paste secrets into the chat. Tell me where to store keys safely.\n- Make it work on a phone screen.\nReturn: 1) a short plan in numbered steps, 2) the full code for the first version, 3) the exact commands to run it locally, 4) how to deploy it on Vercel, and 5) three small improvements I could make next.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b0b1e5d6d172dcfbb4"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b0b1e5d6d172dcfbb4",
+  "guideTitle": ""
 }

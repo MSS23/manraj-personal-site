@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a multi-agent setup with Google's open-source Agent Development Kit (ADK). I will work in <ChatGPT/Codex or Claude Code> and I am comfortable with <programming language or \"no code, explain every step\">.\nBuild a planning agent that calls these sub agents:\n1. A research agent that gathers information on <topic>.\n2. A script-writing agent that turns the research into <type of content, e.g. a short video script>.\n3. A posting agent that publishes the result to <platforms, e.g. YouTube, TikTok, Instagram>.\nRequirements:\n- Use any model I choose: <model name>.\n- Connect these MCP servers where useful: <MCP servers I have, or \"none yet\">.\n- Keep each sub agent to one job. The planning agent decides which one to call and in what order.\n- Follow the official ADK documentation for how agents and sub agents are defined.\nReturn the project structure, the code or configuration for each agent, a short explanation of how the planning agent hands work to each sub agent, and the steps to run it and test it with one example idea. Ask me about anything missing before you start.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4814ca8f8e8acb4332262"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4814ca8f8e8acb4332262",
+  "guideTitle": ""
 }

@@ -34,5 +34,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me put guardrails around an AI workflow before I run it. I use <ChatGPT / Codex / Claude Code> and the task is <describe the task, e.g. drafting and sending customer emails>.\nDo the following:\n1. Ask me up to five questions about what the AI will have access to (files, accounts, tools) and what could go wrong.\n2. List the risks for this task, who each one affects, and how serious it is.\n3. For each risk, propose one guardrail I can set before the first run: a permission limit, a test copy of the data, or a step where I must approve before anything is sent, published, deleted or paid for.\n4. Write a short checklist I can follow before every run, and a short review step for after each run.\nConstraints: <tools I have>, <what must never happen>, <who needs to approve>. Do not assume the AI will manage the risk itself; I carry the risk. Use plain English and keep the whole answer under one page.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7b177e145ee191406"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7b177e145ee191406",
+  "guideTitle": ""
 }

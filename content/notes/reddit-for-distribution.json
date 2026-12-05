@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me plan a Reddit launch for an app I have built. The app is <app name>, it does <one-sentence description>, and it is aimed at <target users>. I have a website at <website URL> and I can add a demo account to it.\nPlease do the following:\n1. Suggest which Reddit communities suit a project like mine, starting with r/SideProject, and tell me to read each community's rules before posting.\n2. Write a Reddit post for each community that shows what the app looks like, explains what it does in plain English and asks for honest feedback. Keep it friendly and not salesy.\n3. Tell me how to set up a demo account on my website using <my website tool, e.g. Vercel and Supabase> so visitors can try the app without signing up.\n4. Write a short caption and comment I can reuse that points to the demo link.\n5. Give me a simple way to record the feedback I get and sort it into what people liked, what confused them and what they asked for.\nConstraints: keep everything free or low cost, do not invent features the app does not have, and do not post anything for me. Return the posts, the demo account steps and the feedback template as separate sections.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e6941dd92a325448cf"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e6941dd92a325448cf",
+  "guideTitle": ""
 }

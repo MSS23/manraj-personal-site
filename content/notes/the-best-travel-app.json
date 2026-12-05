@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are my coding assistant. Help me build and release the first version of a travel app called <app name> that helps <type of traveller> with <main problem>, in a few days.\nI use <ChatGPT (Codex) or Claude Code> and I am <beginner or experienced> at coding. I want to release at the weekend on <release date>, so keep the scope small.\nDo this in order:\n1. Ask me up to five questions about who the app is for and what the one core job is.\n2. Propose a first version with no more than <number> features, and list what you are leaving for later versions.\n3. Give me a day-by-day build plan from today to <release date>, with the result I should see at the end of each day.\n4. Build the first feature with me, explaining each step in plain English.\n5. Give me a short checklist to run before release, and a place to collect feedback afterwards.\nConstraints: no extra features unless I ask, tell me when I am polishing instead of shipping, and keep any keys or passwords out of the code. Return the plan first, then wait for my go-ahead before building.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b096e4e86db947a586"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b096e4e86db947a586",
+  "guideTitle": ""
 }

@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me plan an AI agent project before I build it. I am working on <describe your project or job> and I use <ChatGPT / Codex / Claude Code> to build. My data lives in <database or system, e.g. PostgreSQL, a separate database machine, Azure, or a spreadsheet>.\nDo not write the agent yet. First produce an infrastructure plan:\n1. A step-by-step map of where the data starts, which tool handles each step, and where results end up.\n2. A list of every tool or database involved, with the documentation I should read for each and the questions I should answer from it.\n3. A description of where each database is hosted and how the agent will connect to it, including what access it needs and what it should not be allowed to do.\n4. How the agent will get the context it needs to form each task.\n5. The code needed to connect the tools, as a short list of connection points.\nKeep it in plain English, flag anything you have to assume, and ask me for any detail you are missing before you answer.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48103b4ecc0fed896d0df"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48103b4ecc0fed896d0df",
+  "guideTitle": ""
 }

@@ -46,5 +46,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me start with AI as a beginner. I will use <Claude or ChatGPT> every day for 30 days, and I will not switch tools during that time.\nBuild me a starter prompt template I can reuse for any task. It should:\n1. Ask me to describe the task in plain English, including who the output is for.\n2. Ask for one or two examples of what I want, and tell me to paste them in.\n3. Ask me to say what good looks like and what to avoid, as if briefing a colleague.\n4. Tell you to ask me questions before starting if anything is unclear.\nAlso help me make a list of the tasks I hate doing. My role is <your job or business>, and the tasks that annoy me are <examples>. Sort them into tasks that repeat and one-offs, and suggest which repeating tasks to hand to AI first.\nReturn: the reusable template with placeholders in <angle brackets>, the sorted task list, and a simple daily routine for the first month. Keep the language plain and the template short enough to paste in under a minute.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816cabefd576ec38a1af"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4816cabefd576ec38a1af",
+  "guideTitle": ""
 }

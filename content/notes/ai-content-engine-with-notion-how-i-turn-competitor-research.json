@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nHelp me build a content engine in Notion. I have a Notion workspace and an AI assistant (<Claude / Hermes / ChatGPT>) that can connect to it.\nDesign and set up these parts:\n1. A research area for competitor posts, with fields for the story or concept each one uses.\n2. A list of trending topics people are talking about, which I update regularly.\n3. A content library and gallery for my finished ideas.\n4. An interview step: for each competitor story or concept, ask me one question at a time about what it looks like for me, using my background: <my skills, story, CV and resume points>.\nConstraints: never copy a competitor's wording. Every idea in the library must come from my own answers and experiences. Link each idea to the topic it responds to.\nReturn: the Notion structure, the exact interview questions, and a step-by-step process I can follow each time I add new research.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814292add6e176458ffe"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814292add6e176458ffe",
+  "guideTitle": ""
 }

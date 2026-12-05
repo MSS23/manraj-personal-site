@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me use AI in one of my own processes. The process is: <name and one-line description of the process>. Here are its steps in order: <list your steps>. The tools I have are: <for example ChatGPT or Codex, Claude Code, Google Drive, Notion, Telegram>. I am not a developer, so keep the explanation in plain English.\nFirst, suggest three different ways AI could be used in this process. For each one, say which steps it covers, what goes in, what comes out, and what could go wrong. Then recommend the simplest option and build it using only the tools I have listed.\nConstraints: keep a person reviewing the output before anything is sent or published. Do not use or ask for passwords or private data beyond <the data I am happy to share>. Do not add tools I have not listed.\nReturn: the three options in a short table, your recommendation with the reason, the build steps I should follow, and three test cases I can run to check it works.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4816c85c0de381d8ad582"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4816c85c0de381d8ad582",
+  "guideTitle": ""
 }

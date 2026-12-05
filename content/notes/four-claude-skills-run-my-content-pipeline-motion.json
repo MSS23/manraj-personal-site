@@ -50,5 +50,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a content pipeline from four Claude Code skills, each run as a slash command. I have a Claude plan, Claude Code, Google Drive, ffmpeg and CapCut.\nBuild these four skills for me:\n1. /script: reads my previous video transcripts in <folder of transcripts> and writes the next script in my voice on <topic>.\n2. /video-edit: takes my raw clips, picks the cleanest take of each line, cuts the dead air and exports a reel.\n3. /carousel: builds slides on <topic> sized for Instagram and TikTok and exports each slide as an image.\n4. /motion-reel: draws every scene in code and renders a video with no camera, using ffmpeg.\nConstraints: each skill is a plain-text skill file with clear instructions; all output is saved to one Google Drive folder called <my Drive folder>; keep my brand colours <colours> and tone <tone> consistent across all four.\nReturn: the four skill files, the folder layout, and a short checklist for running them in order for one post.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811ea8c3d5209c4f70b7"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811ea8c3d5209c4f70b7",
+  "guideTitle": ""
 }

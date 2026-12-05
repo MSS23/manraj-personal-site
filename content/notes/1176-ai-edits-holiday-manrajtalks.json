@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a remote AI agent setup that I control from my phone through a Telegram bot.\nWhat I want: an old laptop that connects remotely to my main PC, so it can use that PC's power and compute. An AI agent harness (I plan to use Hermes, or an open-source equivalent) runs my agents on the laptop. A Telegram bot is connected to it, so I can text a job and get results back in the chat.\nJobs I want to send: <job 1, e.g. edit a video>, <job 2, e.g. clean up my Notion board>. For video jobs, the bot should send me a preview of the edited result in Telegram.\nMy setup: old laptop running <operating system>, main PC running <operating system>, tools I already use: <e.g. Claude Code, ffmpeg, CapCut, Notion>.\nConstraints: running Claude Code directly on my phone was too finicky, so the phone should only send jobs and receive results. Keep any tokens or secrets out of the code and in environment settings.\nPlease return: a step-by-step setup plan in order, the commands or settings for each step, how to create the Telegram bot and connect it to the agent harness, a simple test job to confirm it works end to end, and what to check if the bot does not reply.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48105811fd6469cd64a70"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48105811fd6469cd64a70",
+  "guideTitle": ""
 }

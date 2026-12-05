@@ -46,5 +46,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a Claude Code plugin that acts as a guardrail for my team's pull requests.\nGoal: whenever anyone on the team commits code, the plugin activates, verifies that everything works as intended and as expected, and only then lets the pull request go to GitHub.\nMy setup:\n- Language and framework: <your language and framework>\n- How we run tests: <your test command>\n- Other checks we use: <linting, type checking, build command>\n- Common problems in our PRs: <the errors and bugs we keep seeing>\nConstraints:\n- The plugin must load automatically in every Claude Code session.\n- It must run on every commit, for every team member, with no manual step.\n- The pull request must not be created until all checks pass.\n- If a check fails, show a short, plain-English explanation of what failed and how to fix it.\n- Keep it simple and use only the tools I have listed.\nReturn:\n1. The plugin's file structure and the contents of each file.\n2. The rules and checks it applies, matched to my common problems.\n3. Step-by-step instructions to install it for my whole team.\n4. A short way to test that it blocks a deliberately broken commit.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48183963de879a839613f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48183963de879a839613f",
+  "guideTitle": ""
 }

@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are my app-building assistant. I want to build a social app for <topic, e.g. travel> for <who it is for>. I will use <ChatGPT/Codex or Claude Code> and I am a <beginner/intermediate> developer.\nBuild it in small stages. First, write a one-page plan with these features: sign-up and profiles, a way to log <the activity, e.g. places visited>, a year-in-review feature that sums up each user's activity, and a feature that compares a user with friends who share similar <activity> and shows how similar they are.\nThen take me through building the first version one feature at a time, explaining each step in plain English. Give me a short test checklist so I can ask a few friends to try it and report bugs. Keep the first release web-based and simple. At the end, outline what changes I would need to make to turn it into an Apple and Google Play app, and list how I should track sign-ups and bug reports. Ask me questions if anything is unclear before you start.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48116a0c8caa7d0017d54"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48116a0c8caa7d0017d54",
+  "guideTitle": ""
 }

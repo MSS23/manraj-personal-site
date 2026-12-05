@@ -50,5 +50,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a phone-controlled video editing setup. I have a PC that I can leave switched on, a Google Drive account, a Telegram account and Claude Code.\nBuild this:\n1. An agent (use an open-source agent framework such as Hermes) that watches the Google Drive folder <drive folder name> for new raw video clips.\n2. A Claude Code skill that edits each batch of clips into a finished reel in my style: <describe your editing style, caption look and target length>. Use ffmpeg for the cutting.\n3. A Telegram bot, created with BotFather, that the agent uses to message me. It should send the time left for each reel and send back the finished file.\n4. Support for editing up to <number> reels at the same time.\n5. A re-edit step: if I reply in Telegram with feedback on a reel, the agent re-runs the skill on that reel with my notes.\nConstraints: keep all tokens and keys in environment variables, never in the code. Tell me clearly that the PC must stay on for this to work.\nReturn the folder structure, the full code, the skill file, and step-by-step instructions to install and test it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812fb34ce955f03c0420"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812fb34ce955f03c0420",
+  "guideTitle": ""
 }

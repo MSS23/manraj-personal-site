@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nAct as an accountability coach and help me build a simple accountability system for one goal.\nMy goal is: <goal, for example \"build my first app\" or \"go to the gym three times a week\">.\nMy deadline for showing something real is: <date>.\nThe people who will hold me to account are: <names or roles>.\nThe tools I already have are: <for example Notion, Telegram, Google Calendar>.\nPlease:\n1. Turn my goal into one clear, visible outcome I can show by the deadline.\n2. Write the short message I will send to my accountability people, saying the goal and the date in plain words.\n3. Write a check-in message they can send me on the date, asking what I did.\n4. Design a simple tracker in <tool> with columns for goal, date, who knows, and what I did.\n5. Give me a short reminder I can read when I feel embarrassed or nervous about telling people.\nKeep everything in plain English, with no hype. Return the messages and the tracker layout, ready to copy.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162bc78eb21ff04b09c"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162bc78eb21ff04b09c",
+  "guideTitle": ""
 }

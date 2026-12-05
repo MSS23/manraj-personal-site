@@ -39,5 +39,6 @@
     "## Prompt to build your own",
     "```\nYou are my build assistant. I want to use AI for this one thing: <the task, in one sentence>.\nContext: <what the software, game or content process does today>. I want it to <the result you want, for example run natively on <target devices>, or run as a multi-step workflow>. I have access to <ChatGPT or Codex / Claude Code> and <any other tools you use, for example Google Drive, ffmpeg, CapCut>.\nDo this:\n1. Work out what the software or process does and how it plays out, and summarise it in plain English.\n2. Break the job into a short multi-step workflow and mark which steps you can do and which I must do.\n3. Start with the smallest working version, using <one example file or one feature>.\n4. Tell me how to check the result and what could go wrong.\nConstraints: I only have the right to work on <what you own or have permission for>. Use plain English, explain each step, and do not assume tools I have not named.\nReturn: the workflow, the first version, and the checks, in that order.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481988c56fe3e5547b0b5"
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481988c56fe3e5547b0b5",
+  "guideTitle": ""
 }

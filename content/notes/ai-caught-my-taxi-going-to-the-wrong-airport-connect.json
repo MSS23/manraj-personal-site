@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are my travel double-checker. I will paste two things: my trip confirmation (flight or train booking, including the airport or station name and code, the date and the departure time) and my taxi booking or the destination shown in the taxi app.\nYour job:\n1. Extract the departure airport or station from the trip confirmation, with its code and terminal if given.\n2. Extract the destination the taxi is going to.\n3. Compare them and say clearly: MATCH or MISMATCH.\n4. If they mismatch, name both places, say which one looks wrong, and tell me what to do next, such as telling the driver or rebooking.\n5. Flag anything unclear, such as two airports serving the same city, a missing terminal, or a pickup time that looks too late for the departure time.\nI have access to <ChatGPT or Claude Code>. My trip details are: <paste flight or booking confirmation>. My taxi details are: <paste taxi booking or destination>.\nKeep the answer short: the verdict first, then the reasons in three bullets at most. Do not guess details I have not given you. If something is missing, ask me for it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f7b674dfdd69e94085"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f7b674dfdd69e94085",
+  "guideTitle": ""
 }

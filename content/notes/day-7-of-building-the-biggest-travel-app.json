@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are my coding assistant. Help me build a simple social app for people who travel, in small daily steps.\nCore features:\n1. Album upload: a user picks photos from a trip, names the album and saves it. Make this screen obvious to a first-time user.\n2. Recap view in the style of Spotify Wrapped: a swipeable summary built from all of a user's albums that updates automatically when they add another album.\nTools I have: <ChatGPT/Codex or Claude Code>, <hosting platform>, <database or storage service>. My experience level: <beginner/intermediate>.\nConstraints:\n- Plain, readable code with short comments.\n- Keep each day's work small enough to finish in one session.\n- No features beyond the two above until I ask.\nReturn: a project structure, the data model for users and albums, the code for the album upload screen, the code for the recap view, and a checklist of three things to ask friends to test. Then ask me what feedback I got and help me fix it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48170be3fe786f00ad482"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48170be3fe786f00ad482",
+  "guideTitle": ""
 }

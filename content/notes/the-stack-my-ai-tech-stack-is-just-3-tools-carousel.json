@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are my AI stack auditor. I want to reduce the AI tools I use to just three.\nHere is my list of tools. For each one I have written what I use it for and roughly how often: <list of tools, what each is used for, how often>.\nMy work is: <what I do, e.g. freelance designer, small shop owner, developer>. The tools I am happy to pay for are: <budget per month>. I use: <ChatGPT / Codex / Claude Code / other assistant I already have>.\nDo this:\n1. Group my tools by the job they do and flag any that overlap.\n2. Pick the three tools that cover the most important jobs. Give each one a single-sentence job description.\n3. For every tool you cut, say which of the three replaces it, or say plainly that nothing does and what I lose.\n4. Ask me up to three questions if my list is missing information, and wait for my answers before finalising.\n5. Finish with a table: tool, job, keep or cut, reason.\nBe direct. Do not add tools that are not on my list unless I ask. Do not keep a fourth tool.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42c0d01124e48159b732c119bb4df953"
+  "guideUrl": "https://manraj-sidhu.notion.site/42c0d01124e48159b732c119bb4df953",
+  "guideTitle": ""
 }

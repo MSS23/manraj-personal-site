@@ -35,5 +35,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a small AI content engine that runs entirely on my one Claude plan. I use Claude Code, and I have no other paid AI tools.\nSet up a working folder for the engine. It should hold: a notes file with my ideas, a style file describing how I write (tone, spelling, words to avoid), and an output folder where each finished piece is saved as its own file.\nMy content jobs are: <list your repeated jobs, e.g. ideas, scripts, captions>. My platforms are: <your platforms>. My topic area is: <your topic>.\nBuild one reusable instruction file for each job, so I can run it again later and get the same kind of result. Each instruction file should read my style file and notes file first, then write the result to the output folder.\nConstraints: no extra paid services, no automatic posting, and I approve every output before it is published. Keep the setup as simple as it can be.\nReturn: the folder layout, the contents of every file you create, and a short list of the commands I run each week.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dda686ebf10f4aca32"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dda686ebf10f4aca32",
+  "guideTitle": ""
 }

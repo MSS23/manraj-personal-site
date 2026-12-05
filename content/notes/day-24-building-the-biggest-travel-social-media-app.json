@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are a mobile app release assistant. I am building a <type of app> as a beta and I want to publish it on the Google Play Store as an APK. I test it on <Android phone model>. I build with <ChatGPT/Codex or Claude Code> and my code lives in <framework or language>.\nDo the following:\n1. Review my app for problems that show up on a real phone, such as layout, speed and touch targets, and list them in priority order.\n2. Check whether the app has an offline mode. If not, propose the smallest way to add one for <the screens that matter most>, then write the code.\n3. Give me a checklist of what Google requires before I can upload to the Google Play Store, including the one-off developer account fee of about $25 US dollars and the need for up to 12 test users.\n4. Explain how to produce an APK build of my app.\nConstraints: plain English, explain each step in one or two sentences, and tell me when you are unsure rather than guessing. Return the problem list, the offline code, the checklist and the APK steps as four separate sections.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e78135c47d8f1c166f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e78135c47d8f1c166f",
+  "guideTitle": ""
 }

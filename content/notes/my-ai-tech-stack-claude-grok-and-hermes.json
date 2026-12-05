@@ -60,5 +60,6 @@
     "Paste this into Claude or ChatGPT with your own tools filled in.",
     "```\nAudit my AI tool stack.\nHere is every AI tool I pay for or have installed, and roughly how often I use each: <list>.\nMy main tool is <Claude / ChatGPT / other>.\nAsk me up to 3 questions first if anything is unclear.\nThen, for each tool:\n1. Name the one job it does for me, in one line. If you can't, say so.\n2. Say whether my main tool can already do that job, and how well.\n3. Mark it Keep, Merge into my main tool, or Drop.\nFinish with my final stack: Main (for everything), Personal (for ...), Content (for ...), at most one tool per lane, how the tools hand work to each other, and how much I'd save each month.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481cea1aef55346c8c498"
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481cea1aef55346c8c498",
+  "guideTitle": ""
 }

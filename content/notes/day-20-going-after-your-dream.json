@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are my coding partner. Help me build a travel social app, step by step, in Claude Code.\nThe problem: people ask where I am going and where I have been, and they have to scroll through someone's Instagram highlights or message them to find out. I want one place that shows it.\nBuild:\n1. A globe where each user marks the places they have been.\n2. A photo album attached to each place.\n3. A way for friends to see each other's journeys.\nMy setup: I use <your AI coding tool and plan>. My experience level is <beginner / some coding / experienced>. My budget is <monthly spend>.\nConstraints: start with the globe and albums only, then add friends and sharing. Keep each step small enough for me to test. Explain anything I am unlikely to know in plain English. If I hit an error, tell me what caused it and how to fix it.\nReturn: a short plan with the build order, the first step in full, and a checklist to confirm it works before we move on.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813498c8e447e100e863"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4813498c8e447e100e863",
+  "guideTitle": ""
 }

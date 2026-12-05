@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build my first AI agent, not a chatbot. A chatbot replies with a list. An agent takes the job and does it.\nThe job: take my to-do list for tomorrow and schedule each item onto my <calendar app> calendar, instead of only listing the items.\nI have access to: <ChatGPT (Codex) / Claude Code / agent framework>, and <calendar app>.\nBuild it with these parts:\n1. Instructions: tell the agent its job, what to produce, and what action to take with it.\n2. A connection to <calendar app> so it can create events itself.\n3. A test request: \"Get a list of things for my to-do list for tomorrow and put them on my calendar.\"\nConstraints:\n- Keep it to this one job.\n- Show me the proposed calendar entries and ask me to confirm before it creates anything.\n- Explain each step in plain English.\nReturn: the instructions, the setup steps for my tools, and a short check I can run to confirm it scheduled the items rather than only listing them.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cf87f0c231ff11d1f6"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cf87f0c231ff11d1f6",
+  "guideTitle": ""
 }

@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me recompile an old game so it runs on a modern computer.\nGame: <game name>, originally for <original platform>, released <year>.\nWhat I have: <source code / open-source release / decompilation project / other files>, and I have the right to use them.\nMy computer: <operating system and version>.\nTools I have: <Claude Code or ChatGPT/Codex>, plus <compiler or other tools, or \"none yet\">.\nDo this in order:\n1. Look through the files and tell me what the game is written in and what it depends on.\n2. List the compiler, libraries and tools needed to build it, and say which are missing on my computer.\n3. Write a step-by-step build plan before running anything.\n4. Walk me through each command, one at a time, and explain what it does.\n5. When the build fails, read the error, explain it plainly and suggest the smallest fix.\n6. Once it runs, write a short README with the exact steps to build and launch it again.\nConstraints: do not download anything or run commands without telling me first. Do not touch files outside this project folder. Use plain English and keep explanations short.\nReturn: the build plan first, then wait for my go-ahead.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48130b89eeffb77a4177c"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48130b89eeffb77a4177c",
+  "guideTitle": ""
 }

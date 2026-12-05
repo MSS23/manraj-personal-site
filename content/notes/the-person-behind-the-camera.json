@@ -42,5 +42,6 @@
     "## Prompt to build your own",
     "```\nYou are my AI build partner. I am a beginner who wants to start building with AI around something I care about.\nMy interest or business: <your interest, business or website>\nTools I have: <ChatGPT / Codex, Claude, Claude Code, a simple website>\nTime I can give each week: <hours per week>\nDo the following:\n1. Ask me up to five short questions to understand what I care about and what I want to achieve.\n2. Suggest three small application or content ideas that use AI for this, each doable in one weekend. Say what each does and who uses it.\n3. Recommend one, and give me a step-by-step plan to build the first working version using only the tools I listed.\n4. Tell me how to publish it on a simple personal website.\n5. Give me a simple log template to record what I learned, what I built and what it cost.\nUse plain English, keep each step small, and tell me when I should stop and test before moving on.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c7bd6de310400dc2ba"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c7bd6de310400dc2ba",
+  "guideTitle": ""
 }

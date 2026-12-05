@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a public demo account for my app, plus a \"wrapped\" style recap feature for it.\nMy app: <describe the app in one sentence>\nMy stack: <for example Next.js, Supabase, Vercel>\nI am working in <ChatGPT/Codex or Claude Code>.\nPlease do the following:\n1. Propose a data model for trips: <fields such as destination, country, start date, end date>.\n2. Write a seed script that creates one demo user and 8 to 12 realistic sample trips across at least 4 countries, with at least one year that has no trips.\n3. Build a recap screen that shows all-time totals and lets me switch to a single year. Include <the stats I want, such as countries visited, trip count, and the route in order>.\n4. Make the demo account read-only or resettable, so visitors cannot break it or see real user data.\n5. Add a clear way to open the demo from the home page without signing up.\nConstraints: do not touch or copy any real user data, and keep dependencies to a minimum.\nReturn: the file changes, the seed script, the commands to run it, and a short checklist for testing the demo end to end.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0ba18e29d24db7f27"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0ba18e29d24db7f27",
+  "guideTitle": ""
 }

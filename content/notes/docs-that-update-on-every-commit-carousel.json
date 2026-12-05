@@ -36,5 +36,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me write an agent skill for a small team of developers. We use <Claude Code / Codex / other agent> and our code lives in <GitHub / other repository>.\nGoal: a single skill file that makes everyone's code benefit the whole team, so the assistant produces consistent work whoever is using it.\nDo this:\n1. Ask me up to 5 questions about our stack, our review habits and the mistakes we repeat.\n2. Draft the skill file with: a one-line description of when to use it, then <number> rules, each with a short good example and a short bad example.\n3. Keep the file under <number> lines and write it in plain English.\n4. Suggest where in the repository to save it so every developer's assistant loads it.\n5. Give me a 3-task checklist to test that the skill changes the assistant's output.\nConstraints: do not add rules I have not mentioned, do not include secrets or private details, and flag anything you are unsure about.\nReturn the skill file, the save location and the test checklist.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dc9fdbc7a688457d27"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dc9fdbc7a688457d27",
+  "guideTitle": ""
 }

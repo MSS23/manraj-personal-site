@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me get my app ready to launch. My app is <app name>, a <one-line description>. I have a web version live at <web address>, and I plan to release on <Android / iOS / both>. I build with <Claude Code / ChatGPT Codex>.\nBuild me a pre-launch compliance checklist as an interactive artifact, with tick boxes. It must cover: legal reviews, privacy policy, terms page, a support reply route, cookies policy, and a check that everything I have done myself is legally compliant.\nThen, for each item that is missing, create the page or content in my web version and link it from <the side menu or footer>. Where a page needs legal wording, draft it and mark it clearly as a draft for me to have reviewed.\nConstraints: do not claim anything is legally approved. Keep every item in plain English. Do not invent requirements; list only what applies to my app and where I am launching.\nReturn: the checklist, the list of pages you created, and what I still need to check myself before submitting to the app stores.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814ea196c1b02e48572f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814ea196c1b02e48572f",
+  "guideTitle": ""
 }

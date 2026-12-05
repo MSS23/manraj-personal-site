@@ -43,5 +43,6 @@
     "## Prompt to build your own",
     "```\nYou are my everyday admin assistant. I use Claude with connectors to my <Google Drive>, my <Notion workspace> and my <email account>. I am not a developer, so keep every step in plain English.\nHelp me set up three jobs:\n1. Google Drive clean-up: propose a folder structure for <describe my mess, e.g. work, personal, finance>, move files into it, and flag files I should review before deleting. Never delete anything yourself.\n2. Notion dashboard: tidy my <content creation / planning> pages so they are easy to navigate, and tell me what you changed.\n3. Email triage: read my inbox and list only the messages that need a reply, with one line on why each does.\nConstraints: ask for my approval before moving or changing anything in bulk, and show me a short summary of every action. I will give instructions by voice, so expect spoken, informal requests.\nReturn: a step-by-step setup checklist for connecting each tool, then a first prompt I can say out loud for each of the three jobs.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48168af50d033aa9a04cd"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48168af50d033aa9a04cd",
+  "guideTitle": ""
 }

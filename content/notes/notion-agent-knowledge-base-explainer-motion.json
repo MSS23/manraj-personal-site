@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a shared Notion workspace that several AI agents read and write, so none of them starts from zero.\nI use <my agents, e.g. Claude Code, a Telegram bot, a travel planner> and I have a Notion account with <API access / MCP connector>.\nBuild this structure and return it as step-by-step setup instructions plus the text of each page:\n1. A start page every agent opens first, with my role, current projects and links to everything else.\n2. An operating guide that says where each type of output is filed.\n3. A daily log database with one row per agent run: date, agent, action, link to result.\n4. A corrections page where each fix is saved as a reusable rule.\n5. A list of <number> skills, written as short reusable instructions, enabled for every agent.\nConstraints: agents never talk to each other, they only read and write this workspace. Agents must ask me before deleting, archiving or moving anything. Never store passwords or API keys in Notion. Use plain English and keep each page short.\nAlso return a one-paragraph instruction I can paste into each agent telling it to open the start page first and log every run.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481439f85e29f26db71da"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481439f85e29f26db71da",
+  "guideTitle": ""
 }

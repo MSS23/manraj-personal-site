@@ -46,5 +46,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a bot that edits my videos while I'm away from my desk. I have Claude Code in the terminal, a Telegram account, a Google Drive account and a computer that can stay switched on. I'm using the open-source Hermes agent framework.\nBuild this:\n1. A Hermes bot I can message from Telegram on my phone.\n2. A watcher on a Google Drive folder called <folder name>. When a new raw clip appears, the bot picks it up.\n3. A video-editing skill that edits each clip in this style: <describe my editing style, e.g. cut pauses, add captions>.\n4. Parallel processing of up to three videos at the same time.\n5. Telegram status messages that say how many videos are processing and roughly how long each will take.\n6. Reply handling: if I message the bot with a change such as <example change>, it re-edits the video and sends it back.\nConstraints: keep all tokens and keys in environment variables, never in the code. Handle a failed edit by telling me in Telegram. Return a step-by-step setup guide, the project files and a short test plan I can run with one clip.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a6865cffc920d5a9ba"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a6865cffc920d5a9ba",
+  "guideTitle": ""
 }

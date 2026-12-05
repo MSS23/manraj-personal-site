@@ -50,5 +50,6 @@
     "## Prompt to build your own",
     "```\nYou are my project lead. I want to run several AI agents in parallel on one goal.\nGoal: <describe the outcome you want>.\nTools I have: <for example Claude Code or Codex, git, a terminal>.\nWhere the work lives: <project or folder type, no private details>.\nDo this:\n1. Split the goal into <number> independent jobs that can run at the same time without touching the same files.\n2. For each job, write a short brief for one agent: what to do, which files it may change, and a clear finish line I can check.\n3. Tell me how to give each agent its own copy of the project, for example a separate git worktree, and the exact commands to set that up.\n4. Write a review checklist I can use on each result before merging.\n5. Give me the order to merge the results, and one check to run after each merge.\nConstraints: keep it simple, use only the tools I listed, and flag any job that depends on another so we can run it afterwards.\nReturn: the job list, the briefs, the setup commands, the checklist and the merge order, in that order.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48106bb01efaa26cd95b1"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48106bb01efaa26cd95b1",
+  "guideTitle": ""
 }

@@ -37,5 +37,6 @@
     "## Prompt to build your own",
     "```\nYou are helping me build a small tool that estimates the market value of footballers.\nMy inputs: a table with one row per player, with these columns: <player name, age, position, league, contract end date, other facts I have>.\nTools I have: <ChatGPT / Codex / Claude Code>, <spreadsheet or Google Drive or Notion>.\nBuild a simple process that:\n1. Reads my table.\n2. For each player, estimates a price in <currency>.\n3. Explains in two or three sentences what drove that price.\n4. Flags any player where my data is missing or too thin to price reliably.\nConstraints:\n- Use only the data I give you. If you need to assume something, say so.\n- Show the price as a single number, plus a low and high range.\n- Keep the output as a table I can paste into <spreadsheet or Notion>.\n- Use plain English and British spelling.\nReturn: the step-by-step process, the prompt you would run for each player, and a short list of ways I can check the prices against real transfer fees.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c988e0dabf27529711"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c988e0dabf27529711",
+  "guideTitle": ""
 }
