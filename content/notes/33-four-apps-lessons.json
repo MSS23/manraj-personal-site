@@ -39,8 +39,29 @@
     "1. Ship it ugly",
     "1. People want the mess, not the polish",
     "1. Start your first one this weekend",
-    "1. Which one should I break down?"
+    "1. Which one should I break down?",
+    "This page gives you the approach behind shipping four apps alongside a full-time job: build for a niche you already know, and start with a single weekend.",
+    "At a glance: 1 weekend · Beginner · You need: a niche you already use, ChatGPT (Codex) or Claude Code",
+    "## The approach",
+    "- Pick your niche first: three of the four apps in the video were tools for a niche the builder was already part of, so the idea and the audience came ready made.",
+    "- Build for people you already know: you understand the problem, so you can judge whether the app works without guessing.",
+    "- Keep each app small: with a full-time job you ship by finishing one focused tool, then starting the next.",
+    "- Use a weekend as your first deadline: a short, fixed window gets a first version out instead of a plan that never starts.",
+    "- Count what happens after you post: the video backs its three lessons with TikTok numbers, so track your own views from day one and compare apps.",
+    "## Why it works",
+    "You already know the problems in your niche, so you skip the slowest part of building: finding out what people want. A small app and a fixed weekend keep the work inside the hours a job leaves you. Each finished app also gives you something real to show, which makes the next one easier to start.",
+    "## How to set it up",
+    "1. Write down the one niche you already spend time in.",
+    "1. List three things people in that niche do by hand that a small tool could do for them.",
+    "1. Choose the one you would use yourself tomorrow.",
+    "1. Block out a weekend and describe the app in a single sentence before you open any tool.",
+    "1. Paste the prompt below into ChatGPT (Codex) or Claude Code and build the first version.",
+    "1. Put it in front of two or three people from your niche and fix what they trip over.",
+    "1. Publish it, then share what you built and track the numbers.",
+    "Watch out: do not start in a niche you only half know, because your edge is that you are already inside it.",
+    "## Prompt to build your own",
+    "```\nYou are my build partner. I have a full-time job and one weekend to ship a small app.\nMy niche: <the niche I already know>\nThe problem the app solves: <one sentence>\nWho will use it: <the people in my niche>\nTools I have: <ChatGPT/Codex or Claude Code, plus anything else I already use>\nMy experience: <beginner, intermediate or advanced>\nDo this:\n1. Cut the idea down to one core feature I can finish in a weekend. List what to leave out.\n2. Give me a plan split into Saturday and Sunday tasks, each small enough to finish in one sitting.\n3. Build the first version with me step by step, asking me before you make any big decision.\n4. Tell me how to test it with two or three people from my niche before I publish.\n5. Suggest what to measure in the first week after I post about it.\nKeep explanations short and in plain English. Do not add features I did not ask for.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e4818ea32ffc225a228064",
-  "guideTitle": ""
+  "guideTitle": "Ship your first app around a full-time job"
 }

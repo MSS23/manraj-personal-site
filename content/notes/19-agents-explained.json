@@ -43,8 +43,28 @@
     "1. An agent chooses its own steps",
     "1. Most tasks don't need an agent",
     "1. Build the boring version first",
-    "1. Questions about agents?"
+    "1. Questions about agents?",
+    "This page explains AI agents without the hype and gives you a quick way to tell whether a task needs one. Most tasks don't.",
+    "At a glance: 20 minutes · Beginner · You need: ChatGPT or Claude Code, a workflow tool such as n8n, a task you want to automate",
+    "## The three levels",
+    "- Chatbot: answers a question or writes a draft when you ask. You stay in charge of every step.",
+    "- Workflow: follows the steps you define, in the order you define them. It runs the same way each time, so it is easy to check and trust.",
+    "- Agent: chooses its own steps to reach a goal. Use it only when you cannot write the steps down in advance.",
+    "- The napkin test: if you can draw the steps on a napkin, build the workflow first.",
+    "## Why it works",
+    "Most people jump straight to the third level because agents sound impressive. A workflow does the same job more predictably when the steps are known, and it is cheaper to run and easier to fix. Treating the three levels as a ladder, and only climbing when the lower rung fails, keeps your build simple.",
+    "## How to set it up",
+    "1. Write down the task you want to automate in one sentence.",
+    "1. Draw its steps on a napkin or a sheet of paper, one box per step.",
+    "1. If you can draw every step, build it as a workflow in a tool such as n8n.",
+    "1. If one step is only a question or a draft, handle that step with a chatbot such as ChatGPT or Claude.",
+    "1. If you cannot draw the steps because the right next move depends on what happens, mark that part as an agent job.",
+    "1. Build in this order: chatbot, then workflow, then agent only where the workflow cannot cope.",
+    "1. Run it on a few real examples and note where it fails before you add anything more.",
+    "Watch out: do not start with an agent because it sounds more advanced. Most tasks don't need one, so check the napkin first.",
+    "## Prompt to build your own",
+    "```\nYou are helping me decide how to automate a task. I will describe the task, and you will classify it as a chatbot job, a workflow job or an agent job.\nUse these definitions. A chatbot answers a question. A workflow follows steps I define. An agent chooses its own steps.\nRules:\n- Apply this test first: if the task can be drawn as a fixed list of steps on a napkin, it is a workflow job.\n- Recommend an agent only if the steps cannot be written down in advance, and say why.\n- Prefer the simplest level that works.\nMy task: <describe the task in one or two sentences>\nTools I have: <for example ChatGPT, Claude Code, n8n>\nReturn:\n1. Your verdict: chatbot, workflow or agent.\n2. The steps as a numbered list, drawn from the napkin test.\n3. Which tool I should use for each step.\n4. The one place most likely to fail, and how to check it.\nKeep the answer under 300 words and use plain English.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40f0d01124e481a6a749e5c1b00db8d8",
-  "guideTitle": ""
+  "guideTitle": "Choose between a chatbot, workflow or agent"
 }
