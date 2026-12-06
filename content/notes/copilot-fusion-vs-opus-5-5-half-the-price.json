@@ -27,19 +27,23 @@
   "cover": "/notes/copilot-fusion-vs-opus-5-5-half-the-price/cover.jpg",
   "views": null,
   "guide": [
-    "Try GitHub Copilot Fusion on your own code and compare it with Claude Opus 5.5.",
-    "1. In Visual Studio Code with GitHub Copilot signed in, open the model picker, select Copilot Fusion and choose the effort level Fusion Standard. If Copilot Fusion is missing on a Business or Enterprise plan, ask your admin to allow its models in the Copilot model policies.",
-    "1. Prefer the terminal? In GitHub Copilot CLI, type `/model`, select Copilot Fusion, pick an effort level and press Enter. To try one read-only question without opening a session, run: `copilot --model fusion --fusion-tier standard -p \"Review this repository and list the three riskiest bugs, with the file, the line and the reason for each. Do not change any files.\"`",
-    "1. Commit your current work, then start a test branch from your main branch: `git switch -c fusion-test main`",
-    "1. Give Fusion one real task, using this prompt: \"Fix this bug: <describe the bug and how to reproduce it>. First write a failing test that reproduces it, then make the smallest change that makes it pass. Run the whole test suite. Report the test results, every file you changed and anything you did not check.\"",
-    "1. See which models did the work: hover over the effort level name below the response. In Copilot CLI, type `/usage` to see the tokens and AI credits used in the session.",
-    "1. Commit the result, then run `git switch -c opus-test main`, start a new chat, select Claude Opus 5.5 (if your plan includes it) and paste the same prompt.",
-    "1. Compare the two branches on three things: do the tests pass, how big and readable is the change (`git diff main`), and how many AI credits did the run use.",
-    "1. Stay on Fusion Standard for task types it passes. For the ones it fails, try Fusion High or Fusion Max where your plan offers them. You pay for every model Fusion calls, so the higher levels can use more AI credits per task.",
-    "Watch out: the 60 vs 62 score is GitHub's announced result for Fusion Max on the Artificial Analysis Coding Agent Index, so it does not tell you how Fusion Standard will do on your code. Read every diff before you merge it.",
+    "This page gives you the Copilot Fusion versus Opus 5.5 comparison from the video, and a simple way to decide for yourself whether half the price is worth a small drop in quality.",
+    "At a glance: 45 minutes · Beginner · You need: GitHub Copilot with Copilot Fusion access, Opus 5.5 access, a few of your own coding tasks",
+    "## The takeaway",
+    "Copilot Fusion is an orchestration tool that sits on top of several AI models and picks the best model for each piece of work. On the benchmark shown at GitHub Universe it scored 60 against 62 for Opus 5.5, and it cost about $5 against about $11. That is roughly half the price for a small gap in quality. The numbers are as quoted in the talk, so treat them as a starting point and check them on your own work.",
+    "## Why it works",
+    "A single top model is used for every part of a task, including the easy parts, so you pay top price for all of it. An orchestration layer that mixes several large language models can send each piece of work to the model that suits it. When most of your work does not need the best model, the bill drops and the output barely changes.",
+    "## Try it this week",
+    "1. Pick three to five real coding tasks you have done recently, from small to medium.",
+    "2. Run each task through Opus 5.5 and note the cost and how good the result is.",
+    "3. Run the same tasks through Copilot Fusion and note the same two things.",
+    "4. Score both outputs on one scale, such as 0 to 100, using the same checks each time.",
+    "5. Divide the cost by the score for each tool to see what each point of quality costs you.",
+    "6. Decide per task type: use Copilot Fusion where the gap is small, and keep Opus 5.5 where quality matters most.",
+    "Watch out: do not trust one headline benchmark, because a 60 against 62 gap and the $5 against $11 gap were measured on the talk's tasks, not yours.",
     "## Prompt to build your own",
-    "```\nBuild me a small model router for my own tasks. I have API access to <list of models> and I write <programming language>. Split a job into independent pieces such as planning, code, tests and summary. For each piece, send it to the cheapest model on a list I can edit, check the answer with a test or a written pass rule, and retry on a stronger model only if the check fails. Finish with one review of the combined result by <strongest model>. Read API keys from environment settings and never print them. Set a spending limit per run. Log the model, tokens, cost and pass or fail for every piece. Return the code, setup steps, one example run and a comparison against using only <strongest model>.\n```"
+    "```\nYou are helping me compare two AI coding tools on cost and quality: Copilot Fusion and Opus 5.5.\nBuild a simple comparison sheet I can fill in. I have access to both tools, and I will run the tasks myself.\nInclude:\n1. A list of <number of tasks> tasks, each with a short description of <my kind of work>.\n2. For each task and each tool, columns for cost in dollars, a quality score from 0 to 100, and notes.\n3. A short scoring checklist I can apply the same way to every output, covering <my quality criteria, such as tests passing or readable code>.\n4. A summary section that works out the total cost, the average score, and the cost per point of quality for each tool.\n5. A recommendation line that says which tool to use for which type of task, based on my results.\nKeep it plain and easy to edit. Return the sheet as a table I can paste into <my spreadsheet tool>, plus a one-paragraph guide to using it.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/42e0d01124e4813d9080e209fd544c40",
-  "guideTitle": ""
+  "guideTitle": "Test Copilot Fusion against Opus 5.5 on cost"
 }
