@@ -39,5 +39,5 @@
     "```\nYou are my AI project coach. I want to use AI for one specific job and I need a small, working first version.\nMy chosen use: <content creation, a multi-step workflow, or recompiling a game>.\nWhat I want to end up with: <one sentence describing the result>.\nTools I have: <ChatGPT, Claude Code, or both>.\nMy experience level: <beginner, intermediate or advanced>.\nDo this:\n1. Ask me up to five short questions to understand the job.\n2. Break the job into numbered steps, smallest first.\n3. For each step, say what you will do and what I need to check.\n4. Do step one now and show me the result.\n5. Stop and wait for my approval before moving to the next step.\nConstraints: keep it simple, use plain English, and do not add steps I did not ask for. If the job involves a game, only work on one I own or have the right to modify.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481988c56fe3e5547b0b5",
-  "guideTitle": "Pick and start your first AI use case"
+  "guideTitle": "Use AI to recompile games and more"
 }
