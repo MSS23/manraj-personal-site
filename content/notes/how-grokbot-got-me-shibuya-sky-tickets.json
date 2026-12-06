@@ -2,7 +2,7 @@
   "slug": "how-grokbot-got-me-shibuya-sky-tickets",
   "title": "How Grokbot got me Shibuya Sky tickets",
   "kind": "reel",
-  "date": "2026-12-06",
+  "date": "2026-12-05",
   "series": "Travel with AI",
   "episode": null,
   "pillar": "AI & automation",
@@ -26,7 +26,7 @@
   },
   "slides": [],
   "cover": "/notes/how-grokbot-got-me-shibuya-sky-tickets/cover.jpg",
-  "views": null,
+  "views": 761,
   "guide": [
     "This page shows you how to use a personal AI agent to remind you when Shibuya Sky tickets open and send you the direct booking link, so you book at the right time.",
     "At a glance: 20 minutes · Beginner · You need: a personal AI agent you can message, your visit date, a booking account",

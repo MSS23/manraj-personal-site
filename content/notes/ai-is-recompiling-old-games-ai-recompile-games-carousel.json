@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 711,
+  "views": 713,
   "guide": [
     "This page gives you the prompts for getting an AI coding assistant to recompile an old game so it builds and runs on a modern machine, instead of using AI only to write emails.",
     "At a glance: 2 hours · Intermediate · You need: ChatGPT (Codex) or Claude Code, a game you legally own, a C or C++ compiler, Git",

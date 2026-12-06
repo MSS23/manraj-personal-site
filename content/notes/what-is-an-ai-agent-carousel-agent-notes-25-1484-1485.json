@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 684,
+  "views": 687,
   "guide": [
     "This page gives you a working first AI agent: one question goes in, and the agent works out the steps and answers it.",
     "At a glance: 45 minutes · Beginner · You need: ChatGPT (Codex) or Claude Code, a free weather data service, a terminal",

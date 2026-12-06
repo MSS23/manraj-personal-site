@@ -40,5 +40,6 @@
     "## Prompt to build your own",
     "```\nBuild me a small model router for my own tasks. I have API access to <list of models> and I write <programming language>. Split a job into independent pieces such as planning, code, tests and summary. For each piece, send it to the cheapest model on a list I can edit, check the answer with a test or a written pass rule, and retry on a stronger model only if the check fails. Finish with one review of the combined result by <strongest model>. Read API keys from environment settings and never print them. Set a spending limit per run. Log the model, tokens, cost and pass or fail for every piece. Return the code, setup steps, one example run and a comparison against using only <strongest model>.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42e0d01124e4813d9080e209fd544c40",
+  "guideTitle": ""
 }

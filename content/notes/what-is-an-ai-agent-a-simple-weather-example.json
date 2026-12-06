@@ -27,7 +27,7 @@
   },
   "slides": [],
   "cover": "/notes/what-is-an-ai-agent-a-simple-weather-example/cover.jpg",
-  "views": 681,
+  "views": 682,
   "guide": [
     "This page walks you step by step through how an AI agent works, using one everyday example: asking for the weather and watching the agent fetch the answer itself.",
     "At a glance: 30 minutes · Beginner · You need: ChatGPT (Codex) or Claude Code, a weather API",
