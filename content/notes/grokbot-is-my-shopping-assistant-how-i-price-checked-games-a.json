@@ -1,0 +1,44 @@
+{
+  "slug": "grokbot-is-my-shopping-assistant-how-i-price-checked-games-a",
+  "title": "GrokBot is my shopping assistant: how I price-checked games across Japan",
+  "kind": "reel",
+  "date": "2026-12-08",
+  "series": "Travel with AI",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "I've used GrokBot as my personal shopping assistant.",
+  "keyword": "SHOPPING",
+  "summary": "Need a shopping assistant that remembers prices?\nI told GrokBot the price in each shop across Japan, with one Pokémon game going from ¥21,000 to ¥32,000.\nOn day 7 it checked a Pokémon Crystal price against what I'd seen, so I knew whether to buy.",
+  "body": [
+    "Need a shopping assistant that remembers prices?\nI told GrokBot the price in each shop across Japan, with one Pokémon game going from ¥21,000 to ¥32,000.\nOn day 7 it checked a Pokémon Crystal price against what I'd seen, so I knew whether to buy.",
+    "1. Tell it the item, price, shop and city\n2. Ask it to remember\n3. Next time, ask if it's a good deal\nSave this for your next shopping trip.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.",
+    "Comment SHOPPING for the setup. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "grok",
+    "japantravel",
+    "retrogaming",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgpSHAdtJrb/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7716516525888261398"
+  },
+  "slides": [],
+  "cover": "/notes/grokbot-is-my-shopping-assistant-how-i-price-checked-games-a/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Open Grok (or any AI assistant with memory turned on) on your phone before you go shopping.",
+    "1. In every shop, send one message: the item, the price, the shop and the city (\"Pokémon Crystal, ¥28,000, <shop> in Osaka, add it to your memory\").",
+    "1. Add a photo of the price tag when you can, so the item name and condition are exact.",
+    "1. When you find the item again, ask: \"This is ¥25,000 here. Is that a good deal compared to what I've seen?\"",
+    "1. Ask it to run a web search for the open market price too, so you compare against more than your own notes.",
+    "1. At the end of the trip, ask for a table of every item, shop and price it remembers.",
+    "1. Watch out: memory can mix up items with similar names. Say the full name and edition every time, and check the table before you buy.",
+    "## Prompt to build your own",
+    "```\nYou are my shopping memory for a trip to <city or country>. I collect <what you collect>.\nEvery time I send you an item, a price, a shop and a location, save it and reply only \"saved: <item> <price> at <shop>\".\nWhen I ask \"is this a good deal?\" with an item and a price:\n1. List every price I have saved for that exact item, cheapest first.\n2. Search the web for its current open market price (<marketplaces you trust>) and say where that number came from.\n3. Give a one-line verdict: buy, wait, or skip, and why.\nConvert all prices to <your currency> next to the original.\nIf an item name is ambiguous (edition, region, condition), ask me before you compare.\nAt the end of the trip, when I say \"summary\", return a table: item, shop, location, date, price.\n```"
+  ],
+  "guideUrl": null
+}
