@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 623,
+  "views": 637,
   "guide": [
     "This page shows you how to set up an AI bot that watches for Shibuya Sky ticket slots and messages you the moment one opens, so you can book before they go.",
     "At a glance: 45 minutes · Intermediate · You need: ChatGPT (Codex) or Claude Code, Telegram, the official Shibuya Sky ticket page",

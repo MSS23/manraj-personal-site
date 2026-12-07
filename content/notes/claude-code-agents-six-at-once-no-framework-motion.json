@@ -30,7 +30,7 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
-  "views": 707,
+  "views": 708,
   "guide": [
     "This page shows you how to run six Claude Code agents at the same time, using only Claude Code and no agent framework.",
     "At a glance: 30 minutes · Intermediate · You need: Claude Code",
