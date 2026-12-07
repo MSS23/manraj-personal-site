@@ -30,15 +30,27 @@
   "cover": "/notes/grokbot-is-my-shopping-assistant-how-i-price-checked-games-a/cover.jpg",
   "views": null,
   "guide": [
-    "1. Open Grok (or any AI assistant with memory turned on) on your phone before you go shopping.",
-    "1. In every shop, send one message: the item, the price, the shop and the city (\"Pokémon Crystal, ¥28,000, <shop> in Osaka, add it to your memory\").",
-    "1. Add a photo of the price tag when you can, so the item name and condition are exact.",
-    "1. When you find the item again, ask: \"This is ¥25,000 here. Is that a good deal compared to what I've seen?\"",
-    "1. Ask it to run a web search for the open market price too, so you compare against more than your own notes.",
-    "1. At the end of the trip, ask for a table of every item, shop and price it remembers.",
-    "1. Watch out: memory can mix up items with similar names. Say the full name and edition every time, and check the table before you buy.",
+    "This is the setup for using GrokBot as a shopping assistant that remembers the price in each shop. When you find the item again, ask whether it is a good deal before you buy.",
+    "At a glance: 5 minutes · Beginner · You need: GrokBot",
+    "## What you are building",
+    "You tell GrokBot each price you see, along with the shop and city, and ask it to remember. Later, you give it a new price and it compares that with what you have already seen, with a web search if you want the wider market price too.",
+    "## The pieces",
+    "- GrokBot: takes your price notes, remembers them and tells you whether a new price is cheaper or dearer than earlier ones.",
+    "- Your price notes: the item, price, shop and city, sent while you are standing in the shop.",
+    "- Web search: shows what the item is selling for on the open market.",
+    "## Why it works",
+    "Prices are hard to hold in your head when you are moving between shops and cities. In the video, one Pokémon game appeared at ¥21,000, ¥25,000, ¥28,000 and ¥32,000, across a trip that took in places such as Tokyo, Osaka, Kyoto and Nara. A record made on the spot gives you something real to compare against, whether you are buying old games, figurines or Nike Air Forces.",
+    "## How to set it up",
+    "1. Open GrokBot and tell it that you want it to keep track of prices while you shop.",
+    "2. When you see something you might buy, send GrokBot the item, price, shop and city.",
+    "3. Ask GrokBot to add that price to its memory.",
+    "4. Do the same in each new shop, so there are several prices to compare.",
+    "5. When you see the item again, such as a copy of Pokémon Crystal on day 7 of a trip, give GrokBot the price and ask if it is a good deal.",
+    "6. Ask GrokBot to search the web for the open market price before you decide.",
+    "Watch out: do not assume a sale such as Black Friday has lowered a price, so check it against your notes and the wider market.",
     "## Prompt to build your own",
-    "```\nYou are my shopping memory for a trip to <city or country>. I collect <what you collect>.\nEvery time I send you an item, a price, a shop and a location, save it and reply only \"saved: <item> <price> at <shop>\".\nWhen I ask \"is this a good deal?\" with an item and a price:\n1. List every price I have saved for that exact item, cheapest first.\n2. Search the web for its current open market price (<marketplaces you trust>) and say where that number came from.\n3. Give a one-line verdict: buy, wait, or skip, and why.\nConvert all prices to <your currency> next to the original.\nIf an item name is ambiguous (edition, region, condition), ask me before you compare.\nAt the end of the trip, when I say \"summary\", return a table: item, shop, location, date, price.\n```"
+    "```\nHelp set up a shopping assistant that remembers prices, to run in GrokBot on a phone while shopping.\nShopping for: <items, for example old video games, figurines or trainers>\nPlaces: <cities or area>\nCurrency: <currency>\nWrite the instructions to paste into GrokBot. They must tell it to:\n1. Save every price reported, with the item, shop, city and condition if given.\n2. Ask for any missing detail in one short question.\n3. When asked \"is this a good deal?\", compare the new price with every saved price for that item, naming the cheapest shop and city.\n4. Search the web for the open market price when asked, and show the source.\n5. Say clearly when there is nothing to compare against, and never make up a price.\nReturn the finished instructions, then three example messages to test that saving and comparing work.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e4813a9462e3493d20223a",
+  "guideTitle": "Build a shopping assistant that remembers shop prices"
 }
