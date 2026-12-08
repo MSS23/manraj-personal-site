@@ -1,0 +1,43 @@
+{
+  "slug": "how-i-d-use-ai-to-find-a-job",
+  "title": "How I'd use AI to find a job",
+  "kind": "reel",
+  "date": "2026-12-09",
+  "series": null,
+  "episode": null,
+  "pillar": "Career & tech",
+  "hook": "If I was looking for a job and I needed AI to help me, this is what I would do. (on screen: how I'd use AI to find a job)",
+  "keyword": "HUNT",
+  "summary": "AI to find a job: here's what I'd do if I was looking.\nGive an agent like Grokbot, Muse or Instinct your CV and the job you want, and let it do the research.",
+  "body": [
+    "AI to find a job: here's what I'd do if I was looking.\nGive an agent like Grokbot, Muse or Instinct your CV and the job you want, and let it do the research.",
+    "1. Share your CV, what you do now and the job you're after\n2. Ask what you should learn and be up to date on\n3. Ask for matching job applications, the full list and the links\n4. Have it tailor your CV for each job and send you the lot",
+    "Save this for your next application.\nI'm Manraj Sidhu, AI developer.\nComment HUNT for the prompt. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "jobsearch",
+    "aiagents",
+    "careeradvice",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dgr2kA9thC9/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7716887143284526358"
+  },
+  "slides": [],
+  "cover": "/notes/how-i-d-use-ai-to-find-a-job/cover.jpg",
+  "views": null,
+  "guide": [
+    "1. Open an AI agent or assistant that can search the web, such as Claude or ChatGPT, and start a new chat.",
+    "1. Attach your CV, fill in the brackets and send: \"Take a look at my CV. This is the context of what I do: [what you do now]. I'm looking for a [job title] job in [location or remote]. Use only facts from my CV and this message, and never invent experience.\"",
+    "1. Send: \"What do you think I should learn, and what should I be up to date on, to get this job? Rank the list by importance and give me one way to learn each item.\"",
+    "1. Send: \"Search for job openings that are open now and match my CV. For each one give me the company, job title, location, link to apply and one line on why I match. If you can't open a link, say so.\"",
+    "1. Send: \"Put every job into one spreadsheet file with these columns: company, job title, location, link, why I match, closing date, status.\"",
+    "1. Send: \"For each job in the file, make a version of my CV tailored to it. Use only facts from my real CV, and list what you changed under each one.\"",
+    "1. Send: \"Send me one attachment with the job list and every tailored CV, and draft an email application for each job that accepts applications by email. Don't send anything to an employer until I approve it.\"",
+    "1. Open every link, read every CV and email, then send only the applications you approve.",
+    "1. Test form filling on one job: \"Fill in the application form at [link]. Stop before submitting and show me every answer.\" If your agent can fill in forms, check each answer before you trust it on Workday or any other site."
+  ],
+  "guideUrl": null
+}
