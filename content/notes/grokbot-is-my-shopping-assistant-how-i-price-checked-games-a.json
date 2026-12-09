@@ -28,7 +28,7 @@
   },
   "slides": [],
   "cover": "/notes/grokbot-is-my-shopping-assistant-how-i-price-checked-games-a/cover.jpg",
-  "views": 662,
+  "views": 682,
   "guide": [
     "This is the setup for using GrokBot as a shopping assistant that remembers the price in each shop. When you find the item again, ask whether it is a good deal before you buy.",
     "At a glance: 5 minutes · Beginner · You need: GrokBot",
