@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "I've been able to build out a content engine that helps me take information from my competitors and research",
   "keyword": "AI content engine with Notion",
-  "summary": "Myth: research means copying. How Hermes and Claude, connected to Notion, turn competitor research and trending topics into content in my own voice: the engine takes stories others have used, then I interview myself so each post is my version.",
-  "body": [
-    "Myth: research means copying. How Hermes and Claude, connected to Notion, turn competitor research and trending topics into content in my own voice: the engine takes stories others have used, then I interview myself so each post is my version."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/reel/Decw5jQiacA/",
@@ -21,17 +19,28 @@
   "cover": "/notes/ai-content-engine-with-notion-how-i-turn-competitor-research/cover.jpg",
   "views": 845,
   "guide": [
-    "This builds a content engine that turns other creators' posts and trending topics into ideas written in your own voice. You need a Notion workspace, an AI assistant that can read and write to it (ChatGPT, Codex or Claude Code, or an open-source agent framework), and a few creators to learn from.",
-    "1. Create a Notion database with one row per idea, and add properties for source link, topic, status and your own angle.",
-    "1. Connect your AI assistant to Notion, for example through Notion's connector in Claude or ChatGPT, so it can read and write that database.",
-    "1. Add the creators you want to learn from and the topics you follow, then ask the assistant to pull in the stories and concepts they have used and save each as a row.",
-    "1. For each idea, have the assistant interview you with questions such as \"what does this look like for you?\" and \"what did you actually do?\".",
-    "1. Answer in your own words, and have the assistant save your answers into the row.",
-    "1. Ask the assistant to draft the post from your answers only, keeping the source idea as a topic and not as wording.",
-    "1. Review the draft, edit it, and set the row to ready.",
-    "Watch out: research is only the starting point, so never publish a draft that was not built from your own answers, or it becomes a copy of someone else's post.",
+    "This is the end-to-end walkthrough of a content engine that takes your competitors' research and trending topics and turns them into posts built on your own stories.",
+    "At a glance: 2 hours · Intermediate · You need: Notion, Hermes, Claude",
+    "## What you are building",
+    "Competitor posts and trending topics go into Notion. Hermes and Claude read them from there, pull out the stories and concepts people have used, and interview you about each one. Your answers become the draft, so the post carries your experience and not a copy of theirs.",
+    "## The pieces",
+    "- Notion: the home of the engine. It holds your research, your content library and gallery, and the finished ideas.",
+    "- Hermes: the AI agent that works on the research in Notion and runs the engine's steps.",
+    "- Claude: the model that reads the research, extracts the stories and concepts, asks you the interview questions and drafts from your answers.",
+    "## Why it works",
+    "Most people either copy what works or ignore what others have done. The engine does neither. It uses other people's posts to show you which topics and stories land, then asks what that looks like for you. Your skills, your story and your background are the part nobody else can supply, so the posts come out as your version of a topic everyone is already talking about.",
+    "## How to set it up",
+    "1. Create a Notion workspace for the engine with a research area and a content library.",
+    "1. Save competitor posts and the key topics people are talking about each day into the research area.",
+    "1. Connect Notion to Hermes and to Claude so both can read your research and write back to the library.",
+    "1. Ask Claude to pull the stories and concepts out of each piece of research.",
+    "1. Have Claude interview you on each one: what does this look like for you? Answer in your own words.",
+    "1. Ask Claude to turn your answers into a draft post in your voice.",
+    "1. File each finished post in your Notion content library so you can see what your content looks like overall.",
+    "Watch out: research is not copying. Use other people's posts for the story and the concept only, and write every post from your own answers to the interview.",
     "## Prompt to build your own",
-    "```\nYou are my content assistant. Help me build a content engine in Notion that turns research into posts in my own voice.\nI use <assistant: ChatGPT / Codex / Claude Code> with a Notion connection to my workspace. My niche is <niche>. The creators and topics I follow are <list of creators and topics>. My background, skills and story are <short summary>.\nBuild this for me:\n1. A Notion database with properties for source link, topic, status (idea, interviewed, drafted, ready) and my angle.\n2. A research step: take the creators and topics above, find stories and concepts they have used, and save each as a row with its source link. Do not copy their wording.\n3. An interview step: for each idea, ask me up to five questions about what it looks like from my experience, one at a time, and save my answers to the row.\n4. A drafting step: write a short post for <platform> using only my answers, in plain English and my tone, and save it to the row.\nConstraints: never reuse another creator's phrasing, never publish anything, and always ask before changing existing rows.\nReturn the database setup, the exact prompts for each step, and a short guide to running it weekly.\n```"
+    "```\nYou are helping me build a content engine in Notion. I use Notion, Hermes as my AI agent and Claude as my model.\nBuild this workflow:\n1. A Notion setup with a research area for competitor posts and trending topics, and a content library for finished posts.\n2. A step that reads each research item and extracts the story and the concept behind it.\n3. An interview step that asks me, one question at a time, what that story or concept looks like for me, using my background: <my skills, my story, my experience>.\n4. A drafting step that writes a post in my voice from my answers only, never from the competitor's wording.\n5. A step that saves the finished post to my content library with its topic and status.\nMy topics are: <my niche and key topics>. My platforms are: <where I post>.\nConstraints: keep the interview short, never copy sentences from the research, and ask me before saving anything.\nReturn the Notion structure, the instructions for Hermes and Claude, and the interview questions.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814292add6e176458ffe"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814292add6e176458ffe",
+  "guideTitle": "Turn competitor research into your own posts"
 }

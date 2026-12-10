@@ -8,9 +8,9 @@
   "pillar": "AI & automation",
   "hook": "My AI edits my videos on holiday",
   "keyword": "run AI agents from your phone on holiday",
-  "summary": "How do you run AI agents while you're on holiday? My AI edits my videos and my PC never leaves the house.\nAn old laptop connects to my PC at home, so all the power and compute stays there. Hermes (an AI agent harness) runs the jobs: video edits, my Notion board clean-up and Telegram messages. Every edit lands in Telegram as a preview and I watch it on my phone. Claude Code straight on my phone was too finicky.\nI'm Manraj Sidhu, AI developer, and this is my real setup.\nFollow @manrajtalks",
+  "summary": "How do you run AI agents while you're on holiday? My AI edits my videos and my PC never leaves the house.\nAn old laptop connects to my PC at home, so all the power and compute stays there. Hermes (an AI agent harness) runs the jobs: video edits, my Notion board clean-up and Telegram messages. Every edit lands in Telegram as a preview and I watch it on my phone. Claude Code straight on my phone was too finicky.\nI'm Manraj Sidhu, AI developer, and this is my real setup.\nComment TELEGRAM and I'll show you how I set it up. Follow @manrajtalks",
   "body": [
-    "How do you run AI agents while you're on holiday? My AI edits my videos and my PC never leaves the house.\nAn old laptop connects to my PC at home, so all the power and compute stays there. Hermes (an AI agent harness) runs the jobs: video edits, my Notion board clean-up and Telegram messages. Every edit lands in Telegram as a preview and I watch it on my phone. Claude Code straight on my phone was too finicky.\nI'm Manraj Sidhu, AI developer, and this is my real setup.\nFollow @manrajtalks"
+    "How do you run AI agents while you're on holiday? My AI edits my videos and my PC never leaves the house.\nAn old laptop connects to my PC at home, so all the power and compute stays there. Hermes (an AI agent harness) runs the jobs: video edits, my Notion board clean-up and Telegram messages. Every edit lands in Telegram as a preview and I watch it on my phone. Claude Code straight on my phone was too finicky.\nI'm Manraj Sidhu, AI developer, and this is my real setup.\nComment TELEGRAM and I'll show you how I set it up. Follow @manrajtalks"
   ],
   "tags": [
     "aiagents",
@@ -27,17 +27,30 @@
   "cover": "/notes/ai-edits-on-holiday-motion/cover.jpg",
   "views": 262,
   "guide": [
-    "This sets up an AI agent that does jobs for you while your main PC stays at home and you are away. You need a PC that stays on at home, an old laptop, an open-source agent framework (for example Hermes), Telegram, and Notion if you want board clean-up.",
-    "1. Leave your powerful PC at home, switched on, as the machine that does the heavy work.",
-    "1. Set up an old laptop and connect it to the home PC over a remote connection, so the laptop is only your way in and the PC supplies the power and compute.",
-    "1. Install an open-source agent framework on the home PC and give it the jobs you want done, such as video edits and Notion board clean-up.",
-    "1. Create a bot with Telegram's BotFather and connect it to the agent framework, so the agent can message you and you can message it.",
-    "1. Make each finished edit arrive in Telegram as a preview video rather than a final post.",
-    "1. Watch the preview on your phone and reply yes or no, so nothing goes out without your approval.",
-    "1. Keep Claude Code on the home PC for building and fixing the setup, and use Telegram for day-to-day control.",
-    "Watch out: running Claude Code directly from a phone was too finicky and struggled, so use Telegram as the phone-side control and keep the real work on the home PC.",
+    "This page shows you how to keep an AI agent editing videos, tidying your Notion board and messaging you on Telegram while your PC stays at home and you are away.",
+    "At a glance: 2 hours · Intermediate · You need: An old laptop, a PC at home, Hermes, Telegram, Notion",
+    "## What you are building",
+    "An old laptop connects to your PC at home, so all the power and compute stays on the PC. Hermes, an AI agent harness, runs the jobs, and every finished edit arrives in Telegram as a preview you watch on your phone.",
+    "## The pieces",
+    "- Home PC: does the heavy work. Video edits run here, so it never travels with you.",
+    "- Old laptop: your way into the PC. It connects to the PC at home, so you do not need to carry the PC.",
+    "- Hermes: the AI agent harness that runs the jobs. Here that means video edits, Notion board clean-up and Telegram messages.",
+    "- Telegram: where every edit lands as a preview. You watch it on your phone and say yes or no.",
+    "- Notion: the board Hermes tidies up for you.",
+    "- Claude Code: worth trying on your phone first, but it was too finicky to be the way in. It struggled there, which is why the laptop takes that role.",
+    "## Why it works",
+    "The expensive part, the compute, never leaves your house, so the device you carry can be weak and old. Your phone only has to do the easy part: look at a preview and give a yes or no. Splitting the work this way keeps the setup reliable when you are away.",
+    "## How to set it up",
+    "1. Pick the PC that will stay at home and do the heavy work.",
+    "1. Take an old laptop and connect it to that PC, so the PC's power and compute stay at home.",
+    "1. Set up Hermes so it runs the jobs for you.",
+    "1. Give Hermes your three jobs: video edits, Notion board clean-up and Telegram messages.",
+    "1. Connect Hermes to Telegram so every finished edit arrives as a preview.",
+    "1. Watch each preview on your phone and reply yes or no.",
+    "Watch out: do not rely on Claude Code running straight on your phone. It was too finicky and struggled, so put the laptop and Hermes between you and the PC instead.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a remote AI agent setup so my jobs keep running while I am away from home.\nMy setup: a PC at home that stays on, an old laptop I can carry, a Telegram account, and <list any other tools, e.g. Notion, ffmpeg, CapCut>. My main job to automate is <describe job, e.g. editing videos from raw clips>. My operating system is <Windows/macOS/Linux>.\nBuild this:\n1. An open-source agent framework, such as Hermes Agent, running on the home PC, with the job above set up as a task it can run.\n2. A secure remote connection from the old laptop to the home PC, so the PC does all the processing.\n3. A Telegram bot that the agent uses to send me updates and receive my replies.\n4. A step where every finished result is sent to me in Telegram as a preview, and nothing is published or changed until I reply yes. If I reply no, it should ask what to change.\nConstraints: keep every token and password in environment variables, never in the code. Only my Telegram account may control the bot. Explain each step in plain English and tell me how to test it.\nReturn the setup steps in order, any code or config files in full, and a short checklist to confirm it works while I am away.\n```"
+    "```\nYou are helping me build a remote AI agent setup so my jobs keep running while I am away from home.\nWhat to build: an old laptop that connects to my PC at home, so all the power and compute stays on the PC. Hermes, an AI agent harness, runs three jobs: video edits, clean-up of my Notion board, and Telegram messages. Every finished video edit must be sent to me in Telegram as a preview that I can watch on my phone and answer with yes or no.\nMy tools: an old <laptop model and operating system>, a PC at home running <PC operating system>, Hermes, Telegram and Notion. I do not want to run Claude Code directly on my phone, because that was too finicky.\nConstraints: keep the connection between the laptop and the PC secure, never put passwords or tokens in plain text, and do not publish anything until I have said yes to the preview.\nReturn: a numbered setup plan, the exact steps to connect the laptop to the PC, how to configure Hermes for the three jobs, how to send the preview to Telegram, and a short checklist to test it before I leave.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817b9ccbe6afcbf3c66f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817b9ccbe6afcbf3c66f",
+  "guideTitle": "Run AI agents from your phone on holiday"
 }

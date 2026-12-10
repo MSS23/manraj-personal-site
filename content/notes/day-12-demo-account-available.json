@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "DEMO",
-  "summary": "Day 12: Building the biggest travel social media app atlaria.app demo account is available to be used and see the features!",
+  "summary": "TikTok caption: Day 12: Building the biggest travel social media app atlaria.app demo account is available to be used and see the features! #desi #business #southasian #app #travel",
   "body": [
-    "Day 12: Building the biggest travel social media app atlaria.app demo account is available to be used and see the features!",
+    "TikTok caption: Day 12: Building the biggest travel social media app atlaria.app demo account is available to be used and see the features! #desi #business #southasian #app #travel",
     "Transcript (auto, from the TikTok video): We're back and this is day 12 of the Building the best and bigger social media for travel. You can see in the background I've got myself on the application. I created demo accounts Everyone can see what's going on and how this works and this is the wrapped feature on the demo account You can see here There are no trips for 20 to a 6 but you can view all your trips you've been to and on this demo account You're able to see that someone's phone from Paris to Santorini Santorini back towards Reykjavik Which is in Iceland and then they jump over to Tokyo in Japan and this is kind of what I wanted to showcase to people This is the power of the app. This is what you can do This is basically your Spotify rap for your travel journeys for from all time and you can have that yearly as well But this is a cool feature. I want to share with you. This is what's going on"
   ],
   "tags": [],
@@ -21,17 +21,24 @@
   "cover": "/notes/day-12-demo-account-available/cover.jpg",
   "views": 260,
   "guide": [
-    "Shows a travel app's demo account and its \"Wrapped\" feature: a Spotify-style recap of every trip you have taken. You need an AI coding assistant (ChatGPT Codex or Claude Code), a database such as Supabase, and a host such as Vercel.",
-    "1. Describe the app in one paragraph to Claude Code or Codex: who it is for, and the single feature you want to show first.",
-    "1. Create a Supabase project and add tables for users, trips (place, country, start date, end date) and the order of stops.",
-    "1. Build the recap view: group a user's trips by year and by all time, and list the stops in order, for example Paris, Santorini, Reykjavik, Tokyo.",
-    "1. Add a demo account with made-up trips, so anyone can try the app without signing up or sharing their own data.",
-    "1. Add a clear \"Demo\" label and make the demo account read-only, so visitors cannot change or delete the sample data.",
-    "1. Deploy the app to Vercel and test the demo login from a phone and a laptop.",
-    "1. Screen-record a walkthrough of the recap and post it, saying plainly that it is a demo account.",
-    "Watch out: use invented trips and a throwaway email for the demo account, never a real person's travel history, and lock the demo to read-only so visitors cannot break it.",
+    "This page shows you how to give people a demo account for your app, so anyone can try its features without signing up, using a travel \"year in review\" feature as the example.",
+    "At a glance: 45 minutes · Intermediate · You need: Supabase, Vercel, ChatGPT (Codex) or Claude Code",
+    "## The takeaway",
+    "People trust what they can try. A demo account lets anyone open your app and see a real, populated experience in seconds. The strongest demo shows your most distinctive feature with believable data. A travel app, for example, can show a past journey from Paris to Santorini, Reykjavik and Tokyo, summarised like a Spotify Wrapped for trips.",
+    "## Why it works",
+    "Visitors judge an app by what they see, not by what you describe. A shared account with realistic data removes the sign-up barrier, so the value is visible straight away. A recap-style feature turns plain records into a story people want to share.",
+    "## Try it this week",
+    "1. Pick the one feature that shows your app's value best, such as a yearly or all-time recap.",
+    "1. Write down a believable sample user and a short, varied history, for example five stops across different countries.",
+    "1. Create a demo account in your app's auth system, using Supabase Auth if that is what you build on.",
+    "1. Load the sample history into your Supabase database under that account only.",
+    "1. Make the demo account read-only, or reset it on a schedule, so visitors cannot break it.",
+    "1. Deploy the app on Vercel and test the demo login on your phone.",
+    "1. Record a short screen video that walks through the recap feature, then share the demo login details with the people who ask.",
+    "Watch out: Never reuse a real person's data or a real login for the demo, and keep its permissions limited so visitors cannot change or see anything else.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a travel app with a \"Wrapped\" style recap, similar to a Spotify year-in-review but for trips. I use <Claude Code or Codex>, Supabase for the database and login, and Vercel for hosting. My app is called <app name> and is for <audience>.\nBuild this:\n1. A database schema in Supabase with users, trips (place, country, start date, end date) and ordered stops.\n2. A recap page that shows a user's trips for a chosen year and for all time, with the stops listed in order.\n3. A demo account filled with invented trips, such as <city 1>, <city 2> and <city 3>. It must be read-only, clearly labelled \"Demo\", and use Supabase row-level security so visitors cannot edit or delete data.\n4. A \"Try the demo\" button on the home page that logs visitors straight into the demo account.\nConstraints: use no real personal data, keep secrets in environment variables and out of the code, and make the pages work well on a phone.\nReturn the full file list, the SQL for the tables and security rules, the code for each file, and step-by-step instructions to deploy on Vercel.\n```"
+    "```\nYou are a senior full-stack developer. Help me add a public demo account to my app.\nMy app: <describe the app and its main feature>.\nMy stack: <for example Next.js on Vercel with Supabase for auth and database>.\nThe feature the demo must show: <for example a yearly and all-time recap of a user's activity>.\nDo the following:\n1. Design believable sample data for one demo user: <number> records across <variety, for example different countries or categories>.\n2. Write the SQL or seed script that creates the demo user and inserts that data.\n3. Add row-level security so the demo account can only read its own data and cannot edit or delete anything.\n4. Add a \"Try the demo\" button that signs visitors in as the demo user.\n5. Add a scheduled job that resets the demo data every <interval>.\nConstraints: no real user data, no secrets in the code, and keep the changes small. Return the file changes, the commands to run, and a short checklist to test the demo on a phone.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0ba18e29d24db7f27"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a0ba18e29d24db7f27",
+  "guideTitle": "Show your app with a public demo account"
 }

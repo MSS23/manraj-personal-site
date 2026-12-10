@@ -12,7 +12,8 @@
   "body": [
     "How to use AI to review your own videos (and learn from the creators you admire)",
     "I was watching way more of other people's content than I was making my own. So I turned that into a system:",
-    "1. Give AI the creators you respect and ask what makes their videos work\n2. Turn that into a checklist of hooks, pacing and style\n3. Have AI review MY videos against it: \"do this, stop doing that\""
+    "1. Give AI the creators you respect and ask what makes their videos work\n2. Turn that into a checklist of hooks, pacing and style\n3. Have AI review MY videos against it: \"do this, stop doing that\"",
+    "Comment REVIEW and I'll send you the prompt."
   ],
   "tags": [],
   "links": {
@@ -23,17 +24,28 @@
   "cover": "/notes/i-get-ai-to-review-my-videos/cover.jpg",
   "views": 795,
   "guide": [
-    "Use AI to study creators you admire, turn what you learn into a checklist, then have it review your own videos against that checklist. You need a ChatGPT or Claude account, the videos or transcripts of creators you respect, and your own videos.",
-    "1. Pick a handful of creators whose videos you admire and collect a few of their best videos, as links, transcripts or screen recordings.",
-    "1. Give them to ChatGPT or Claude and ask what the videos have in common: how they open, how fast they move, how they are edited and how they close.",
-    "1. Ask the assistant to turn those findings into a checklist covering hooks, pacing and style.",
-    "1. Add your own video, as a transcript or an upload where the tool accepts video, and ask for a review against the checklist.",
-    "1. Ask for the answer as two short lists: \"do this\" and \"stop doing this\", each tied to a moment in your video.",
-    "1. Apply the changes in your editor, such as CapCut, and run the next video through the same review.",
-    "1. Update the checklist as you learn what works for your own audience.",
-    "Watch out: the checklist describes what makes other people's videos work, so use it to improve your own style and don't copy their scripts or delivery.",
+    "This page gives you the prompts to have AI study creators you respect, turn what works into a checklist, then review your own videos against it.",
+    "At a glance: 30 minutes · Beginner · You need: ChatGPT or Claude, transcripts or descriptions of videos from creators you respect, the same for your own videos",
+    "## The prompts",
+    "### Use first, to learn what makes the creators you respect work",
+    "```\nI make short-form videos about <your topic>. Below are transcripts of videos from creators I respect in this space: <paste transcripts or describe each video>. Study them and tell me what makes these videos work. Cover the hook in the first seconds, the pacing, the structure, the style and anything that helps them go viral. Quote the exact lines that show each point.\n```",
+    "### Use second, to turn that analysis into a checklist",
+    "```\nUsing your analysis, turn what these creators do well into a checklist I can score any video against. Group it under hooks, pacing and style. Write each item as a clear yes or no question, and add the guideline behind it in one sentence.\n```",
+    "### Use third, to review your own video against the checklist",
+    "```\nHere is a transcript of my video: <paste transcript>. Review it against the checklist. For each item, say whether I met it and why. Then give me two lists: what I should do and what I should stop doing. Finish with the three changes that would improve this video most. Point out where I differ from the creators I studied and whether that difference helps or hurts me.\n```",
+    "## Why it works",
+    "Watching other creators teaches you little until you pin down what they do differently from you. The first two prompts turn their videos into written guidelines. The third holds your own video up to them, so you get specific advice on your content, not general tips.",
+    "## How to set it up",
+    "1. Choose the creators you respect in your space and collect their best videos as transcripts or short descriptions.",
+    "1. Open ChatGPT or Claude and run the first prompt with those videos pasted in.",
+    "1. Run the second prompt in the same chat so the checklist reflects what the AI just learned.",
+    "1. Gather the transcripts of your own videos.",
+    "1. Run the third prompt on one video at a time and read the \"do this\" and \"stop doing this\" lists.",
+    "1. Apply the changes to your next video, then review that one the same way.",
+    "Watch out: it is easy to spend all your time watching other creators' content instead of making your own, so keep the research to one session and use the checklist to guide what you create.",
     "## Prompt to build your own",
-    "```\nYou are my video coach. I make short videos about <your topic> for <platform>. I will give you material from creators I admire: <links, transcripts or recordings of their best videos>.\nStep 1: Analyse these videos and tell me what they have in common: how they open, how quickly they move, how they are edited and how they end.\nStep 2: Turn that into a checklist covering hooks, pacing and style. Keep it to no more than 10 items, each one a clear yes or no question I can check.\nStep 3: Review my video, <my transcript or recording>, against the checklist. Return two short lists, \"Do this\" and \"Stop doing this\". Tie each point to a specific moment in my video and say what to change.\nKeep my own voice and topic. Use the creators for structure and technique only, and do not copy their wording. Write in plain British English with no hype. If you cannot watch video, tell me and ask for transcripts instead.\n```"
+    "```\nYou are a video coach. Help me build a repeatable system to review my own short-form videos using AI. My topic is <your topic>. I use <ChatGPT or Claude> and I can provide transcripts for <number> videos from creators I respect and <number> of my own. Step 1: study the creators' videos and explain what makes them work, covering hook, pacing and style, quoting examples. Step 2: turn that into a checklist of yes or no questions grouped under hooks, pacing and style. Step 3: review my video against the checklist and return a \"do this\" list and a \"stop doing this\" list, plus the three highest-impact changes and where my style differs from theirs. Keep every answer short, specific and tied to the transcript. Return the three prompts I should paste, in order, each in its own code block, with a one-line note on when to use it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ef9617dad53214ccaa"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ef9617dad53214ccaa",
+  "guideTitle": "Review your own videos with AI"
 }

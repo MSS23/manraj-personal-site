@@ -18,6 +18,30 @@
   "slides": [],
   "cover": null,
   "views": 726,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you the learning-plan prompt: tell an AI what you are curious about, get a one or two week plan, then get quizzed on what you learned at the end of each day.",
+    "At a glance: 15 minutes · Beginner · You need: ChatGPT or Claude, a list of topics you care about",
+    "## The prompts",
+    "### When you want a weekly or 2-week learning plan",
+    "```\nI am curious about these things right now: <topic 1>, <topic 2>, <topic 3>.\nWhat does the learning path look like?\nBuild me a <1 week or 2 week> learning plan. For each day, tell me what to read or watch (documentation, tutorials) and which questions I should ask myself to check I understand it.\n```",
+    "### When you have finished the day's learning",
+    "```\nI have completed today's learning: <what you read or watched>.\nQuiz me on what I learned today, one question at a time. Wait for my answer before the next question, then tell me what I got right and what to review.\n```",
+    "### When a question comes up while you study",
+    "```\nI am studying <topic> and I do not understand <the thing>. Explain it in plain words, then ask me one question to check I got it.\n```",
+    "## Why it works",
+    "The plan removes the daily decision about what to learn next, so you spend your time learning. The quiz at the end of the day makes you recall what you read, which is what helps it stick. Because you give the AI your own interests, the plan stays about things you actually want to know.",
+    "## How to set it up",
+    "1. Open ChatGPT or Claude and create a separate space for learning, so your plans and quizzes stay together.",
+    "1. Write down the things you care about and are curious about right now.",
+    "1. Paste the first prompt with your topics and choose a weekly or 2-week plan.",
+    "1. Follow each day's reading, documentation and tutorials, and ask questions whenever something is unclear.",
+    "1. Tell the AI you have completed the day's learning.",
+    "1. Paste the second prompt and answer the quiz questions.",
+    "1. Review what you missed, then move on to the next day of the plan.",
+    "Watch out: do not ask for the quiz before you have finished the day's learning, because the quiz only works on what you have actually covered.",
+    "## Prompt to build your own",
+    "```\nYou are my study coach. Build me a learning setup I can reuse.\nMy interests right now: <topics>. My level: <beginner, intermediate or advanced>. My time per day: <minutes>. My preferred sources: <documentation, tutorials, videos>.\nFirst, ask me for anything missing. Then create a <1 week or 2 week> learning plan, one entry per day, each with something to read or watch and two questions I should ask myself.\nWhen I tell you I have completed the day's learning, quiz me on it one question at a time. Wait for each answer, tell me what I got right, and list what to review.\nAt the end of the plan, summarise what I learned and suggest what to study next.\nKeep answers short and in plain English.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481cd87a8c619893b13c5",
+  "guideTitle": "Study with a 2-week plan and daily quizzes"
 }

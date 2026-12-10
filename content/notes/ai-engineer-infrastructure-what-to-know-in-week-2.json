@@ -8,9 +8,9 @@
   "pillar": "Career & tech",
   "hook": "As an AI engineer, you need to understand infrastructure.",
   "keyword": "AI engineer infrastructure",
-  "summary": "My first two weeks as an AI engineer: why understanding how your tools, databases and documentation connect matters as much as the agent itself. Enterprise databases (PostgreSQL, separate machines, Azure) are nothing like a personal project.",
+  "summary": "My first two weeks as an AI engineer: why understanding how your tools, databases and documentation connect matters as much as the agent itself. Enterprise databases (PostgreSQL, separate machines, Azure) are nothing like a personal project. Metricool: scheduled Sun 2026-11-08 11:00 IG + TikTok",
   "body": [
-    "My first two weeks as an AI engineer: why understanding how your tools, databases and documentation connect matters as much as the agent itself. Enterprise databases (PostgreSQL, separate machines, Azure) are nothing like a personal project."
+    "My first two weeks as an AI engineer: why understanding how your tools, databases and documentation connect matters as much as the agent itself. Enterprise databases (PostgreSQL, separate machines, Azure) are nothing like a personal project. Metricool: scheduled Sun 2026-11-08 11:00 IG + TikTok"
   ],
   "tags": [],
   "links": {
@@ -20,6 +20,24 @@
   "slides": [],
   "cover": "/notes/ai-engineer-infrastructure-what-to-know-in-week-2/cover.jpg",
   "views": 684,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the infrastructure basics for AI engineering: how your tools, databases and documentation connect, and why that matters as much as the agent itself.",
+    "At a glance: 45 minutes · Intermediate · You need: ChatGPT (Codex) or Claude Code, read access to the database or system you will build on, its documentation",
+    "## The takeaway",
+    "Infrastructure here does not mean the agent. It means the tools you build around it and how they cooperate. You decide where the data goes, which tool handles each job and what code connects them. You also need to understand the system you are connecting to. A personal project is simple. Enterprise systems are not. Data may sit in PostgreSQL, on a separate database machine or in an Azure environment.",
+    "## Why it works",
+    "An agent can only act on what it can reach and understand. If you know where the data lives, how each tool talks to it and what the documentation says, you can tell the agent how to interact with those systems. You can also give it the context it needs to carry out a task. Without that, you are guessing, and the agent guesses with you.",
+    "## Try it this week",
+    "1. List every tool in your project and write one line on the job each one does.",
+    "1. Draw the path your data takes: where it starts, which tool touches it next and where it ends up.",
+    "1. Write down which code connects each pair of tools, so you know what talks to what.",
+    "1. Find the documentation for every system you connect to, and read it before you write any connecting code.",
+    "1. Note where each database actually lives: PostgreSQL, a separate database machine or an Azure environment.",
+    "1. Decide how your agent will interact with each system, and what context it needs to complete a task.",
+    "Watch out: do not assume an enterprise database works like your personal project. Check what you are building on first.",
+    "## Prompt to build your own",
+    "```\nYou are helping me plan the infrastructure for an AI agent before I build it. My project is <describe the task the agent should do>. The systems it must connect to are <list databases and tools, for example PostgreSQL, a separate database machine or an Azure environment>. I have access to <documentation and access you have>.\nAsk me up to five questions about anything unclear. Then return:\n1. A list of every tool with the one job it does.\n2. A step-by-step data flow showing where data starts, which tool handles it next and where it ends.\n3. The code or connection needed between each pair of tools.\n4. For each system, what I must confirm in its documentation before building.\n5. How the agent will interact with each system and what context it needs to complete the task.\nKeep it plain and short. Mark anything you are assuming, and do not invent details about systems I have not described.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481ec83fad9b625184cc0",
+  "guideTitle": "Map your data systems before building an AI agent"
 }

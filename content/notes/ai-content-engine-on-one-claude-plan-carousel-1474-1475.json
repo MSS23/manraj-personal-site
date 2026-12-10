@@ -18,6 +18,31 @@
   "slides": [],
   "cover": null,
   "views": 45,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows you how to run a content engine, the steps that turn an idea into posts, on a single Claude plan instead of paying for a separate tool at every step.",
+    "At a glance: 45 minutes · Intermediate · You need: a Claude plan, Claude Code",
+    "## What you are building",
+    "You are building one engine where Claude does the thinking for every content job. Each job is a written instruction that Claude Code runs on your computer, under your existing Claude plan. You hand it an idea, it works through your steps in order, and you review what comes back.",
+    "## The pieces",
+    "- Claude plan: the single subscription that covers all the AI work in the engine, so you do not add a new bill for each step.",
+    "- Claude Code: the agent that reads your instructions and carries out each content job from your computer.",
+    "- Your instructions: one short written brief per job (for example ideas, scripts and captions), so each run behaves the same way every time.",
+    "- You: the reviewer who approves the output before anything is published.",
+    "## Why it works",
+    "Most content setups get expensive because every step has its own tool and its own subscription. When one plan covers the thinking, the cost stays flat however many jobs you run. Written instructions make each job repeatable, so you improve a brief once and every later run benefits.",
+    "## How to set it up",
+    "1. List the content jobs you repeat each week, such as ideas, scripts and captions.",
+    "1. Choose one job to automate first, the one you repeat most often.",
+    "1. Write that job as a short brief that says the input, the steps and the output you want back.",
+    "1. Install Claude Code and sign in with your Claude plan.",
+    "1. Run the brief in Claude Code on a real idea and read the output closely.",
+    "1. Edit the brief wherever the output missed, then run it again until it is reliable.",
+    "1. Add your next job as its own brief and repeat the cycle.",
+    "1. Review every output yourself before you publish it.",
+    "Watch out: automate one job at a time and check each one by hand first, because an engine built from untested briefs will repeat its mistakes at scale.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a content engine that runs on a single Claude plan using Claude Code.\nMy content: <topic and audience>.\nThe jobs I repeat each week: <for example ideas, scripts, captions>.\nThe tools I have: a Claude plan and Claude Code on <my operating system>.\nBuild the first version of the engine:\n1. Ask me up to five questions about my content and voice, then wait for my answers.\n2. Write one short brief for each job. Each brief states the input I give, the steps to follow and the exact format of the output.\n3. Propose a simple folder layout for the briefs and for the outputs, so every run is saved in one place.\n4. Give me a short checklist to review each output before I publish it.\nConstraints: use only the tools I listed, keep every brief under 150 words, write in plain English, and do not invent steps I did not ask for.\nReturn the questions first. After I answer, return the briefs, the folder layout and the checklist.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dda686ebf10f4aca32",
+  "guideTitle": "Run your content engine on one Claude plan"
 }

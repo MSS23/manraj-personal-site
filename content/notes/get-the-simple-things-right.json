@@ -8,9 +8,9 @@
   "pillar": "Lifestyle",
   "hook": "",
   "keyword": "BASICS",
-  "summary": "Get the simple things right then look to expand after",
+  "summary": "TikTok caption: Get the simple things right then look to expand after  #brown #advice #traveltok #southasian #app",
   "body": [
-    "Get the simple things right then look to expand after",
+    "TikTok caption: Get the simple things right then look to expand after  #brown #advice #traveltok #southasian #app",
     "Transcript (auto, from the TikTok video): This is day 17 of building the greatest and biggest social media app for travel in the world And to be honest with you I wasn't really sure I was gonna talk about today I had a phone call with a friend and he just spoke about you've done all this hard work But there's certain things that you've overlooked in that sense and something so simple like the forgetting password feature not working and Me fixing that and I think that's just a great insight really to talk about When you enjoy building and start doing something for yourself and and developing for something We always go to do the things that we find enjoyable or might be more challenging or something that really We think it's like high-level work. I don't know how else to explain that but Sometimes it's the simple things that needs to be done really well Like the forgetting of a password should be a feature that indefinitely works and it's finding out these things And I'm so grateful. I've got really great people in my life that can help test this application along myself alongside myself I've been testing other parts of it as well to find the frailties But to be able to make this app as great as it is going to be all the things need to work and all the simple things need to Work really well. So when you're thinking about your life in general Strip down what you're thinking about when it comes to all these complex things or all these other Things have to work. Just make sure the fundamentals are fine Mentally you're in a great place Physically you're in a great place and and spiritual as well And I think that's kind of where you can find most of your fulfillment And then you'll be able to target those financial goals those goals when it comes to the things outside like building a healthy relationship That's where you need to be putting your eggs in that basket of those those three things I mentioned earlier"
   ],
   "tags": [],
@@ -21,17 +21,24 @@
   "cover": "/notes/get-the-simple-things-right/cover.jpg",
   "views": 230,
   "guide": [
-    "This is a way to find the simple, boring faults in an app you are building before your users do, using an AI coding assistant and a few real testers. You need an app you are building, an AI coding assistant (ChatGPT / Codex or Claude Code), and one or two people willing to test it.",
-    "1. List the basic things every user needs to work first, such as sign-up, log-in, forgotten password, log-out and delete account.",
-    "1. Ask a friend or two to use the app as a new user and write down every point where something breaks or confuses them.",
-    "1. Test those same flows yourself on a real phone, using a fresh account rather than your developer one.",
-    "1. Paste each problem, with the exact error or what the tester saw, into ChatGPT (Codex) or Claude Code and ask it to find the cause in your code.",
-    "1. Fix one problem at a time and re-run the whole flow, including the email that arrives when someone resets a password.",
-    "1. Turn each fixed flow into a short written checklist, or an automated test, so it is checked before every release.",
-    "1. Only start on bigger or more exciting features once the whole checklist passes.",
-    "Watch out: Building the hard, interesting parts first is tempting, but a broken password reset or sign-up loses users before they see any of it.",
+    "This page gives you a short plan for getting the simple things right first, in what you build and in your own life, before you try to grow.",
+    "At a glance: 45 minutes · Beginner · You need: a notepad, one or two people you trust, ChatGPT or Claude Code",
+    "## The takeaway",
+    "When you build something for yourself, you reach for the work you enjoy or find hard, because it feels like high-level work. Meanwhile a simple feature, such as a forgotten-password link, can sit broken. The simple things need to work every time, and the same goes for your life: look after the fundamentals first, then aim at the bigger goals.",
+    "## Why it works",
+    "Everything advanced sits on top of the basics. If a basic fails, people stop trusting the rest, however good it is. Other people see what you have stopped noticing, so outside testing finds the weak spots faster than working alone.",
+    "## Try it this week",
+    "1. Write down every feature or area your project depends on, including the dull ones.",
+    "1. Mark the basics, the things that must work every single time, such as signing in or resetting a password.",
+    "1. Test each basic yourself from start to finish, as a brand new user would.",
+    "1. Ask people you trust to test the same things, and write down every weak spot they find.",
+    "1. Fix the basics before you build anything new.",
+    "1. Apply the same check to your life: strip it back to your mental, physical and spiritual health, and note which one needs attention.",
+    "1. Once those three are in a good place, set your financial goals and your goals for things like a healthy relationship.",
+    "Watch out: do not skip the basics because they are boring. A weak basic can undo the work you enjoy most.",
     "## Prompt to build your own",
-    "```\nYou are helping me harden the basics of my app before I add new features. My app is <describe the app in one sentence>, built with <your stack, for example Next.js and Supabase, or a mobile framework>. I have access to <your code editor or repository> and can run the app locally.\nDo the following:\n1. Read the codebase and list every basic user flow that exists, such as sign-up, log-in, forgotten password, email verification, log-out and account deletion.\n2. For each flow, say how it works, where the code lives, and what could fail (for example emails not sending, expired links, wrong redirects, or missing error messages).\n3. Write a plain-English manual test checklist for each flow that a non-technical tester can follow on a phone.\n4. Where it makes sense, write automated tests for the flows using <your test tool, or suggest one>.\n5. Point out any flow that looks broken or incomplete, and propose the smallest fix for each.\nConstraints: do not add new features, do not change anything until I approve, and keep explanations short and in plain English. Return the flow list, the checklists, any suggested tests and a ranked list of problems to fix first.\n```"
+    "```\nYou are a careful QA lead and project coach. I am building <describe your project> and I use <tools or stack>. Help me get the basics right before I add anything new.\n1. Ask me up to 5 questions about what my project does and who uses it.\n2. List every basic feature a user would expect to work every time, such as sign in, password reset and saving data.\n3. For each one, write a short step-by-step test I can run myself as a new user, with the result I should see.\n4. Write a short brief I can send to <names of 1 or 2 testers> so they can run the same tests and report what breaks.\n5. Rank the failures by how much they would hurt a new user, and tell me what to fix first.\nKeep the language plain. Return the answer as a numbered checklist I can work through in one sitting.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811eb253f3dac4e2859a"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4811eb253f3dac4e2859a",
+  "guideTitle": "Get the basics right before you expand"
 }

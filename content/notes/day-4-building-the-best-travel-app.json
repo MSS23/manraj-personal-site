@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "TRAVEL APP",
-  "summary": "Building the best travel app in the world - Day 4",
+  "summary": "TikTok caption: Building the best travel app in the world - Day 4 #travelapp #app #brown #desi #traveltok",
   "body": [
-    "Building the best travel app in the world - Day 4",
+    "TikTok caption: Building the best travel app in the world - Day 4 #travelapp #app #brown #desi #traveltok",
     "Transcript (auto, from the TikTok video): It's day number four. It's been a little bit tough if I'm honest with you We're trying to make the best globe social media apps basically a place Where people can connect talk about or share the albums of places that they've been to see the travel Compatibility between all your friends and family. That's a great feature as well A lot of people have been loving the scanning of falsehoods, but it's been a little bit tough at the moment I've got people to sign up. I've got the buy-in. I'm just looking to promote it more and more and this is kind of part of my journey in terms of building out applications and pushing them online and and seeing where they go What happens to them and I want to share the honest truth about how these things are going Some of it is I pay a decent amount money to actually get these things live and get them up and running And I'm willing to offset those kind of costs because this is something important to me and I know there's gonna be pro features in the future, but this is the star of the journey and It's not a sprint. It's a marathon and I can't wait to let everyone else to see how it all ends up"
   ],
   "tags": [],
@@ -21,17 +21,23 @@
   "cover": "/notes/day-4-building-the-best-travel-app/cover.jpg",
   "views": 268,
   "guide": [
-    "This is a social travel app: users share albums of places they've been and see travel compatibility with friends and family. It's built with an AI coding assistant and put live with a hosted back end. You need a ChatGPT (Codex) or Claude Code account, a Supabase project, a Vercel account and a domain.",
-    "1. Write one paragraph on what the app does and the two or three features that make it different, such as shared place albums and a compatibility score between friends.",
-    "1. Ask Claude Code or ChatGPT (Codex) to build a first version of the app from that paragraph, with sign-up and login.",
-    "1. Create a Supabase project for user accounts, albums and places, and ask the assistant to connect the app to it.",
-    "1. Deploy the app to Vercel and attach your domain so people can sign up from a real link.",
-    "1. Work through the app with a few real people, fix what breaks, and ask the assistant to add the next feature on your list.",
-    "1. Share the link and film your progress each day, including the costs and what isn't working yet.",
-    "1. Track what you pay each month for hosting, the domain and AI tools, so you know what the app costs before you add paid features.",
-    "Watch out: sign-ups and promotion are slower than building, so plan time for getting the app in front of people and keep an eye on the running costs.",
+    "This page gives you the plan behind building a travel app in public: what to build, what early users respond to, and the honest lessons from the first days.",
+    "At a glance: 30 minutes · Beginner · You need: ChatGPT (Codex) or Claude Code",
+    "## The takeaway",
+    "The app is a social place where people share albums of the places they have been, and see how well their travel tastes match with friends and family. The building is only part of the work. The harder part is getting people to sign up, promoting the app again and again, and paying to keep it live. Treat it as a marathon, because early progress is slow.",
+    "## Why it works",
+    "A small, clear idea is easier to build, explain and promote than a big one. Early sign-ups show whether anyone wants it before you spend more. Sharing the real costs and the slow days keeps you going and brings other people along.",
+    "## Try it this week",
+    "1. Write the idea in one sentence: a place where people share albums of the places they have visited.",
+    "1. List the features that make it social: trip albums, travel compatibility between friends and family, and the scanning feature early users have liked.",
+    "1. Ask people for sign-ups and buy-in before you add more features.",
+    "1. Put the app online and work out what going live costs you each month.",
+    "1. Promote it a little every day, and note which posts bring in sign-ups.",
+    "1. Keep a list of pro features for later, so the first version stays simple.",
+    "Watch out: do not hide the slow days or the costs, and do not expect a fast result, because building and promoting an app is a marathon.",
     "## Prompt to build your own",
-    "```\nYou are my senior full-stack developer. Build the first version of a social travel app called <app name> where people sign up, create albums of places they have visited, and see a travel compatibility score with friends and family based on shared places. I use <ChatGPT Codex or Claude Code>. I have a Supabase account, a Vercel account and the domain <my domain>.\nPlease do the following:\n1. Propose a simple stack (web app, Supabase for auth and data) and list the tables you need for users, albums, places and friendships.\n2. Build sign-up, login, an album page where I can add places and photos, a friends list, and a compatibility page that compares two people's places.\n3. Show me how to connect the app to Supabase, keep keys in environment variables, and deploy to Vercel with my domain.\n4. Add basic checks so one user cannot see or edit another user's private albums.\nKeep it as small as possible and build one feature at a time, stopping for me to test after each. Return the file structure, the code, the exact setup steps, and a list of monthly costs I should expect for hosting, database and domain.\n```"
+    "```\nYou are a product coach and developer. Help me plan and build a simple social travel app where people share albums of places they have visited and see travel compatibility with friends and family.\nI have access to <ChatGPT/Codex or Claude Code> and I am <beginner/intermediate>. My budget to go live is <monthly budget>. My first users are <who you will invite first>.\nDo the following:\n1. Write a one-sentence description of the app and its main user.\n2. List the smallest set of features for a first version, with the album feature first.\n3. Describe a simple sign-up flow and how I will collect early buy-in.\n4. Estimate the monthly costs of putting the app online and name where I can reduce them.\n5. Give me a seven-day plan for promoting it, with one small action per day.\n6. List three pro features to hold back until later.\nKeep the language plain and the steps short. Return the plan as numbered lists I can follow this week.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817fab68c03394eef8e4"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4817fab68c03394eef8e4",
+  "guideTitle": "Plan and launch your first travel app"
 }

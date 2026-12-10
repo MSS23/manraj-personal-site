@@ -1,6 +1,6 @@
 {
   "slug": "ai-caught-my-taxi-going-to-the-wrong-airport-connect",
-  "title": "AI caught my taxi going to the wrong airport",
+  "title": "AI caught my taxi going to the wrong airport (CONNECT)",
   "kind": "reel",
   "date": "2026-10-14",
   "series": "Travel with AI",
@@ -8,8 +8,10 @@
   "pillar": "AI & automation",
   "hook": "AI caught my taxi going to the wrong airport.",
   "keyword": "AIRPORT",
-  "summary": "",
-  "body": [],
+  "summary": "Found in Metricool, was not in the calendar. Second TikTok carousel version of the wrong-airport story, posted 14 Oct 19:03. No Instagram twin found.",
+  "body": [
+    "Found in Metricool, was not in the calendar. Second TikTok carousel version of the wrong-airport story, posted 14 Oct 19:03. No Instagram twin found."
+  ],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7696601122219379990"
@@ -18,16 +20,21 @@
   "cover": null,
   "views": 283,
   "guide": [
-    "This is a quick cross-check: you give an AI assistant your taxi booking and your flight details, and it flags anything that doesn't match, such as the wrong airport. You need ChatGPT or Claude, your taxi confirmation and your flight confirmation.",
-    "1. Open your taxi confirmation (email, app screen or text) and copy the pickup, drop-off, date and time.",
-    "1. Open your flight or train confirmation and copy the departure airport, terminal, date and time.",
-    "1. Paste both into ChatGPT or Claude and ask it to compare them line by line.",
-    "1. Ask it to list every mismatch (airport, terminal, date, time) and to say \"unclear\" where the text doesn't tell it, rather than guess.",
-    "1. Check any mismatch against the official booking with the taxi firm or airline, and correct it with them directly.",
-    "1. Repeat the check whenever a booking changes, and before any trip where a mistake would be costly.",
-    "Watch out: the assistant only knows what you paste in, and it can misread similar airport names, so treat its answer as a prompt to check the original booking, not as proof.",
+    "This page shows you how to get an AI assistant to check your travel details, so a taxi booked to the wrong airport gets caught before you leave.",
+    "At a glance: 20 minutes · Beginner · You need: ChatGPT or Claude, your booking confirmations",
+    "## The takeaway",
+    "A taxi was booked for the wrong airport, and an AI assistant caught it. The mistake was small, easy to miss and expensive if it had gone unnoticed. People are good at reading one booking at a time. They are poor at comparing several bookings against each other. An AI assistant does that comparison without getting tired.",
+    "## Why it works",
+    "Travel mistakes usually sit between two bookings, not inside one. The flight says one airport and the taxi says another, and each looks fine on its own. When you give an assistant every booking at once and ask it to compare, it can check them against each other and point out any mismatch.",
+    "## Try it this week",
+    "1. Collect the confirmations for your next trip: flights, taxis, trains and hotels.",
+    "1. Paste the key details of each into ChatGPT or Claude, with names and payment details removed.",
+    "1. Ask the assistant to compare the airports, terminals, dates and times across all of them, and list every mismatch.",
+    "1. Fix anything it flags with the provider, then ask again to confirm the details now agree.",
+    "Watch out: the assistant only checks what you give it, so confirm any flagged mismatch on the original booking before you change anything.",
     "## Prompt to build your own",
-    "```\nYou are helping me check a journey booking for mistakes before I travel. I will paste two things: my taxi or transfer confirmation and my <flight, train or ferry> confirmation.\nCompare them and return a table with these rows: pickup location, drop-off location (including the exact airport or station name and terminal), date, time, and passenger name. For each row, show what each document says and mark it as Match, Mismatch or Unclear.\nRules: use only the text I give you. If something is missing or ambiguous, mark it Unclear and say what I should look up. Do not guess, and do not assume two similarly named airports or stations are the same place. Pay particular attention to cities with more than one airport.\nAfter the table, give a short list of the mismatches in order of urgency, and a one-line message I could send to <taxi company or airline> to correct each one. Keep the language plain and British English.\nHere are my documents:\nTaxi: <paste taxi confirmation>\nTravel: <paste flight or train confirmation>\n```"
+    "```\nYou are my travel checker. I will paste the details of my bookings for one trip: <flights, taxis, trains, hotels>. Remove or ignore any personal or payment details.\nCompare every booking against the others and check:\n1. The airport or station named in each booking matches the flight or train it connects to.\n2. The dates and times leave enough room between bookings.\n3. The pickup and drop-off locations match the places I am travelling to and from.\nReturn a short table with one row per booking: <booking>, <what it says>, <matches the others: yes or no>. Then list every mismatch in plain English, most serious first, with the exact detail that disagrees. End with one question for me to confirm if anything is unclear. Do not guess missing details. Tell me what is missing instead.\nHere are my bookings: <paste bookings here>\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f7b674dfdd69e94085"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f7b674dfdd69e94085",
+  "guideTitle": "Catch a wrong airport booking before you travel"
 }

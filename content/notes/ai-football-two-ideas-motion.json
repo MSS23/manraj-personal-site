@@ -8,9 +8,9 @@
   "pillar": "Career & tech",
   "hook": "Stop learning AI with a to-do app.",
   "keyword": "AI and football",
-  "summary": "AI and football: stop learning AI with a to-do app.\nFor my dissertation I built a machine learning model that predicts a player's price from his stats. Think Mbappé or Neymar. Idea two: predict the other team's formation. Start with the Premier League, because lower league data is hard to find.\nThe method works for any hobby: pick what you care about, find the call people argue about, then ask where AI can speed it up.\nI'm Manraj Sidhu, AI developer, and this is how I point AI at what I love.\nSave this before your next AI course. Which \"learn AI\" advice would you call out? Tell me below.\nFollow @manrajtalks",
+  "summary": "AI and football: stop learning AI with a to-do app.\nFor my dissertation I built a machine learning model that predicts a player's price from his stats. Think Mbappé or Neymar. Idea two: predict the other team's formation. Start with the Premier League, because lower league data is hard to find.\nThe method works for any hobby: pick what you care about, find the call people argue about, then ask where AI can speed it up.\nI'm Manraj Sidhu, AI developer, and this is how I point AI at what I love.\nSave this before your next AI course. Which \"learn AI\" advice would you call out? Tell me below.\nComment FOOTBALL and I'll send you the idea list. Follow @manrajtalks",
   "body": [
-    "AI and football: stop learning AI with a to-do app.\nFor my dissertation I built a machine learning model that predicts a player's price from his stats. Think Mbappé or Neymar. Idea two: predict the other team's formation. Start with the Premier League, because lower league data is hard to find.\nThe method works for any hobby: pick what you care about, find the call people argue about, then ask where AI can speed it up.\nI'm Manraj Sidhu, AI developer, and this is how I point AI at what I love.\nSave this before your next AI course. Which \"learn AI\" advice would you call out? Tell me below.\nFollow @manrajtalks"
+    "AI and football: stop learning AI with a to-do app.\nFor my dissertation I built a machine learning model that predicts a player's price from his stats. Think Mbappé or Neymar. Idea two: predict the other team's formation. Start with the Premier League, because lower league data is hard to find.\nThe method works for any hobby: pick what you care about, find the call people argue about, then ask where AI can speed it up.\nI'm Manraj Sidhu, AI developer, and this is how I point AI at what I love.\nSave this before your next AI course. Which \"learn AI\" advice would you call out? Tell me below.\nComment FOOTBALL and I'll send you the idea list. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -27,18 +27,25 @@
   "cover": "/notes/ai-football-two-ideas-motion/cover.jpg",
   "views": 273,
   "guide": [
-    "This guide shows how to point machine learning at football. You need a laptop, a free ChatGPT or Claude account (or Codex or Claude Code), and a football dataset you can download.",
-    "1. Pick one of the two projects: predict a player's market value, or predict the formation the other team will play.",
-    "1. Find a public Premier League dataset, such as a downloadable CSV of player stats and market values or of match lineups, and save it in a Google Drive folder.",
-    "1. Ask ChatGPT (Codex) or Claude Code to open the file and describe the columns, the missing values and what each row represents.",
-    "1. Decide what you are predicting (the market value, or the formation) and which columns the model may use as inputs.",
-    "1. Ask the assistant to split the data into training and test sets, then train a simple model in Python with scikit-learn.",
-    "1. Compare the model's predictions with the real values on the test set and ask the assistant to explain which inputs mattered most.",
-    "1. Improve one thing at a time, such as adding a new input or trying a different model, and re-run the same comparison.",
-    "1. Put the results in a chart and a short write-up so someone else can follow what you did.",
-    "Watch out: Premier League data is far easier to find than lower-league data, so start there, and never judge the model on the same rows it trained on.",
+    "Two football projects you can build with AI: predict a player's market price with machine learning, or predict the other team's formation, both starting from Premier League data.",
+    "At a glance: 1 hour · Intermediate · You need: ChatGPT or Claude Code, Premier League data",
+    "## The ideas",
+    "- Predict player market prices: a machine learning model takes certain variables about a player and estimates the market value, for example a top forward such as Mbappe or Neymar. It helps anyone curious about how transfer fees are formed. Start by choosing the variables you think drive price, then collect them for a set of players whose market values are already known.",
+    "- Predict the other team's formation: a model estimates how the opposition will line up before kickoff. It is practical for analysts, coaches and fans who want to prepare for a match. Start by collecting past line-ups for one team, then see whether the shape repeats against certain opponents.",
+    "## Why it works",
+    "You are not learning AI in the abstract. You are pointing it at a subject you already understand, so you know which variables matter and can tell when a result looks wrong. Predictive analytics fits football well because every match and every transfer leaves a record. The same idea transfers to any field: find what is pivotal there, then ask whether AI can speed up a process, improve it or do something new.",
+    "## How to set it up",
+    "1. Pick one idea, player prices or formations, and write the question as a single sentence.",
+    "1. Choose Premier League data as your source, because it is the easiest place to start.",
+    "1. List the variables you believe affect the answer, then collect them for each player or match.",
+    "1. Ask ChatGPT or Claude Code to build a machine learning model that predicts your target from those variables.",
+    "1. Test the model on examples it has not seen, such as a player or match you set aside.",
+    "1. Read the errors and decide which variable to add, remove or fix.",
+    "1. Share the result with someone who follows football and ask where it looks wrong.",
+    "Watch out: data for lower leagues is hard to get hold of, so start with the Premier League and widen the scope only once the first model works.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a small machine learning project that combines AI and football. I am a beginner and I use <ChatGPT/Codex or Claude Code>.\nProject: <predict a player's market value / predict the opposition's formation>, using Premier League data.\nMy data: <describe your CSV file or paste the column names>. If I have not got data yet, tell me which public Premier League datasets suit this project and what to download.\nPlease do the following:\n1. Inspect the data and list the columns, missing values and anything that looks wrong.\n2. Ask me which column is the target and which columns are allowed as inputs.\n3. Split the data into training and test sets.\n4. Train a simple baseline model in Python with scikit-learn, then one stronger model.\n5. Measure both on the test set only, and explain the results in plain English.\n6. Show which inputs mattered most, and draw one clear chart.\nKeep the code short, comment each step, and tell me exactly how to run it on <Windows/Mac>. Do not invent data. If something is unclear, ask me before continuing.\n```"
+    "```\nYou are helping me build a small football prediction project using machine learning. I have access to <ChatGPT or Claude Code> and I am starting with Premier League data from <data source>.\nMy project is: <predict a player's market price OR predict the other team's formation>.\nDo the following:\n1. Ask me which variables I think matter, and suggest any I have missed.\n2. Explain how to collect and clean that data for <players or matches>.\n3. Write the code for a simple machine learning model that predicts <target>.\n4. Set aside some examples the model has not seen and show me how well it performs on them.\n5. List the three biggest errors and explain what may have caused each one.\nConstraints: keep it beginner friendly, use plain English, explain each step in one or two sentences, and do not use data from leagues other than <league>.\nReturn: the step-by-step plan, the full code, and a short list of what to improve next.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c4818dcfbf6cb47931"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ceab69c64e79d7cdd5",
+  "guideTitle": "Turn football data into two AI projects"
 }

@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "My content engine runs on one Claude plan.",
   "keyword": "CONTENT ENGINE",
-  "summary": "Carousels, video edits, ideas and competitor research all run through one Claude plan, driven by a Hermes bot on Telegram.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
@@ -18,6 +18,31 @@
   "slides": [],
   "cover": "/notes/my-content-engine-runs-on-one-claude-plan-motion/cover.jpg",
   "views": 773,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page shows you how to set up a content engine: a Telegram bot that uses your Claude plan to edit videos, build carousels, break down other creators' videos and turn that into ideas for your next posts.",
+    "At a glance: 1 hour · Intermediate · You need: Claude Max plan, Hermes agent, Telegram, Instagram",
+    "## What you are building",
+    "You message a bot on Telegram, and the Hermes agent behind it does the work using your Claude subscription. Whatever you send it (a video to edit, a creator's Instagram video to study) goes in, and the result comes back in the same chat.",
+    "## The pieces",
+    "- Claude Max plan: the subscription that powers the work, so you run everything from one plan.",
+    "- Hermes agent: the agent that takes your requests and uses your Claude plan to carry them out.",
+    "- Telegram: the chat where you message the bot from your phone.",
+    "- Instagram: the source of the creator videos you send in to be broken down.",
+    "- Data scraping and competitor research: extra inputs that feed the same system, so your ideas draw on real data.",
+    "## Why it works",
+    "Everything goes through one bot and one plan, so editing, carousels, research and ideas share the same context. A breakdown of a creator's style becomes the input for your next ideas instead of a note you forget. Messaging a chat also means you can run the whole engine from your phone.",
+    "## How to set it up",
+    "1. Subscribe to the Claude Max plan, because this setup runs on your own Claude subscription.",
+    "1. Install the Hermes agent and connect it to your Claude plan so it uses that subscription for its work.",
+    "1. Create a bot in Telegram and connect it to Hermes so you can message it directly.",
+    "1. Ask the bot to edit one of your videos and to build a carousel, to check both jobs work.",
+    "1. Send it a creator's Instagram video and ask for their style, what they do and what they are trying to say.",
+    "1. Ask it to turn that breakdown into ideas for your next posts.",
+    "1. Add data scraping and competitor research so their results feed the same system.",
+    "Watch out: feed scraping and competitor research into the same system as your ideas, not into separate tools, or your ideas will not use what you learned.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build a content engine that I control from Telegram.\nGoal: a Telegram bot connected to the Hermes agent, which uses my Claude Max plan to do the work.\nWhat the bot must do:\n1. Edit videos I send it, following my instructions.\n2. Build carousels from a topic I give it.\n3. Take a creator's Instagram video and break down their style, what they do and what they are trying to say.\n4. Turn that breakdown into ideas for my next posts.\n5. Accept scraped data and competitor research, and feed it into the same system so ideas use it.\nMy setup: Claude Max plan, Hermes agent, Telegram, Instagram. My niche is <your niche> and my audience is <your audience>.\nConstraints: keep everything in one system with one place to ask for things. Do not add tools I have not listed.\nReturn: a step-by-step setup plan, the bot's instructions for each job above, and a short test I can run for each one.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c8a62edbcb1546c78b",
+  "guideTitle": "Run a content engine from one Claude plan"
 }

@@ -11,7 +11,8 @@
   "summary": "AI video editing by text: I reply to my reel on Telegram and my AI agent re-edits it while I'm out.",
   "body": [
     "AI video editing by text: I reply to my reel on Telegram and my AI agent re-edits it while I'm out.",
-    "Here's how it works:\n1. Hermes sends me a preview of the edit on Telegram (version 3)\n2. I reply with what I want changed\n3. Hermes spins up Claude Code on my computer at home and makes the edits\n4. Version 4 lands on Telegram and in my Google Drive \"edit for CapCut\" folder\n5. I do a final voice clean-up in CapCut and post"
+    "Here's how it works:\n1. Hermes sends me a preview of the edit on Telegram (version 3)\n2. I reply with what I want changed\n3. Hermes spins up Claude Code on my computer at home and makes the edits\n4. Version 4 lands on Telegram and in my Google Drive \"edit for CapCut\" folder\n5. I do a final voice clean-up in CapCut and post",
+    "Comment VIDEO EDIT and I'll send you how it's set up."
   ],
   "tags": [],
   "links": {
@@ -22,17 +23,30 @@
   "cover": "/notes/i-edit-my-reels-by-texting-my-ai-agent/cover.jpg",
   "views": 847,
   "guide": [
-    "Edit your videos by replying to a preview in Telegram, with an AI agent running a coding assistant on a computer at home to make the changes. You need a Telegram bot, an always-on computer with Claude Code and ffmpeg installed, an agent framework that can call Claude Code, and Google Drive.",
-    "1. Create a Telegram bot with BotFather and connect it to an open-source agent framework running on your home computer.",
-    "1. Install Claude Code and ffmpeg on that computer, and give the agent permission to start Claude Code in a folder that holds your video project.",
-    "1. Have the agent send each draft to you in Telegram as a numbered version, such as version 3.",
-    "1. Reply to that video in Telegram with what you want changed, for example \"cut the pause after the hook\".",
-    "1. Make the agent pass your reply and the current version to Claude Code, which edits the video with ffmpeg and saves it as the next version.",
-    "1. Have the agent send the new version back to you in Telegram and upload it to a Google Drive folder you have set aside for finishing in CapCut.",
-    "1. Open that file in CapCut, clean up or enhance the voice, and post.",
-    "Watch out: Only let the bot answer your own Telegram account, and keep Claude Code limited to the video project folder, so nobody else can send commands to your computer.",
+    "This page shows you how to set up an AI agent that re-edits your video when you reply to its preview on Telegram, so you can request changes while you are away from your computer.",
+    "At a glance: 60 minutes · Advanced · You need: Hermes agent, Claude Code, Telegram, Google Drive, CapCut",
+    "## What you are building",
+    "You reply to a video preview in Telegram. Your agent reads the reply, starts Claude Code on your computer at home, and applies the edit. The new version comes back to Telegram and is saved to a Google Drive folder, where you finish it in CapCut.",
+    "## The pieces",
+    "- Telegram: your remote control. It receives each preview and carries your replies back to the agent.",
+    "- Hermes agent: the go-between. It sends the previews, reads your replies, and tells Claude Code what to change.",
+    "- Claude Code: the editor. It runs on your computer at home and makes the changes you asked for.",
+    "- Google Drive: the hand-off. Each new version is saved to a folder meant for videos you will finish by hand.",
+    "- CapCut: the final polish. You use it for the voice work that you want to control yourself.",
+    "## Why it works",
+    "You never have to be at your desk to give feedback. You react to the video where you already watch it, and the agent turns that reaction into edits. The Drive folder keeps the finish in your hands, because you decide which videos get extra work and which are ready to post.",
+    "## How to set it up",
+    "1. Install Claude Code on the computer that holds your video files and confirm it can open and change them.",
+    "1. Set up Hermes agent on the same computer and connect it to a Telegram bot you create.",
+    "1. Make the agent send you a preview of each edit on Telegram, labelled with its version number.",
+    "1. Make the agent treat any reply to a preview as an edit request and pass your text to Claude Code, which starts on your computer to apply it.",
+    "1. Have the agent send the new version back to the same Telegram chat with the next version number.",
+    "1. Connect Google Drive and create a folder for videos you will finish in CapCut, then have the agent save every new version there.",
+    "1. Open the video in CapCut and do your own voice clean-up, such as isolating the voice or improving its quality, before you post.",
+    "Watch out: audio quality can come out less crisp and clean than you want, so keep the voice clean-up as your own final step in CapCut instead of leaving it to the agent.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a Telegram-controlled video editing assistant. I have an always-on computer at home running <Windows, Mac or Linux> with Claude Code, ffmpeg and <agent framework> installed, plus a Telegram bot token from BotFather and access to Google Drive.\nBuild an agent that does the following:\n1. Sends me each draft video in Telegram, labelled with a version number.\n2. When I reply to a video with an edit request, takes my reply text and the version I replied to.\n3. Starts Claude Code in my project folder <project folder>, passes it those details, and lets it edit the video with ffmpeg and save the result as the next version number.\n4. Sends the new version back to me in Telegram.\n5. Uploads the new version to a Google Drive folder called <Drive folder name>.\nConstraints: the bot must only respond to my Telegram user ID <my Telegram user ID>. Claude Code must only read and write inside <project folder>. Never overwrite an earlier version. Keep tokens and keys in environment variables, not in code.\nReturn the full code, a step-by-step setup guide, and a short test plan I can run with one sample video.\n```"
+    "```\nYou are helping me build a \"edit my videos by text\" workflow. I have Claude Code installed on my home computer, an agent framework called Hermes agent, a Telegram account and Google Drive.\nBuild this flow:\n1. The agent sends me a preview of the current edit on Telegram, labelled with a version number such as version <N>.\n2. When I reply to that preview with a text request, the agent passes my words to Claude Code, which runs on my home computer and edits <video file or project folder>.\n3. The agent sends the new video back on Telegram as version <N+1>.\n4. The agent also saves each new version to a Google Drive folder called <folder name> so I can finish it in CapCut.\nConstraints: only accept messages from my own Telegram account, keep the original file untouched, and never overwrite an earlier version. If an edit fails, send me the error in plain English instead of failing silently.\nReturn: a step by step setup plan, the configuration for each tool, the exact instructions Claude Code should receive for each edit request, and a short test I can run to check each stage works.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4818bb154e448b357beab"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4818bb154e448b357beab",
+  "guideTitle": "Edit your videos by texting an AI agent"
 }

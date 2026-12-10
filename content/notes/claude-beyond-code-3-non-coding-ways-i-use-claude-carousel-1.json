@@ -1,6 +1,6 @@
 {
   "slug": "claude-beyond-code-3-non-coding-ways-i-use-claude-carousel-1",
-  "title": "Claude beyond code: 3 non-coding ways I use Claude",
+  "title": "Claude beyond code · 3 non-coding ways I use Claude (carousel 1167)",
   "kind": "reel",
   "date": "2026-10-12",
   "series": null,
@@ -8,10 +8,8 @@
   "pillar": "Claude & skills",
   "hook": "",
   "keyword": "CLAUDE",
-  "summary": "3 ways I use Claude that aren't coding.",
-  "body": [
-    "3 ways I use Claude that aren't coding."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/DeZMIHojQ-i/",
@@ -21,17 +19,26 @@
   "cover": "/notes/claude-beyond-code-3-non-coding-ways-i-use-claude-carousel-1/cover.jpg",
   "views": 766,
   "guide": [
-    "This shows three everyday, non-coding jobs you can give Claude, such as writing, planning and sorting information. You need a Claude account (claude.ai) and a few real tasks of your own.",
-    "1. Pick three jobs from your week that involve words or information rather than code, such as replying to emails, planning a project or summarising a long document.",
-    "1. Open Claude at claude.ai and start a new Project for each job so it keeps its own instructions and files.",
-    "1. Add context to each Project: upload a few examples of your own work and write a short note on tone and audience.",
-    "1. Paste in the real task and ask Claude for a first draft or plan.",
-    "1. Reply with specific corrections (\"shorter\", \"less formal\", \"add the deadline\") rather than starting again.",
-    "1. Save the version you like as a reusable instruction in the Project so the next run starts from it.",
-    "1. Check the result against the source before you send or publish it.",
-    "Watch out: Claude can sound confident when it is wrong, so read every figure, name and date yourself before using the output.",
+    "Three practical ways to use Claude that have nothing to do with writing code, each with a first step you can take today.",
+    "At a glance: 20 minutes · Beginner · You need: Claude",
+    "## The ideas",
+    "- Turn rough notes into a clear draft: helps anyone who writes emails, posts or reports. Paste your messy notes into Claude and ask for a first draft in your own tone.",
+    "- Make sense of long material: helps anyone facing a long document, thread or article. Paste it in and ask for a short summary, the key decisions and any open questions.",
+    "- Plan the week: helps anyone with too many tasks and no order. List everything you need to do, then ask Claude to group it, rank it and fit it into your available time.",
+    "## Why it works",
+    "Claude is good at reshaping text. Drafting, summarising and planning all start with words you already have and end with a clearer version of them. Give it your real material and a clear instruction, and you get something to edit, not something to start from scratch.",
+    "## How to set it up",
+    "1. Open Claude and start a new conversation for each task, so earlier material does not leak into the next one.",
+    "1. Pick one of the three ideas that matches work you have today.",
+    "1. Paste your raw material in full: the notes, the document or the task list.",
+    "1. Tell Claude who the result is for and how long it should be.",
+    "1. Ask for a first version, then reply with specific changes such as \"shorter\" or \"more direct\".",
+    "1. Read the result against your original material and fix anything that has drifted from it.",
+    "1. Save the instruction that worked so you can reuse it next time.",
+    "Watch out: Claude can get details wrong or leave them out, so check names, numbers and dates against your source before you send or act on anything.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up Claude for non-coding work. My role is <your role>. I want to use Claude for three jobs: <job 1>, <job 2> and <job 3>. I have access to <Claude plan, for example the free tier or Pro> and I can upload <file types I have, for example Word documents, PDFs or notes>.\nFor each job, do the following:\n1. Write a short set of Project instructions I can paste into Claude, covering tone, audience, length and anything it must never do.\n2. List which example files or notes I should upload so Claude learns my style.\n3. Give me one starter prompt I can use on a real task straight away.\n4. Give me a short checklist for reviewing the output before I use it.\nKeep everything in plain English, with no jargon. Use British spelling. Do not invent facts about my business; if you need information, ask me first. Return the three jobs as separate sections, each with the four items above in order.\n```"
+    "```\nYou are my writing and planning assistant. I use Claude for everyday work that is not coding, and I want a reusable set of instructions for three jobs: turning rough notes into a clear draft, summarising long material, and planning my week.\nMy context: I am a <your role> and my main audience is <who you write for>. My tone is <for example, plain and friendly>.\nFor each job, write a short instruction I can paste above my material. Each one should say what to do, the length to aim for, and what to do when information is missing (ask me, do not guess).\nConstraints: use plain English, keep each instruction under 60 words, and never invent facts, names or numbers that are not in my material.\nReturn the three instructions as a numbered list, then one example of each job using the placeholder <paste your material here>.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810399e3e3e2939e6103"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810399e3e3e2939e6103",
+  "guideTitle": "Use Claude for work that is not coding"
 }

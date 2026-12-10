@@ -8,7 +8,7 @@
   "pillar": "Building in public",
   "hook": "Stop reading page views.",
   "keyword": "POSTHOG",
-  "summary": "Page views don't show you where people get stuck. PostHog session replay lets you watch real visitors use your site.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
@@ -19,17 +19,27 @@
   "cover": "/notes/posthog-session-replay-carousel/cover.jpg",
   "views": 707,
   "guide": [
-    "Watch real visitors use your site with session replay, so you can see where they get stuck instead of guessing from page-view counts. You need a live website, a free PostHog account, and ChatGPT (Codex) or Claude Code to add the snippet.",
-    "1. Create a free account at PostHog and make a project for your site.",
-    "1. Copy the project's snippet or API key from PostHog's setup page.",
-    "1. Ask ChatGPT (Codex) or Claude Code to add the PostHog JavaScript snippet to your site's shared layout, so it loads on every page.",
-    "1. Switch on session recordings in PostHog's project settings.",
-    "1. Deploy the change, for example on Vercel, then browse your own site once to confirm a recording appears.",
-    "1. Open Session replay in PostHog and watch a few recordings of real visitors, noting where they hesitate, click repeatedly or leave.",
-    "1. Fix the one place people get stuck, then watch new recordings to check it worked.",
-    "Watch out: Session replay records what visitors type, so mask password, payment and personal fields using PostHog's privacy settings before you publish.",
+    "This page shows you how to set up PostHog session replay, so you watch what visitors actually do on your site instead of reading page view counts.",
+    "At a glance: 30 minutes · Beginner · You need: PostHog, a website or web app, ChatGPT (Codex) or Claude Code",
+    "## What you are building",
+    "Your site sends a recording of each visit to PostHog. You open PostHog, play the recordings back and see where people click, hesitate or leave.",
+    "## The pieces",
+    "- PostHog: collects the visits and plays each one back as a recording.",
+    "- Your website or web app: the thing being recorded. It loads the PostHog snippet.",
+    "- ChatGPT (Codex) or Claude Code: adds the snippet to your code if you would rather not do it by hand.",
+    "## Why it works",
+    "A page view count tells you that someone arrived. It cannot tell you what happened next. A recording shows the confusing button, the form people abandon and the page they leave. Each one is a specific thing you can fix, which a total never gives you.",
+    "## How to set it up",
+    "1. Create a free project in PostHog and copy the project key it gives you.",
+    "1. Add the PostHog snippet or the posthog-js package to your site, using that key.",
+    "1. Turn on session replay in your PostHog project settings.",
+    "1. Open your site, click around for a minute and check the recording appears in PostHog.",
+    "1. Watch a handful of real recordings and note where visitors stall, misclick or leave.",
+    "1. Fix the one problem you saw most often, then watch new recordings to confirm it is gone.",
+    "Watch out: recordings can capture what people type, so mask password, payment and personal fields before you switch replay on for real visitors.",
     "## Prompt to build your own",
-    "```\nYou are helping me add PostHog session replay to my website. My site is <describe site, e.g. a Next.js app> and I deploy it with <hosting, e.g. Vercel>. I have a PostHog account and my project API key is <PROJECT_API_KEY>, stored as an environment variable rather than written into the code.\nPlease:\n1. Install and initialise the PostHog JavaScript library in the shared layout so it runs on every page.\n2. Enable session recording.\n3. Mask all input fields by default, and block recording on these pages or elements: <list pages or fields with personal or payment data>.\n4. Keep the API key in an environment variable and show me where to set it in <hosting>.\nReturn the exact code changes file by file, the settings I need to switch on in the PostHog dashboard, and a short checklist to confirm that a recording appears after I deploy. Do not add any tracking beyond page views and session recording.\n```"
+    "```\nYou are helping me add PostHog session replay to my website.\nMy stack: <framework, for example Next.js, React or plain HTML>.\nMy PostHog project key: <POSTHOG_PROJECT_KEY>, kept in an environment variable, never hard-coded.\nDo the following:\n1. Install posthog-js, or add the PostHog snippet if my site has no build step.\n2. Initialise PostHog once, as early as possible in the app, using the key from the environment variable.\n3. Enable session recording.\n4. Mask all input fields by default. Also mask these elements: <selectors for sensitive content, for example the payment form>.\n5. Do not record visits from <my own IP address or the development environment>.\nConstraints: change as few files as possible and add no other libraries.\nReturn: the exact code changes per file, where to set the environment variable, and a short checklist to confirm a recording shows up in PostHog.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48133a453cb1b7d833bd0"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48133a453cb1b7d833bd0",
+  "guideTitle": "Watch real visitors use your site"
 }

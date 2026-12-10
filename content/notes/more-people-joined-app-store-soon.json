@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "ASTORIA",
-  "summary": "More people have joined the journey and more fixes have taken place, app store version soon!",
+  "summary": "TikTok caption: More people have joined the journey and more fixes have taken place, app store version soon! #traveltok #travel #tech #app #brown",
   "body": [
-    "More people have joined the journey and more fixes have taken place, app store version soon!",
+    "TikTok caption: More people have joined the journey and more fixes have taken place, app store version soon! #traveltok #travel #tech #app #brown",
     "Transcript (auto, from the TikTok video): We're on day of releasing this global social media application. It's been going really well I've made a few edits and changes to the application to make sure it's working as intended There were a few bugs that have been identified by myself and a couple of my friends But the other journey is steady There's a few people that she signed up extra people and Now I'm at the point now I'm quite happy with where the application is and I've got some really cool things I've added to it to make sure It's working like the wrapped feature the travel blend to show the similarity between yourself and your friends who have traveled to similar places and Also, just looking at the point now where the application is very stable and I'm looking to Mark it a lot more and that's the process I'm in currently with the state of the application And on top of that looking to start building out the Apple and Google Play version of this tool If you haven't tried it already, it's called Astoria and we are now just over a week through this journey"
   ],
   "tags": [],
@@ -21,17 +21,24 @@
   "cover": "/notes/more-people-joined-app-store-soon/cover.jpg",
   "views": 673,
   "guide": [
-    "This is a build-in-public update on a travel social app: a small group of real users, bug fixes, two headline features (a year-in-review \"wrapped\" and a \"travel blend\" that compares your trips with a friend's), and the next step of moving to the Apple and Google Play stores. You need a coding assistant (ChatGPT / Codex or Claude Code), a free Supabase project and a Vercel account.",
-    "1. Write a one-page spec in plain English covering sign-up, a profile, a list of places visited, and friends.",
-    "1. Ask Claude Code or Codex to scaffold a Next.js web app and deploy it to Vercel, so you have a live link from day one.",
-    "1. Create a Supabase project for sign-in and a database, with tables for users, trips and friendships.",
-    "1. Build the \"wrapped\" screen: query each user's trips for the year and show totals such as countries, cities and most-visited place.",
-    "1. Build the \"travel blend\": compare two friends' visited places, work out the overlap as a percentage, and list the shared destinations.",
-    "1. Invite a handful of friends to sign up, log every bug they report, and have your assistant fix them in small batches before you invite more people.",
-    "1. When the web version is stable, wrap it for the stores, for example with Capacitor, then set up an Apple Developer account and a Google Play Console account to submit it.",
-    "Watch out: do not push for wider marketing until the app is stable, because early users who hit bugs rarely come back.",
+    "This page walks through how a new social travel app moves from its first sign-ups to a stable product and then to the Apple and Google Play stores.",
+    "At a glance: 2 hours to plan · Intermediate · You need: a working web app, a few friends to test it, Apple Developer and Google Play developer accounts",
+    "## The takeaway",
+    "A new app gets better by being used. Put it in front of a few friends early, fix the bugs they and you find, and keep adding features that make people want to share it. Once it feels stable, spend your effort on marketing, then build the Apple and Google Play versions.",
+    "## Why it works",
+    "Early users show you what breaks and what people enjoy before you spend months on store builds. Features that compare people, such as shared trips or a yearly recap, give each user a reason to bring friends. A stable product makes marketing worth the effort, because new visitors do not leave on their first bug.",
+    "## Try it this week",
+    "1. Invite a handful of friends to use your app and ask them to report anything that looks wrong.",
+    "1. Keep one list of bugs from your own testing and from your friends, and fix them in small batches.",
+    "1. Add a recap feature, like a wrapped summary, that shows each person their own activity in a form they want to share.",
+    "1. Add a comparison feature, like a travel blend, that shows how similar you are to a friend who has been to similar places.",
+    "1. Check that sign-ups, logins and the main screens work without errors before you promote the app.",
+    "1. Start marketing once the app feels stable, and keep fixing issues as new people join.",
+    "1. Plan the Apple and Google Play versions and start building them once the web version is steady.",
+    "Watch out: do not push marketing before the app is stable, because every new visitor who hits a bug is hard to win back.",
     "## Prompt to build your own",
-    "```\nYou are my senior full-stack developer. Help me build a social travel app called <app name> where people log the places they have visited and compare trips with friends.\nI have: <your assistant, e.g. Claude Code or Codex>, a Supabase account, a Vercel account and a GitHub account. I am <your experience level>.\nBuild, in this order:\n1. A Next.js web app with email sign-in using Supabase Auth.\n2. Database tables for profiles, trips (place, country, date) and friendships, with row-level security so users only see their own data and their friends' trips.\n3. A \"wrapped\" page that summarises one user's year: number of countries and cities, most-visited place, and a shareable summary card.\n4. A \"travel blend\" page that takes two friends and shows a similarity percentage and the destinations they share.\n5. A simple bug-report button that saves feedback to a Supabase table.\nConstraints: keep it small, use free tiers, explain each step in plain English, and commit to GitHub after each working feature. Deploy to Vercel and give me the live link. Finish by listing what I need to do to publish it to the Apple App Store and Google Play, using <Capacitor or another wrapper>.\n```"
+    "```\nAct as a product and engineering coach. I am launching a social app called <app name> that helps <audience> to <core activity>. It currently runs as <web app / prototype> and has <number> early users. My tools are <your stack, e.g. Next.js, Supabase, Vercel>.\nBuild me a one-week plan to get it ready for a wider launch and then for the Apple App Store and Google Play. The plan must cover:\n1. A simple way to collect bug reports from friends and early users, and a method to triage and fix them.\n2. Two shareable features: a recap of each user's activity, and a comparison between two users who share similar <places, interests or habits>. Describe the data each one needs.\n3. A stability checklist to pass before I start marketing.\n4. The steps and accounts needed to build and publish the Apple and Google Play versions.\nKeep each step to one sentence and put them in order. Flag anything that needs a paid account or a review period. Return the plan as a numbered list followed by a short list of risks.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48116a0c8caa7d0017d54"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48116a0c8caa7d0017d54",
+  "guideTitle": "Take a social app from first users to stores"
 }

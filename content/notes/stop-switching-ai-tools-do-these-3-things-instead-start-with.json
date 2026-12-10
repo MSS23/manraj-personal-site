@@ -8,9 +8,9 @@
   "pillar": "Claude & skills",
   "hook": "Stop switching AI tools. Do these 3 things instead.",
   "keyword": "START",
-  "summary": "",
+  "summary": "Motion slides (7 x 8 s loops, 1080x1350):\n1. Stop switching AI tools. Do these 3 things instead. (Masked type)\n2. Every switch is day one\n3. Pick one. 30 days.\n4. Hand off what you hate\n5. Talk to it like a colleague\n6. Save the context prompt\n7. Want my 30-day AI starter plan? Comment START (CTA)",
   "body": [
-    "1. Stop switching AI tools. Do these 3 things instead.\n2. Every switch is day one\n3. Pick one. 30 days.\n4. Hand off what you hate\n5. Talk to it like a colleague\n6. Save the context prompt\n7. Want my 30-day AI starter plan?"
+    "Motion slides (7 x 8 s loops, 1080x1350):\n1. Stop switching AI tools. Do these 3 things instead. (Masked type)\n2. Every switch is day one\n3. Pick one. 30 days.\n4. Hand off what you hate\n5. Talk to it like a colleague\n6. Save the context prompt\n7. Want my 30-day AI starter plan? Comment START (CTA)"
   ],
   "tags": [],
   "links": {
@@ -21,17 +21,24 @@
   "cover": null,
   "views": 69,
   "guide": [
-    "The post argues you should stop hopping between AI tools and instead commit to one for 30 days. You need one AI assistant (ChatGPT, Claude or similar), a notes app such as Notion, and a few minutes a day.",
-    "1. Pick one assistant, such as ChatGPT or Claude, and write down the date you start.",
-    "1. Commit to using only that tool for 30 days, and ignore new launches until the 30 days are up.",
-    "1. List the tasks you dislike doing (drafting emails, summarising notes, tidying spreadsheets) and hand one of them to the assistant each day.",
-    "1. Talk to it as you would a colleague: say what you want, why you want it and who it is for, then reply with corrections instead of starting again.",
-    "1. Once a conversation produces a good result, ask the assistant to write a short context prompt covering your role, your audience and your preferred tone.",
-    "1. Save that prompt in Notion, or any notes app, and paste it at the start of future chats so you never begin from zero.",
-    "1. At day 30, review which tasks you handed off and decide whether to stay or switch with evidence.",
-    "Watch out: every time you switch tools you start again from day one, losing the habits and context you built, so do not switch before the 30 days are done.",
+    "A 30-day starter plan for getting real use out of AI. You pick one tool, hand it the work you hate, talk to it like a colleague and save a context prompt.",
+    "At a glance: 30 days, with about 20 minutes to set up · Beginner · You need: one AI assistant (ChatGPT or Claude, for example), a note where you can save text",
+    "## The takeaway",
+    "Switching AI tools resets you to day one every time. You relearn the interface and rebuild your habits, and you never get far enough to see what the tool can do. Choose one tool and stay with it for 30 days. Give it the jobs you dislike, talk to it the way you would talk to a colleague, and keep a saved context prompt so it never starts cold.",
+    "## Why it works",
+    "Skill with an AI tool comes from repetition. Each week on the same tool teaches you what to ask for and how to phrase it, and that carries forward. Handing over the tasks you hate gives you a clear daily payoff, so you keep using it. A saved context prompt means the tool knows your situation from the first message, so you stop re-explaining yourself.",
+    "## Try it this week",
+    "1. Pick one AI assistant today and commit to it for 30 days, with no switching.",
+    "1. Write down the three tasks you most dislike doing, such as replying to routine emails, summarising notes or drafting repeat documents.",
+    "1. Give the assistant one of those tasks today, and add another each day until all three are covered.",
+    "1. Talk to it like a colleague: explain the goal, say who the result is for, and reply to its output the way you would reply to a person.",
+    "1. Write a context prompt that tells the assistant who you are, what you work on and how you like answers to look.",
+    "1. Save that prompt in a note and paste it at the start of every new chat.",
+    "1. At the end of each week, look at which tasks the assistant handled well and hand it one more.",
+    "Watch out: switching tools mid-plan. Every switch is day one again, so if a new tool tempts you, finish your 30 days first.",
     "## Prompt to build your own",
-    "```\nYou are my AI onboarding coach. I want to commit to a single AI assistant, <ChatGPT / Claude / other>, for 30 days instead of switching tools.\nAbout me: I work as <your role> and my audience is <who you write or work for>. The tasks I dislike most are <task 1>, <task 2> and <task 3>.\nBuild me a 30-day starter plan that:\n- gives me one small task to hand off each day, drawn from my list and getting gradually harder\n- shows me how to brief you like a colleague: the goal, the audience, the format and an example of good work\n- includes a reusable context prompt, written in the first person, that holds my role, audience, tone and rules, which I can paste at the start of any new chat\n- has a short review on day 30 so I can judge what saved me time\nKeep the plan in plain English, with no jargon. Return a day-by-day table, then the context prompt on its own, ready to copy into <Notion / my notes app>. Ask me up to five questions first if you need more detail.\n```"
+    "```\nYou are my AI onboarding coach. Help me build a 30-day plan for getting real use out of one AI assistant.\nMy assistant: <ChatGPT, Claude or other tool>\nMy role and work: <what you do day to day>\nThe three tasks I most want to hand off: <task 1>, <task 2>, <task 3>\nHow I like answers written: <tone, length, format>\nDo the following:\n1. Write a context prompt of 100 words or fewer that I can paste at the start of every chat. It should say who I am, what I work on and how I want answers.\n2. Give me a 30-day schedule in four weeks. Each week adds one more task from my list, and the plan keeps me on the same tool throughout.\n3. For each task, write one opening message that talks to you like a colleague: the goal, who the result is for and what good looks like.\n4. Finish with a short weekly review question I can ask myself to decide what to hand over next.\nKeep every instruction short, concrete and in plain English.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162aa89c0163115ee12"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48162aa89c0163115ee12",
+  "guideTitle": "Get real results from one AI tool"
 }

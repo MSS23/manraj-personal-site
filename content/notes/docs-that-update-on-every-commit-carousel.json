@@ -18,6 +18,25 @@
   "slides": [],
   "cover": null,
   "views": 685,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows you how to turn the way your team writes code into one shared agent skill, so every developer's AI assistant follows the same rules.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude Code, a shared Git repository",
+    "## The takeaway",
+    "Five developers working for three months will each end up with their own habits, and an AI assistant copies whatever habits it is shown. Write the team's rules down once, as an agent skill, and everyone's assistant produces code that fits the same standard. The code then benefits the whole team, not only the person who prompted it.",
+    "## Why it works",
+    "An agent skill is a written set of instructions that the assistant loads when a task matches it. Because it lives in the repository, it is reviewed, versioned and shared like any other code. Fixing a rule in one place fixes it for every developer on the next pull.",
+    "## Try it this week",
+    "1. Ask each developer on your team to list the three review comments they repeat most often.",
+    "1. Merge the lists into one short set of rules, keeping only the ones the whole team agrees on.",
+    "1. Create a skill folder in your shared Git repository and write the rules in a SKILL.md file for Claude Code, with a one-line description of when the skill applies.",
+    "1. Add one short good example and one bad example for each rule, so the assistant sees what you mean.",
+    "1. Have every developer pull the repository and run Claude Code on a small real task.",
+    "1. Compare the results in code review and note where the skill was ignored or unclear.",
+    "1. Edit the skill through a normal pull request, and review it again after a few weeks.",
+    "Watch out: do not write rules only one developer wants, because a skill the team does not trust gets ignored, and keep it short so the assistant can follow every line.",
+    "## Prompt to build your own",
+    "```\nYou are helping me create an agent skill for Claude Code that my team of <number of developers> will share through a Git repository.\nOur stack: <languages, frameworks and tools>.\nOur most repeated code review comments: <paste the list>.\nWrite a SKILL.md file with:\n1. A one-line description saying when the skill should be used.\n2. No more than <number, e.g. 10> rules, each in one plain sentence.\n3. A short good example and a short bad example for each rule.\n4. A final section listing what the assistant must ask me before it makes a change it is unsure about.\nConstraints: keep the file under <number, e.g. 150> lines, use plain English, and do not include rules that only apply to one developer. Return the file contents in one code block, then a short list of rules you were unsure about and why.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481dc9fdbc7a688457d27",
+  "guideTitle": "Share one agent skill across your team"
 }

@@ -1,0 +1,61 @@
+{
+  "slug": "ai-assistants-which-one-gets-to-read-your-personal-email-motion",
+  "title": "AI assistants: which one gets to read your personal email?",
+  "kind": "motion",
+  "date": "2026-12-04",
+  "series": "The Stack",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "Muse never sees my personal email.",
+  "keyword": "AGENTS",
+  "summary": "AI assistants seeing too much? Muse never sees my personal email.",
+  "body": [
+    "AI assistants seeing too much? Muse never sees my personal email.",
+    "Here is who gets what in my setup:",
+    "1. Grokbot studies creators and brings me reel ideas\n2. Hermes cuts my videos with Claude, then I finish them in CapCut\n3. Instinct drafts and labels personal mail, and nudges me about birthdays\n4. Muse covers the TikTok and Instagram inbox (its avatar is now a small dragon)\n5. Access stops where each role stops",
+    "A shared Notion knowledge space is possible. I mostly leave them apart, and I'm still testing that call. Save this before you connect your next account.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai @notionhq @capcutapp",
+    "Would you trust a single assistant with the lot? Comment AGENTS for the steps and a copy-paste prompt. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiassistants",
+    "aiagents",
+    "manrajtalks"
+  ],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7715513821871295766",
+    "instagram": "https://www.instagram.com/reel/DgiT8DeBsEv/"
+  },
+  "slides": [],
+  "cover": "/notes/ai-assistants-which-one-gets-to-read-your-personal-email-motion/cover.jpg",
+  "views": 623,
+  "guide": [
+    "This guide gives you a setup for running four AI assistants at once, each with one job: content, video editing, personal email and email for the account you post from.",
+    "At a glance: 30 minutes · Beginner · You need: an AI assistant for each job, Claude, Notion (optional), your email accounts",
+    "## What you are building",
+    "Each area of your work and life gets its own assistant, and each assistant only handles that area. Notion can sit behind all of them as a shared knowledge space, but the video mostly keeps them separate.",
+    "## The pieces",
+    "- Grokbot: handles your content work.",
+    "- Hermes: edits your videos (working with Claude) and takes general chat.",
+    "- Claude: does the video editing work that Hermes hands to it.",
+    "- Instinct: handles your personal email. It drafts replies, labels messages and reminds you about birthdays.",
+    "- Muse: handles the email for the account you post content from. It is new in the UK.",
+    "- Notion: an optional shared knowledge space that all four assistants can connect to.",
+    "## Why it works",
+    "One job per assistant keeps each one focused on a single area, so you always know which assistant to ask. Sharing knowledge is a separate choice. You can link everything through Notion or keep the assistants apart, and you can change that later without rebuilding anything.",
+    "## How to set it up",
+    "1. List the areas where you want help, for example content, video editing, personal email and the email for an account you post from.",
+    "1. Give each area one assistant and write that assistant's job in a single sentence.",
+    "1. Assign your content work to a content assistant, as Grokbot does in the video.",
+    "1. Use Hermes for video editing with Claude, and for general chat.",
+    "1. Connect Instinct to your personal inbox for drafts, labels and birthday reminders.",
+    "1. Connect Muse to the inbox for the account you post content from.",
+    "1. Decide whether the assistants share a Notion workspace or stay separate, and start with separate.",
+    "Watch out: connecting every assistant to one Notion space is possible, but the video mostly keeps them separate, so only link them when a job really needs shared context.",
+    "## Prompt to build your own",
+    "```\nHelp me design a setup with several AI assistants, where each has one job.\nMy areas of work and life: <list, e.g. content, video editing, personal email, email for the account I post from>.\nThe assistants and tools I already have: <list, e.g. ChatGPT, Claude, Notion, my email provider>.\nPlease do the following:\n1. Assign exactly one assistant or tool to each area and write that assistant's job in one sentence.\n2. For each assistant, list what it needs access to, such as an inbox, a folder or a Notion page, and nothing more.\n3. Tell me whether the assistants should share one Notion workspace or stay separate. Give a recommendation for my case and the reason.\n4. Give me a step by step setup checklist I can finish in about 30 minutes.\n5. Write a short starter instruction I can paste into each assistant so it stays inside its job.\nReturn the result as a table of assistants and jobs, followed by the checklist and the starter instructions. Keep the language plain and British English.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42c0d01124e481068eebf4bae68ce023",
+  "guideTitle": "Split your work across four AI assistants"
+}

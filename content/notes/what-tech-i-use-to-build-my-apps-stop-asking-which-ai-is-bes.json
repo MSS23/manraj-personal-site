@@ -8,10 +8,8 @@
   "pillar": null,
   "hook": "",
   "keyword": "AI",
-  "summary": "Claude builds, GPT gets one job.",
-  "body": [
-    "Claude builds, GPT gets one job."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7699090374156897558",
@@ -21,17 +19,26 @@
   "cover": null,
   "views": 51,
   "guide": [
-    "Use one AI model for most of your app-building and a second only where it does one job better. You need a Claude plan (Claude Code or the Claude app), a ChatGPT subscription if you want a second model, and a place to host the app, such as Vercel.",
-    "1. List what your app needs to do, separating the build work (pages, logic, database) from any features that call an AI model while the app runs.",
-    "1. Pick one main model for the build work, such as Claude Code, and give it your whole project so it keeps one consistent style.",
-    "1. Choose a paid plan only once you hit usage limits on the free one, since heavy daily building is what justifies a higher tier such as Claude Max.",
-    "1. Ask the main model to build the app step by step, testing each page or feature before moving on.",
-    "1. For any single feature the main model handles badly, such as a simulation or a specific type of generated content, try the same task in ChatGPT and keep whichever result is better.",
-    "1. If you keep both, call the second model from your app through the OpenAI API, with the key stored as an environment variable in your host (for example Vercel).",
-    "1. Deploy with Vercel and test the feature that uses the second model on a live preview before you share it.",
-    "Watch out: Using two models adds cost and complexity, so only add the second one for a feature where you have seen it do clearly better, and never put API keys in code you publish.",
+    "This page shows which AI models run a real app build: Claude for almost everything, and GPT for one feature.",
+    "At a glance: 20 minutes · Beginner · You need: Claude, ChatGPT",
+    "## The stack",
+    "- Claude (Max plan): the main model. Use it to build your applications and websites, from the first page to the finished app. Reach for it by default.",
+    "- GPT (active ChatGPT subscription): the second model. Use it for individual components inside your app where you want it to do the job, for example a flight simulation feature in a recap-style page. Reach for it when one feature suits it.",
+    "Start with: Claude, because it handles nearly all of the build, so you learn the workflow with one tool before you add another.",
+    "## Why it works",
+    "One main model keeps your build consistent, because you work in one place and learn how it behaves. A second model earns its place only when a specific feature calls for it. Treat the choice as a matter of fit, not loyalty, and you can change which model does which job later.",
+    "## How to set it up",
+    "1. Sign up for Claude and pick a paid plan, such as Max, so you can build for long stretches without hitting limits.",
+    "1. Describe the application or website you want, and let Claude build it.",
+    "1. Keep Claude as the default for every part of the build.",
+    "1. List the components of your app that do something special, such as a simulation or a generated experience.",
+    "1. Take one of those components and build it with GPT instead.",
+    "1. Keep an active GPT subscription so that component keeps working.",
+    "1. Check which model runs which part, and write it down so you can adjust later.",
+    "Watch out: do not add a second model for its own sake. Use it only for a component that needs it.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a web app called <app name> that does <one-line description>. I use Claude Code as my main assistant and also have a ChatGPT subscription. Plan and build the app step by step, using <framework, for example Next.js> and hosting it on <host, for example Vercel>. Most of the work should be done by you, but one feature, <feature, for example a flight simulation or a summary generator>, should call the OpenAI API instead, because I want to compare the results. Keep the OpenAI key in an environment variable, never in the code, and add a clear comment where that call is made so I can swap the model later. Before writing code, list the pages and features you will build and the order you will build them in. After each step, tell me how to test it. At the end, return the file structure, the environment variables I need to set, and the steps to deploy.\n```"
+    "```\nYou are my technical lead. I am building <describe your app or website> and I have access to Claude and ChatGPT (GPT).\nPlan which AI model should do which job. Use Claude as the default for building the whole application. Suggest at most one or two components that would be better built with GPT, and explain why each one suits it.\nConstraints:\n- I am a <beginner, intermediate or advanced> builder.\n- I want to keep the number of tools as small as possible.\n- The app must be ready to use within <time frame>.\nReturn:\n1. A short list of the app's components.\n2. For each component, which model builds it and why.\n3. A numbered build order I can follow step by step.\n4. One mistake to avoid when using two models in the same app.\nKeep the language plain and the steps short.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4819eb493c1e884fc70ce"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481c4a64ed95a7da73519",
+  "guideTitle": "Choose Claude or GPT for your app"
 }

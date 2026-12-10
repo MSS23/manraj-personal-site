@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { cleanGuide, cleanText, draftReason, keywordSlug, type Note } from "@/lib/note-types";
+import { cleanGuide, cleanText, draftReason, pickNoteByKeyword, type Note } from "@/lib/note-types";
 import { WORST_NOTES } from "@/data/notes-worst";
 
 export * from "@/lib/note-types";
@@ -40,10 +40,9 @@ export function getNote(slug: string): Note | undefined {
   return getNotes().find((n) => n.slug === slug);
 }
 
-/** The newest note whose comment keyword matches (any case, spaces or hyphens): what /r/<keyword> redirects to. */
+/** The note /r/<keyword> redirects to. Newest match, except START (see pickNoteByKeyword). */
 export function getNoteByKeyword(keyword: string): Note | undefined {
-  const key = keywordSlug(keyword);
-  return key ? getNotes().find((n) => n.keyword && keywordSlug(n.keyword) === key) : undefined;
+  return pickNoteByKeyword(getNotes(), keyword);
 }
 
 /** The note that links this Instagram shortcode or TikTok video id: what /r/<keyword>/<post> resolves first. */

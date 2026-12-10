@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "Stop running AI without guardrails.",
   "keyword": "GUARDRAILS",
-  "summary": "Myth: \"AI is smart enough to handle the risk for you.\"\nOne thing: the risk is on you, so set guardrails first.",
-  "body": [
-    "Myth: \"AI is smart enough to handle the risk for you.\"\nOne thing: the risk is on you, so set guardrails first."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7700961257402223894",
@@ -21,17 +19,30 @@
   "cover": null,
   "views": 89,
   "guide": [
-    "This guide shows how to put guardrails around an AI tool before it can act on your behalf. You need an AI assistant (ChatGPT, Codex or Claude Code) and a list of the things you would not want it to do unchecked.",
-    "1. List what could go wrong if the AI acts on its own, such as sending the wrong email, deleting a file, spending money or posting something public.",
-    "1. Sort each risk by how hard it is to undo, and mark anything irreversible as needing your approval first.",
-    "1. Give the AI only the access it needs, using read-only permissions or a separate test account where the tool allows it.",
-    "1. Write the rules into the assistant's instructions (a custom instruction in ChatGPT, or a CLAUDE.md file in Claude Code), including what it must never do and when it must stop and ask.",
-    "1. Add a human approval step before any action that sends, publishes, pays or deletes, for example by having the assistant draft the action and wait for your confirmation.",
-    "1. Test the rules with a deliberately risky request and check that the assistant refuses or asks before acting.",
-    "1. Review what the AI actually did after each run and tighten the rules wherever it came close to crossing a line.",
-    "Watch out: the AI does not take responsibility for the risk, you do, so set the guardrails before you give it any access.",
+    "This page gives you a short set of guardrails to put in place before you let AI act for you, so the risk stays under your control.",
+    "At a glance: 30 minutes · Beginner · You need: ChatGPT or Codex or Claude Code, a text editor",
+    "## The checklist",
+    "- Name what the AI can touch: list every file, account and tool it can reach. If you cannot list them, remove access until you can.",
+    "- Give it the least access it needs: use read-only access wherever the task allows. If a task needs write access, grant it for that task only.",
+    "- Keep a human approval step before anything irreversible: sending, deleting, paying or publishing. If the AI can do these alone, add a confirmation step first.",
+    "- Test on a copy: run the first attempt on duplicate data or a sandbox. If you have no copy, make one before you start.",
+    "- Keep a way back: save a backup or a version you can restore. If you cannot undo a change, treat it as high risk.",
+    "- Write the limits down: put the rules in the instructions you give the AI, in plain sentences. If a rule exists only in your head, the AI cannot follow it.",
+    "- Check the output yourself: read what it produced before you rely on it. If you cannot judge the result, ask the AI to show its steps and sources.",
+    "## Why it works",
+    "AI can sound sure and still be wrong, and it does not carry the consequences. You do. Setting limits before you start means a mistake stays small, cheap and easy to undo. Once the limits are written down, you can reuse them on every new task.",
+    "## How to set it up",
+    "1. Open a text editor and list every file, account and tool the AI will touch.",
+    "1. Mark each item as read-only or allowed to change, and remove access you do not need.",
+    "1. Write the actions that need your approval first, such as sending, deleting, paying or publishing.",
+    "1. Make a copy of your data or use a sandbox for the first run.",
+    "1. Save a backup so you can restore the original if something goes wrong.",
+    "1. Paste your rules at the top of your instructions in ChatGPT, Codex or Claude Code.",
+    "1. Run one small task, then read the output line by line before you trust it.",
+    "Watch out: the risk is on you, so never assume the AI is smart enough to handle it. Set the guardrails first, then run it.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up guardrails before I let an AI assistant work on <task, e.g. managing my inbox or publishing posts>. I use <ChatGPT, Codex or Claude Code>, and the assistant will have access to <tools or accounts it can touch>.\nFirst, list the realistic risks if the assistant acts without supervision, and rank each by how hard it is to undo. Then write a set of instructions I can paste into the assistant's settings. They must cover: what it may do freely, what it must never do, and which actions need my explicit approval before it proceeds (anything that sends, publishes, pays or deletes). Suggest the narrowest permissions I should grant for <tools or accounts>, such as read-only access or a test account.\nFinally, give me three deliberately risky test requests I can try to confirm the guardrails hold, and a short checklist for reviewing what the assistant did after each run. Keep everything in plain English, avoid jargon, and tell me clearly if any guardrail cannot be enforced by the tool and has to rely on my own checking.\n```"
+    "```\nYou are helping me set guardrails before I use AI to automate a task. The task is: <describe the task>. The tools and accounts involved are: <list them>. I use <ChatGPT, Codex or Claude Code>.\nBuild me a one-page guardrails document with these sections:\n1. What the AI can access, and what it must never access.\n2. Which access is read-only and which can change things.\n3. Actions that always need my approval before they run, such as sending, deleting, paying or publishing.\n4. How I test safely on a copy first.\n5. How I back up and undo a change.\n6. A short block of rules I can paste at the top of every instruction I give an AI.\nKeep every rule in plain sentences. Ask me up to five questions first if you need more detail. Do not assume anything about my setup that I have not told you. Return the document and the paste-ready rules block separately.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7b177e145ee191406"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481a7b177e145ee191406",
+  "guideTitle": "Set guardrails before you run AI"
 }

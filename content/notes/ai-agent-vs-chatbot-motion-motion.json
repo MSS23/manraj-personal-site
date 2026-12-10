@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "Your chatbot is not an agent.",
   "keyword": "AI agent vs chatbot",
-  "summary": "Myth: an AI agent is just a chatbot with a nicer name. One thing: an agent acts outside the chat window.",
-  "body": [
-    "Myth: an AI agent is just a chatbot with a nicer name. One thing: an agent acts outside the chat window."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/reel/DfcyeOujIOk/",
@@ -21,7 +19,29 @@
   "cover": "/notes/ai-agent-vs-chatbot-motion-motion/cover.jpg",
   "views": 861,
   "guide": [
-    "1. Pick one boring job you repeat every week, for example turning tomorrow's to-do list into calendar blocks.\n2. Write the job as instructions: the input (your list), the rule (one block per item, mornings first) and the output (events in your calendar).\n3. Give an AI tool access to the one place the result must land, your calendar, and nothing else.\n4. Ask for the to-do list, then add one line: \"Schedule each item into my calendar tomorrow.\"\n5. Check the calendar, not the chat. If nothing changed outside the chat window, you still have a chatbot.\n6. Fix the instructions where it got a time or a title wrong, then run the same job again tomorrow.\n7. Only when it works twice in a row, add a second job."
+    "This page shows you how to set up your first AI agent: one that takes tomorrow's to-do list and puts it in your calendar, instead of only listing it for you.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Claude, Google Calendar",
+    "## What you are building",
+    "You are building an agent that takes one ask, such as \"plan my to-do list for tomorrow\", and acts on it. It works out the tasks, then schedules each one on your calendar.",
+    "## The pieces",
+    "- Chatbot: replies to your request with an answer or a list. This is the starting point, and it never acts on its own.",
+    "- Agent: the brain, the thinking and the job. It has instructions, performs a task and acts on the result.",
+    "- Instructions: the written job description that turns a chatbot into an agent. They say what to do and what counts as done.",
+    "- Calendar: the place where the agent's output becomes real. Google Calendar works well.",
+    "## Why it works",
+    "A chatbot stops at the answer. An agent carries on and does something with it. The difference is instructions plus a way to act, so you can point the same idea at any repeat job, not only your calendar.",
+    "## How to set it up",
+    "1. Ask a chatbot such as ChatGPT or Claude for a to-do list for tomorrow, so you can see what a plain reply looks like.",
+    "1. Notice that it only tells you what to do and takes no action, because a chatbot just lists.",
+    "1. Choose one job you want done, such as turning that list into calendar events.",
+    "1. Write the instructions for that job: what the agent receives, what it must do with each item, and what to return.",
+    "1. Give the agent access to your calendar, using a connection your assistant supports for Google Calendar.",
+    "1. Ask it for tomorrow's plan and check that each task lands on the calendar at a sensible time.",
+    "1. Fix the instructions where it got a time or a detail wrong, then run it again.",
+    "Watch out: if it only hands back a list, it is still acting as a chatbot, so check that something has actually changed in your calendar.",
+    "## Prompt to build your own",
+    "```\nYou are helping me build my first AI agent, not a chatbot. A chatbot only replies with a list. I want an agent that performs the task.\nThe job: I give you my to-do list for tomorrow. You schedule each task as an event in my calendar and tell me what you added.\nMy tools: <chat assistant, for example ChatGPT or Claude> and <calendar app, for example Google Calendar>.\nConstraints:\n- Work only inside the hours <start time> to <end time>.\n- Leave <number> minutes between events.\n- Ask me before creating anything that overlaps an existing event.\n- Never delete or edit events you did not create.\nReturn, in order:\n1. The written instructions for this agent, ready to paste.\n2. The exact steps to connect it to <calendar app>.\n3. A short test I can run with three sample tasks.\n4. A checklist to confirm the events were really created.\nExplain each step in plain English for a beginner.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48190996ec7c66a95388d",
+  "guideTitle": "Set up your first AI agent"
 }

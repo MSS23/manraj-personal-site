@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "LAUNCH",
-  "summary": "DAY 25: We've officially launched the web version for Atlaria.app",
+  "summary": "TikTok caption: DAY 25: We've officially launched the web version for Atlaria.app #startup #travel #southasian #punjabi #app",
   "body": [
-    "DAY 25: We've officially launched the web version for Atlaria.app",
+    "TikTok caption: DAY 25: We've officially launched the web version for Atlaria.app #startup #travel #southasian #punjabi #app",
     "Transcript (auto, from the TikTok video): this is day 25 of building the biggest and best travel social media application in the world we have actually released the application the web version on product hunt which basically is a platform used by other people building up apps or startups and having these kind of crazy ideas of building something great and i've put it on that platform i've had it there for a few weeks and now it's the official launch day so the web version is available to be used we've had some people using it and we've actually encountered some extra bugs that weren't actually prevalent when we were testing and that's been the great thing about putting this on a product launch website there's a lot more traffic a lot more people using it and we have seen an upticking usage and on top of that seen some developments which we weren't aware of but i have been using these two tools which is called sentry for the error logging and also on top of that we have been using linear to create tickets on what needs to be fixed and i'd recommend using those if you're building an application"
   ],
   "tags": [],
@@ -21,17 +21,26 @@
   "cover": "/notes/day-25-web-version-of-atlaria-launched/cover.jpg",
   "views": 763,
   "guide": [
-    "Launch a web app on Product Hunt and use error logging and a ticket board to fix the bugs real users find. You need a working web app, a Product Hunt account, Sentry and Linear.",
-    "1. Deploy your web app to a public URL, for example on Vercel, with a database such as Supabase if it needs one.",
-    "1. Create a Product Hunt listing with a clear tagline, screenshots and a short demo video, and set the launch date.",
-    "1. Add Sentry to your app by installing its SDK for your framework, so every error users hit is logged with where it happened.",
-    "1. Set Sentry to alert you when a new error appears, so you hear about problems the day they start.",
-    "1. Create a Linear team for the app and turn each real Sentry error into a ticket with the steps to reproduce it.",
-    "1. Launch on Product Hunt and watch Sentry as the extra traffic arrives, because bugs that never appeared in your own testing will show up.",
-    "1. Fix the tickets in order of how many users each one affects, redeploy, and close them in Linear.",
-    "Watch out: Test with your own account before launch day, because the bugs from real traffic only show up once strangers use the app, so have error logging switched on before they arrive.",
+    "This page gives you the two tools to run after you launch an app: one that logs every error your users hit, and one that turns each error into a ticket you can fix.",
+    "At a glance: 20 minutes · Beginner · You need: Sentry, Linear, a live web app",
+    "## The stack",
+    "- Product Hunt: A platform where people who build apps and startups share what they have made. Launching there brings more traffic and more users than testing alone, and that traffic shows you the bugs you could not see before.",
+    "- Sentry: Error logging. It records the errors your app throws while real people use it, so you see what broke without waiting for someone to tell you.",
+    "- Linear: Ticket tracking. You turn each error into a ticket that says what needs to be fixed, so nothing gets lost.",
+    "Start with: Sentry, because you cannot fix an error you have not seen.",
+    "## Why it works",
+    "Testing only finds the bugs you think to look for. A launch puts your app in front of many more people, and they use it in ways you did not expect. Sentry captures what goes wrong, and Linear turns it into a list of work, so every bug is seen, written down and fixed in turn.",
+    "## How to set it up",
+    "1. Launch your web version on Product Hunt, so more people use it and bring up bugs your own testing missed.",
+    "1. Create a Sentry account and add Sentry to your web app for error logging.",
+    "1. Open your app yourself and check that Sentry records a test error.",
+    "1. Create a Linear account and set up a project for your app.",
+    "1. When Sentry shows a new error, create a Linear ticket that says what needs to be fixed.",
+    "1. Work through the tickets in Linear and mark each one done when it is fixed.",
+    "Watch out: Bugs that never appeared in testing will show up once real traffic arrives, so check Sentry in the first days after launch.",
     "## Prompt to build your own",
-    "```\nYou are helping me prepare a web app for a public launch and set up a way to catch and fix bugs afterwards. My app is <app name>, built with <framework>, hosted on <hosting provider>. I have accounts for Sentry, Linear and Product Hunt.\nPlease do the following:\n1. Add the Sentry SDK for <framework> to my project, with the setup code and where each file goes, and make sure it does not log users' passwords or personal data.\n2. Show me how to configure a Sentry alert that emails me when a new error appears.\n3. Give me a simple template for a Linear bug ticket: title, steps to reproduce, the Sentry link, how many users are affected, and priority.\n4. Write a launch-day checklist covering deployment, environment variables, error logging and a plan for triaging bugs in the first 48 hours.\nKeep the setup minimal and explain each step in plain English. Do not add any services beyond Sentry and Linear. Return the code changes first, then the template, then the checklist.\n```"
+    "```\nYou are helping me set up error logging and bug tracking for my web app after launch. My app is <app name>, built with <framework or stack>, and hosted on <hosting provider>. I use Sentry for error logging and Linear for tickets.\nPlease:\n1. Give me step-by-step instructions to add Sentry to my <framework or stack> app, including where to put the code and how to confirm it records a test error.\n2. Explain how to set up a Linear project and a simple ticket template with these fields: what broke, where it happened, how to reproduce it, and priority.\n3. Describe a simple routine for turning each new Sentry error into a Linear ticket and working through the list.\nConstraints: keep it beginner friendly, use only Sentry and Linear, and do not add other tools. Return the answer as a short numbered checklist, with any code in separate code blocks.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48155ad65f3132b252773"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48155ad65f3132b252773",
+  "guideTitle": "Catch and track bugs after your launch"
 }

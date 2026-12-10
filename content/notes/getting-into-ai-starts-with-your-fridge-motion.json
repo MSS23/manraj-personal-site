@@ -18,6 +18,26 @@
   "slides": [],
   "cover": "/notes/getting-into-ai-starts-with-your-fridge-motion/cover.jpg",
   "views": 808,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you portfolio ideas for getting into AI, starting with one you can build around something you already love.",
+    "At a glance: 3 hours · Beginner · You need: ChatGPT (Codex) or Claude Code, a phone camera, one hobby you enjoy",
+    "## The ideas",
+    "- Fridge photo recipe app: for anyone who loves cooking. Photograph your fridge, ask an AI what to cook, then build that into an app that reads the photo and picks the dish.",
+    "- The same app for your own hobby: for anyone whose interest is not cooking. Swap the fridge photo for a photo from your own hobby, and have the AI read it and suggest the next step.",
+    "- A written case study: for anyone aiming at AI product builder or AI product manager roles. Describe what you built, what the AI does inside it and what you would change next.",
+    "## Why it works",
+    "Both roles, AI product builder and AI product manager, come down to one question: what did you build? Starting from something you already love keeps you going. Using AI first shows you what it can do, and building with it turns that into proof.",
+    "## How to set it up",
+    "1. Pick one thing you already love, such as cooking, because you will stay with it longer.",
+    "1. Take a photo of your fridge and ask an AI assistant such as ChatGPT what you could cook.",
+    "1. Treat that step as practice only, because a chat answer is not yet a project.",
+    "1. Turn the idea into an app by asking ChatGPT (Codex) or Claude Code to write the code.",
+    "1. Put AI inside the app so it reads the photo and picks the dish.",
+    "1. Save the finished app and a short write-up of what it does in your portfolio.",
+    "Watch out: stopping at step 2 leaves you with practice, not a portfolio piece, because the jobs sit at step 5 where the AI is inside something you built.",
+    "## Prompt to build your own",
+    "```\nYou are my coding partner. Help me build a small app that takes a photo and uses AI to read it and pick a result.\nMy idea: <what I love, for example cooking>\nThe photo I will upload: <for example, the inside of my fridge>\nWhat the app should return: <for example, one dish to cook with a short reason>\nTools I have: <ChatGPT (Codex) or Claude Code>, a phone camera, <my computer and operating system>\nMy experience: <beginner, intermediate or advanced>\nFirst, ask me any questions you need. Then give me a simple plan with the files to create, the order to build them in, and how to put the AI step inside the app so it reads the uploaded photo. Write the code step by step, explain each part in plain English, and tell me how to test it. Keep it as small as possible. Finish with a short write-up I can add to my portfolio, covering what I built, what the AI does and what I would improve next.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481919b93ca7e35e5c26e",
+  "guideTitle": "Turn a hobby into an AI portfolio project"
 }

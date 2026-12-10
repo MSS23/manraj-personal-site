@@ -13,7 +13,7 @@
     "Claude Code plugins stopped my team pushing broken PRs to GitHub.",
     "We had a lot of PRs going up with errors and bugs. The fix was one plugin: a backpack of tools and rules that Claude loads whenever a session is active. When anyone commits, the plugin wakes up, checks the code works as intended, and only then does the PR go to GitHub. Reviewers still review, they just read working code first.",
     "I'm Manraj Sidhu, AI developer, and this is my real team setup.",
-    "Follow @manrajtalks"
+    "Comment PLUGIN and tell me the first thing you would check. Follow @manrajtalks"
   ],
   "tags": [
     "claudecode",
@@ -30,17 +30,30 @@
   "cover": "/notes/plugin-guardrails-explainer-motion/cover.jpg",
   "views": 403,
   "guide": [
-    "Make Claude Code check every commit before it can become a pull request. You need Claude Code, a GitHub repository and a few checks your team already trusts (tests, linting, a type check).",
-    "1. Decide what \"working\" means for your repo, such as passing tests, a clean linter run and a successful build.",
-    "1. Write those checks down as commands you can run from the project folder.",
-    "1. Package the checks, plus the rules you want Claude to follow, as a Claude Code plugin so the whole team loads the same set.",
-    "1. Install the plugin for everyone on the team, so it loads whenever a Claude Code session is active.",
-    "1. Add a hook in the plugin that fires when Claude commits, and have it run your checks.",
-    "1. Make a failed check block the commit and show Claude the error, so it fixes the code and tries again.",
-    "1. Open the pull request on GitHub only after the checks pass, so reviewers read working code first.",
-    "Watch out: the checks only help if they run on every commit automatically, because anything that relies on someone remembering will be skipped.",
+    "This page shows you how to set up one Claude Code plugin that checks your code on every commit, so you can decide the first thing it should check.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude Code, GitHub, a repository with a team working in it",
+    "## What you are building",
+    "A Claude Code plugin that loads whenever a session is active. When anyone commits, it wakes up and checks the code works as intended. Only then does the PR go to GitHub.",
+    "## The pieces",
+    "- Claude Code: the session where your team writes code. It loads the plugin whenever a session is active.",
+    "- Plugin: a backpack of tools and rules. It holds your checks, so they travel with every session.",
+    "- Commit: the trigger. The plugin wakes up when anyone commits, so nobody has to remember to run it.",
+    "- GitHub: where the PR goes, and only once the checks pass.",
+    "- Reviewers: they still review. They now read working code first.",
+    "## Why it works",
+    "The checks sit in the plugin, not in anyone's memory. A rule that runs on every commit cannot be skipped on a busy day. Reviewers stop spending time on mistakes the author should have caught, and the team changes nothing about how it works.",
+    "## How to set it up",
+    "1. Write down the errors and bugs your reviewers keep finding that the author should have caught.",
+    "1. Choose the first check: the one that would have caught the most of them.",
+    "1. Put that check and its rules into one Claude Code plugin.",
+    "1. Install the plugin so Claude loads it whenever a session is active.",
+    "1. Set the plugin to wake up when anyone commits and check the code works as intended.",
+    "1. Block the PR from going to GitHub until the checks pass.",
+    "1. Keep your normal review, and let reviewers read working code first.",
+    "Watch out: if the check only runs when someone remembers it, it will be skipped, so tie it to the commit itself.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up automatic code checks for Claude Code. I use <programming language> in a GitHub repository, and my team works in Claude Code.\nBuild a Claude Code plugin that does the following:\n- Includes a short set of project rules for Claude, covering <coding standards or conventions I care about>.\n- Adds a hook that runs whenever Claude makes a git commit.\n- The hook runs these checks in order: <test command>, <lint command>, <build or type-check command>.\n- If any check fails, the commit is blocked and the error output is passed back to Claude so it can fix the problem and retry.\n- Only when every check passes may the commit go through, so the pull request on GitHub contains working code.\nConstraints: keep it to the smallest number of files, make no changes to my application code, and explain how to install the plugin for everyone on <team size> people. Return the full plugin folder structure, the contents of every file, the install steps, and one way to test that a failing check really blocks a commit.\n```"
+    "```\nYou are helping me set up a Claude Code plugin that stops broken pull requests reaching GitHub.\nContext: my team is <team size and what we build>. The mistakes reviewers keep finding that authors should have caught are: <list of recurring errors and bugs>.\nBuild one Claude Code plugin that:\n1. Loads whenever a Claude Code session is active.\n2. Wakes up whenever anyone commits.\n3. Runs this first check to confirm the code works as intended: <the first check you would run>.\n4. Only lets the PR go to GitHub once that check passes.\n5. Leaves our existing review process unchanged, so reviewers read working code first.\nTools I have: Claude Code, GitHub, <test runner or other tooling>.\nReturn: the plugin's file structure, the full contents of each file, the steps to install it, and a short test I can run to confirm a failing check blocks the PR and a passing check lets it through. Keep it as small as possible.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481718d4bd85cd697ffaf"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481718d4bd85cd697ffaf",
+  "guideTitle": "Stop broken pull requests with a Claude Code plugin"
 }

@@ -18,6 +18,24 @@
   "slides": [],
   "cover": null,
   "views": 709,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page gives you a 30-day plan for getting useful with AI by learning one tool properly, without trying to keep up with all of them.",
+    "At a glance: 10 minutes a day for 30 days · Beginner · You need: One AI tool such as ChatGPT (Codex) or Claude Code, a notes app",
+    "## The takeaway",
+    "You do not need to know every AI tool. New ones appear constantly, and trying them all means you never get good at any of them. Choose one tool, use it for 30 days, and you will know what it can and cannot do for you.",
+    "## Why it works",
+    "Skill comes from repetition on the same tool, not from variety. Once you know one tool well, you can judge a new one against it in minutes. That makes the next tool quick to learn.",
+    "## Try it this week",
+    "1. Choose one tool, such as ChatGPT (Codex) or Claude Code, and write its name at the top of a note.",
+    "1. Pick one real task you do every week and write down what a good result looks like.",
+    "1. Use the tool on that task today, before you look at any other tool.",
+    "1. Repeat daily for 30 days, and write one line each day on what worked and what failed.",
+    "1. Change one thing in how you ask each time something fails, and note whether the result improves.",
+    "1. On day 30, read your notes and decide what you will keep doing with the tool and what you will drop.",
+    "Watch out: Do not switch tools during the 30 days. Each switch resets what you have learned, and a new tool will always look better than the one you are struggling with.",
+    "## Prompt to build your own",
+    "```\nYou are my coach for a 30-day plan to learn one AI tool properly. The tool is <tool name>. My goal is <the one real task I want it to help with>. I can spend <minutes per day> minutes a day.\nBuild me a day-by-day plan for 30 days. Each day needs one small exercise on my real task, a clear way to tell whether it worked, and one line for me to write in a log. Start easy and add difficulty gradually. Do not suggest any other tool, because I will stay with this one for all 30 days.\nAdd a short review on days 10, 20 and 30 that asks me what I have learned and what I should change. Finish with a list of the habits I should keep after day 30.\nReturn the plan as a table with the columns Day, Exercise, How I know it worked and Log line. Use plain English and keep each cell to one sentence.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481a58e3dd4b237d2f852",
+  "guideTitle": "Get good at AI with one tool in 30 days"
 }

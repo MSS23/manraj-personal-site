@@ -7,10 +7,10 @@
   "episode": null,
   "pillar": "AI & automation",
   "hook": "Here are three ways I made AI fun to learn.",
-  "keyword": "BUILD",
-  "summary": "How to learn AI without it feeling like homework: build something you actually care about.\nI built 3 things with AI:\n1. Atlaria, a travel social media app (because I love travelling)\n2. A Pokémon card portfolio tracker that shows what my collection is worth\n3. A website for my favourite gelateria\nDon't learn AI just to learn it. Start with finance, fashion, football, whatever you love, and build for that.\nI'll reply with where I'd start.",
+  "keyword": "PROCESS",
+  "summary": "How to learn AI without it feeling like homework: build something you actually care about.\nI built 3 things with AI:\n1. Atlaria, a travel social media app (because I love travelling)\n2. A Pokémon card portfolio tracker that shows what my collection is worth\n3. A website for my favourite gelateria\nDon't learn AI just to learn it. Start with finance, fashion, football, whatever you love, and build for that.\nComment BUILD and tell me what you'd make. I'll reply with where I'd start.",
   "body": [
-    "How to learn AI without it feeling like homework: build something you actually care about.\nI built 3 things with AI:\n1. Atlaria, a travel social media app (because I love travelling)\n2. A Pokémon card portfolio tracker that shows what my collection is worth\n3. A website for my favourite gelateria\nDon't learn AI just to learn it. Start with finance, fashion, football, whatever you love, and build for that.\nI'll reply with where I'd start."
+    "How to learn AI without it feeling like homework: build something you actually care about.\nI built 3 things with AI:\n1. Atlaria, a travel social media app (because I love travelling)\n2. A Pokémon card portfolio tracker that shows what my collection is worth\n3. A website for my favourite gelateria\nDon't learn AI just to learn it. Start with finance, fashion, football, whatever you love, and build for that.\nComment BUILD and tell me what you'd make. I'll reply with where I'd start."
   ],
   "tags": [],
   "links": {
@@ -21,18 +21,23 @@
   "cover": "/notes/3-ways-i-made-ai-fun-to-learn/cover.jpg",
   "views": 833,
   "guide": [
-    "Build a small app or site around something you already care about, using an AI coding assistant to do the heavy lifting. You need ChatGPT (Codex) or Claude Code, and an idea from your own interests.",
-    "1. Pick one thing you love, such as travel, collectables, food, finance or fashion, and write down the single problem you want solved.",
-    "1. Describe the project to ChatGPT (Codex) or Claude Code in plain English and ask for the smallest working version first.",
-    "1. Choose a simple shape: a social app for travel, a tracker that totals what a collection is worth, or a website for a local business you like.",
-    "1. Run what the assistant builds on your own computer and tell it what is wrong or missing, one change at a time.",
-    "1. Store your data (for example your collection and what you paid) in a database such as Supabase, so the tracker can add up value and cost.",
-    "1. Put the finished site online with Vercel so you can share a real link.",
-    "1. Keep going on the same project, since a project you care about is what keeps you learning.",
-    "Watch out: Don't learn AI just to learn it; pick a project you care about first, or you will stop when it gets hard.",
+    "This page shows you three ways to use AI inside any process you already run, so you can pick the right one for each step.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Claude Code, a process you repeat, a notes app",
+    "## The takeaway",
+    "Any process is a chain of steps, and AI can sit in a step in three ways. It can do the step for you, help you do it, or check it once it is done. Most people use AI in one way only. Matching the way to the step is what makes the result reliable.",
+    "## Why it works",
+    "A process fails at specific steps, not everywhere. When you look at each step on its own, you can see whether it needs speed, judgement or a second pair of eyes, and give AI the role that fits. You keep control of the steps that matter and hand off the ones that only cost you time.",
+    "## Try it this week",
+    "1. Write your process as a plain list of steps, one line each, in a notes app.",
+    "1. Mark each step as repetitive, needs your judgement, or needs a check.",
+    "1. For repetitive steps, ask ChatGPT or Claude Code to do the step from a clear input and return a fixed format.",
+    "1. For judgement steps, ask the assistant for a draft or options, then you decide and edit.",
+    "1. For checking steps, give the assistant the finished output and a short list of what must be true, then ask it to flag anything that fails.",
+    "1. Run the whole process once with all three roles, then keep the roles that saved time and drop the rest.",
+    "Watch out: do not let AI do a step that needs your judgement without reviewing the result, because a confident wrong answer travels down the rest of the process.",
     "## Prompt to build your own",
-    "```\nYou are helping me build my first AI-assisted project. I am not a professional developer, so explain each step in plain English and keep the code simple.\nProject: <describe the thing you want, e.g. a tracker for my <collection> that shows what it is worth, or a website for <local business I like>>.\nMy interest: <the topic I care about>.\nTools I have: <ChatGPT (Codex) or Claude Code>, a computer that can run <Node.js or Python>, and accounts on <Supabase for data, Vercel for hosting, or none yet>.\nWhat to build: the smallest working version first, with these features only: <feature 1>, <feature 2>, <feature 3>. Do not add anything else until I ask.\nConstraints: free tiers only, no secrets pasted into code, and keep the folder structure easy to follow.\nReturn: a short plan, the exact commands to run on my computer, the files with full code, how to test that it works, and the next three improvements I could ask for.\n```",
-    "I left out any step about going viral or posting the project, since the source only covers building it. Step 5 and 6 (Supabase, Vercel) are my suggestions as common routes. The post doesn't say which tools Manraj used for these three projects."
+    "```\nYou are a process analyst. I will describe a process I repeat. Your job is to show me where AI can help in three ways: doing a step for me, helping me do a step, and checking a step once it is done.\nMy process: <describe your process, one step per line>\nMy tools: <ChatGPT, Claude Code, or other tools I already have>\nMy constraints: <time I have, data I cannot share, steps that must stay manual>\nDo this:\n1. Rewrite my process as a numbered list of steps.\n2. Label each step Do, Help or Check, and give one sentence on why.\n3. For each step you labelled Do or Check, write the exact prompt I can paste, with placeholders in <angle brackets>.\n4. For each step you labelled Help, say what draft or options to ask for and what I should decide myself.\n5. List the one step where a mistake would cost me most, and how I should review it.\nReturn a table of steps and labels, then the prompts. Keep it short and plain.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48112bb28e915bf3d90ca"
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48118b338c7c3a0eaee6f",
+  "guideTitle": "Find three places AI fits any process"
 }

@@ -14,7 +14,7 @@
     "1. Never write to main. Every agent opens a pull request, I merge.\n2. Never delete anything. Not a file, not a row.\n3. Never post without my tap. They draft, I approve from my phone.\n4. Never pay, never message a person, unless I asked for that exact thing.\n5. My data never leaves this PC. Emails, clients, numbers, never in a search box.",
     "Anyone can run 24 agents. Few can sleep while they do.",
     "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai",
-    "Follow @manrajtalks"
+    "Comment RULES for the full rule set. Follow @manrajtalks"
   ],
   "tags": [
     "aiagents",
@@ -31,17 +31,28 @@
   "cover": "/notes/agent-rules-motion-motion/cover.jpg",
   "views": 742,
   "guide": [
-    "This guide shows how to set guardrails so AI agents can work unattended without touching anything they shouldn't. You need an AI coding agent such as Claude Code or Codex, a GitHub account, and a way to message yourself, such as Telegram.",
-    "1. Create a GitHub branch protection rule on main in your repository's settings, requiring a pull request before anything can be merged.",
-    "1. Give each agent its own working branch and instruct it to open a pull request when finished, so you are the only person who merges.",
-    "1. In your agent's settings (for Claude Code, the permissions file), deny delete commands and any database statement that removes rows.",
-    "1. Have the agent write drafts to a holding area, such as a Notion page or a Google Drive folder, instead of publishing to anything live.",
-    "1. Send yourself a Telegram message with the draft and an approve button, and publish through a scheduler such as Metricool only after you tap it.",
-    "1. Leave payment details and messaging accounts out of the agent's environment, and write the exact tasks it may do into its instructions file.",
-    "1. Run the agent on your own machine, and tell it never to paste emails, client names or numbers into web search or other online tools.",
-    "Watch out: A rule written only in the instructions can be ignored, so back each one with a real permission or a protected branch that the agent cannot override.",
+    "This page gives you the full rule set from the video: the five things your AI agents should be banned from doing, and how to enforce each one.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude Code, GitHub, Telegram",
+    "## The checklist",
+    "- Never write to main: every agent works on its own branch and opens a pull request, and you are the only one who merges. To check, look at your branch protection settings. If agents can push to main, turn on required pull requests and remove their merge rights.",
+    "- Never delete anything: not a file, not a row. To check, look at the permissions each agent holds. If it can delete, take that permission away and make it archive or flag items instead.",
+    "- Never post without your tap: agents draft, you approve. To check, confirm that nothing publishes until you press approve, for example from a Telegram message on your phone. If anything goes out on its own, remove the publish permission from the agent and keep it only on the approval step.",
+    "- Never pay and never message a person, unless you asked for that exact thing: to check, search each agent's tools for payment and messaging access. If an agent has either, remove it, then grant it back for one named task at a time.",
+    "- Your data never leaves your PC: emails, clients and numbers never go into a search box or an outside service. To check, read what each agent can send over the network. If it can reach outside services with your data, switch off that tool or restrict it to local files.",
+    "## Why it works",
+    "Agents are fast and tireless, but they cannot judge what is risky. Rules remove the risky actions entirely, so a mistake is a draft you reject, not damage you repair. In the video, 24 agents ran overnight and produced one draft pull request with zero writes to main. That is the result of the rules, and it lets you sleep while they work.",
+    "## How to set it up",
+    "1. Write the five rules in plain sentences in a rules file that Claude Code reads at the start of every session.",
+    "1. In GitHub, protect main so changes can only arrive through a pull request that you merge.",
+    "1. Give each agent only the permissions its job needs, with no delete, no payments and no messaging by default.",
+    "1. Route every outward action, such as a post or a message, through a draft that waits for your approval, and send that draft to your phone with Telegram.",
+    "1. Keep your emails, client details and numbers in local files, and switch off any tool that sends them to a search box or outside service.",
+    "1. Run one agent on a small task overnight and check the morning result: a draft pull request, nothing on main, nothing deleted.",
+    "1. Add agents one at a time, and re-run the checklist each time you give one a new tool.",
+    "Watch out: a rule written only in a prompt is a request, not a guard. Back every rule with a real permission setting, so the agent cannot break it even if it tries.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up guardrails for AI coding agents that run unattended. I use <agent tool, e.g. Claude Code or Codex>, <code host, e.g. GitHub>, and <messaging app, e.g. Telegram> on <operating system>.\nBuild the following and return the exact settings and files:\n1. A branch protection setup so no agent can write to <main branch name> and every change arrives as a pull request I merge myself.\n2. A permissions or settings file for the agent that denies deleting files and deleting database rows, and denies any network request that sends my local data to search or web tools.\n3. An instructions file listing the only tasks the agent may do, and stating it must never pay for anything or message a person unless I ask for that exact thing.\n4. A draft-and-approve flow: the agent writes drafts to <draft location, e.g. a Notion page>, sends me a <messaging app> message with an approve option, and only publishes through <scheduler, e.g. Metricool> after I approve.\nExplain each rule in one sentence and say which parts are enforced by a real permission rather than by instruction alone. Ask me before assuming anything about my setup.\n```"
+    "```\nYou are helping me put guardrails around my AI agents. I use <your agent tool, for example Claude Code> and <your Git host, for example GitHub>, and I want approvals sent to <your approval channel, for example Telegram>.\nBuild a rule set with these five rules:\n1. Agents never write to main. Each opens a pull request and I merge.\n2. Agents never delete anything, whether a file or a database row. They archive or flag instead.\n3. Agents never publish without my approval. They draft, and I approve from my phone.\n4. Agents never pay and never message a person unless I asked for that exact action.\n5. My data stays on my machine. Nothing sensitive goes into a search box or an outside service.\nReturn: (a) a rules file I can place in my project, (b) the exact settings for branch protection and agent permissions in <your Git host>, (c) a simple approval flow for drafts using <your approval channel>, and (d) a checklist to test each rule with a safe dry run. My project is <describe your project>. Keep every step plain and explain why it matters.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812ea79bc006b11f3b59"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812ea79bc006b11f3b59",
+  "guideTitle": "Set five rules your AI agents can't break"
 }

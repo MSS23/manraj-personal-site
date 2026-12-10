@@ -15,7 +15,7 @@
     "1. Read the transcript before the error\n2. Only count answers from this run\n3. Find the file on disk\n4. Make the file pass your checks\n5. Cap the retries (mine: 3 for an empty reply), then get warned",
     "A pass proves the file exists. It still needs a review. Save this for your next failed run.",
     "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai",
-    "Follow @manrajtalks"
+    "Comment PROOF and I'll send you the five checks and the build prompt. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -30,17 +30,30 @@
   },
   "slides": [],
   "cover": "/notes/claude-code-agent-39-failures-all-39-finished-motion/cover.jpg",
-  "views": 655,
+  "views": 668,
   "guide": [
-    "1. Start every headless Claude Code run with your own session ID, ask for JSON output, and record the start time: claude -p \"<task>\" --session-id <new uuid> --output-format json",
-    "1. When a run exits with an error or returns nothing, open that session's transcript before you retry. Claude Code keeps one JSONL file per session.",
-    "1. Accept a recovered answer only if it is an assistant message that ended its turn (stop_reason \"end_turn\") and was written after this run started.",
-    "1. If the job should make a file, look for the file itself. A reply that says done with no file is a failed run.",
-    "1. Run checks a script can decide. For my videos: no black ending (ffmpeg's blackdetect filter finds it), and captions that name a comment keyword and carry a written guide.",
-    "1. If there is still no result, retry a limited number of times (mine: 3 for an empty reply, 1 for other failures), then send yourself one message, for example on Telegram, and stop.",
-    "Watch out: a pass proves the work exists, not that it is good, so review it before it goes out. Claude Code also deletes old transcripts (30 days by default), so check soon after the run.",
+    "You get five checks that tell you whether a run your Claude Code agent reported as failed had already finished, plus a prompt to build them into your own setup.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude Code, a script or scheduler that launches your agent runs, a way to message your phone",
+    "## The checklist",
+    "- Read the transcript before the error: Open the session transcript and look at what was written just before the error. In the case behind the video, every one of 39 reported failures had a final answer written 3 to 6 seconds before the error. If the answer is there, treat the run as finished and look at the output, not the error.",
+    "- Only count answers from this run: Compare each answer's timestamp with the time this run started, and ignore anything older. If you skip this, an answer left over from an earlier run makes a failed run look finished.",
+    "- Find the file on disk: Check that the file the run was meant to produce exists where you expect it. A run that says it is done with no file on disk is a failure, so mark it failed and retry.",
+    "- Make the file pass your checks: Run your own tests on the file before you accept it. For a video, that was no black ending, a keyword set and a guide attached. If the file fails, treat the run as failed.",
+    "- Cap the retries, then get warned: Allow a fixed number of retries for each kind of failure. The video used 3 for an empty reply. After the last retry, stop and send yourself a message on your phone.",
+    "## Why it works",
+    "An error status tells you how the run ended, not what it produced. Checking the transcript, the file and the file's contents tells you whether the job is done, whatever the status says. The retry cap and the alert stop one stuck run from looping or failing silently.",
+    "## How to set it up",
+    "1. Find where Claude Code stores its session transcripts and make your script able to read the latest one for each run.",
+    "1. Record the start time of every run, so your script can discard any answer written before it.",
+    "1. After an error, make your script read the transcript for a final answer written during this run before it decides to rerun.",
+    "1. Name the exact file each run must produce, and make your script look for it on disk.",
+    "1. Write a small set of pass or fail tests for that file, and run them before you mark the run as done.",
+    "1. Add a retry counter for each failure type, with a cap such as 3 for an empty reply.",
+    "1. Send a message to your phone when a cap is reached, so you hear about the stuck run.",
+    "Watch out: A pass only proves the file exists and meets your tests. It does not prove the work is good, so keep a human review of the result.",
     "## Prompt to build your own",
-    "```\nBuild a result checker for my scheduled <Claude Code or Codex> jobs in <language>, running on <operating system>. Each job starts with its own session ID and a recorded start time. When a run exits with an error or returns nothing, read that session's transcript and accept only a final assistant answer, with the turn ended, written after the start time. If the job should create <file type>, confirm the file exists, was written during this run and passes these checks: <your checks>. Otherwise retry at most <number> times, then send one alert to <Telegram or email> and stop. Never rerun a job whose output already passed. Return the code, one small test for each failure case, and the steps to add it to my current scheduler.\n```"
+    "```\nYou are helping me add a \"did it really fail?\" gate to my automation. My setup: I launch Claude Code runs from <my scheduler or script, e.g. a Python script>, and each run must produce <the file, e.g. a rendered video> at <expected path>. Build the gate so that, when a run reports an error, it does the following in order.\n1. Read the latest Claude Code session transcript and look for a final answer written before the error.\n2. Ignore any answer with a timestamp earlier than this run's start time.\n3. Check that <expected path> exists on disk.\n4. Run these checks on the file: <my checks, e.g. no black ending, keyword set, guide attached>.\n5. If a check fails, retry. Allow at most <retry cap, e.g. 3> retries for an empty reply.\n6. When a cap is reached, send me a message on <my phone channel>.\nMark the run as done only when steps 1 to 4 all pass. Write the code in <my language>, keep it small, add one test for each step, and return the files and how to run them.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481d4a367f6f754629ab1"
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481d4a367f6f754629ab1",
+  "guideTitle": "Stop your agent re-running finished work"
 }

@@ -8,10 +8,8 @@
   "pillar": "Claude & skills",
   "hook": "I wanted to use my old laptop and it was really struggling to work until I actually got Claude to clean up my laptop",
   "keyword": "clean up my laptop with Claude",
-  "summary": "Clean up my laptop with Claude: I used Claude in the terminal to sort the files on my old laptop and my Google Drive. Nothing is auto-deleted: a 'To Be Deleted' folder holds files I review and delete myself.",
-  "body": [
-    "Clean up my laptop with Claude: I used Claude in the terminal to sort the files on my old laptop and my Google Drive. Nothing is auto-deleted: a 'To Be Deleted' folder holds files I review and delete myself."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7697204201360739606",
@@ -21,17 +19,30 @@
   "cover": "/notes/clean-up-my-laptop-with-claude/cover.jpg",
   "views": 359,
   "guide": [
-    "Use Claude Code in a terminal to sort the files on an old laptop and a Google Drive, while keeping a folder of files you review and delete yourself. You need Claude Code installed, a laptop with files to sort, and Google Drive for desktop so your Drive appears as a normal folder.",
-    "1. Install Claude Code from Anthropic and open a terminal in the folder you want tidied, such as Documents or Downloads.",
-    "1. Install Google Drive for desktop so your Drive shows up as a folder on the laptop that Claude Code can read.",
-    "1. Ask Claude Code to list what is there first: file types, sizes, duplicates and anything it cannot identify, without moving anything yet.",
-    "1. Create a folder called \"To Be Deleted\" and tell Claude Code to move files it thinks are junk or duplicates into it rather than deleting them.",
-    "1. Ask Claude Code to sort the remaining files into clear folders by type or project, and to explain each rule before it applies it.",
-    "1. Repeat the same process on your external hard drives, one at a time, with each drive plugged in.",
-    "1. Open \"To Be Deleted\" yourself, look through it, and delete what you are sure about.",
-    "Watch out: never give Claude Code permission to delete files, because the \"To Be Deleted\" folder is what keeps every final decision with you.",
+    "This page gives you a prompt to paste into Claude in the terminal. It sorts the files on your computer and your Google Drive without deleting anything itself.",
+    "At a glance: 20 minutes · Beginner · You need: Claude Code, a terminal, Google Drive",
+    "## What you are building",
+    "You open Claude in the terminal and point it at the places your files live, such as your computer, your hard drives and your Google Drive. Claude sorts what it finds and moves anything that looks unneeded into a folder called To Be Deleted. You review that folder and delete from it yourself.",
+    "## The pieces",
+    "- Claude Code: reads your folders and does the sorting from the terminal.",
+    "- Terminal: where you start Claude and give it the prompt.",
+    "- Google Drive: one of the places Claude sorts, alongside the files on your computer.",
+    "- Hard drives: where older files often pile up. Include them if you want them sorted too.",
+    "- To Be Deleted folder: holds everything Claude thinks you can lose, so you make the final call.",
+    "## Why it works",
+    "Messy files stay messy because sorting them by hand is slow and you do not remember what half of them are for. Claude can read the names and contents quickly and make a first pass. Because it only moves files into a folder you check, a wrong guess costs you nothing.",
+    "## How to set it up",
+    "1. Create a folder called To Be Deleted in a place you can easily find.",
+    "1. Decide which locations to clean: your computer, your hard drives and your Google Drive.",
+    "1. Open the terminal and start Claude Code.",
+    "1. Paste the prompt below, filling in your locations and the folder you made.",
+    "1. Let Claude sort the files and read what it plans to move before you approve it.",
+    "1. Open the To Be Deleted folder and look through it.",
+    "1. Delete files from that folder yourself, and move back anything you want to keep.",
+    "Watch out: never let Claude delete files directly. Keep every removal as a move into To Be Deleted, and do the deleting yourself.",
     "## Prompt to build your own",
-    "```\nYou are helping me tidy my files safely. I use <Windows or Mac> and I am working in the folder <folder path>. My Google Drive is available on this machine through Google Drive for desktop at <Drive folder path>.\nDo the following in order, and stop for my approval after each stage:\n1. Scan the folder and report file types, total sizes, obvious duplicates and files you cannot identify. Move nothing.\n2. Create a folder called \"To Be Deleted\" inside <folder path>. Propose which files belong there (duplicates, installers, temporary files, anything clearly junk) and wait for my yes.\n3. Move approved files into \"To Be Deleted\". Never delete, overwrite or rename anything permanently.\n4. Propose a simple folder structure for the remaining files, explain the rule behind each folder, then move the files once I approve.\nConstraints: no deletion commands of any kind, keep a log of every move so I can undo it, and ask me about any file you are unsure of. At the end, return a summary of what moved where and how much space is now sitting in \"To Be Deleted\".\n```"
+    "```\nYou are helping me clean up my files. I use Claude Code in the terminal. My files are in these places: <folders on my computer>, <hard drive locations> and <Google Drive location>.\nGo through these locations and sort the files so they are easy to find. Group them into clear folders by type or purpose, using names that make sense to me. Where you cannot tell what a file is for, say so instead of guessing.\nImportant rule: never delete anything. Move any file that looks unneeded, such as duplicates, old downloads or junk, into a folder called \"To Be Deleted\" at <path to To Be Deleted folder>. I will review that folder and delete files myself.\nBefore moving anything, show me a short plan of what you will sort and what you will put in To Be Deleted, and wait for my approval. When finished, return a summary listing the folders you created, how many files went into To Be Deleted, and anything you were unsure about.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ce9031c1eab2229e00"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ce9031c1eab2229e00",
+  "guideTitle": "Clean up your laptop and Drive safely"
 }

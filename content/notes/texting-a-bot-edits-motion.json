@@ -13,7 +13,7 @@
     "Edit reels from your phone with a Telegram bot: stop editing at a desk.",
     "I drop raw clips in Google Drive, a Hermes bot picks them up and runs my Claude video-editing skill, 3 reels at once. Telegram pings me the time left, and if I don't like one I text back and it re-edits. The catch: my PC has to stay on.",
     "I'm Manraj Sidhu, AI developer, and this is the real setup.\nBuilt with @claudeai",
-    "Follow @manrajtalks"
+    "Comment HERMES for the setup. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -30,18 +30,30 @@
   "cover": "/notes/texting-a-bot-edits-motion/cover.jpg",
   "views": 345,
   "guide": [
-    "This lets you drop raw clips in a cloud folder and get edited reels back in a chat app, without sitting at a desk. You need a computer that stays switched on, Google Drive, a Telegram account, Claude Code, ffmpeg and an open-source agent framework such as Hermes Agent.",
-    "1. Install Google Drive for desktop on the always-on computer, and make one folder for raw clips that syncs to your phone.",
-    "1. Create a Telegram bot with BotFather, which gives you a bot token, and message it once so it knows your chat.",
-    "1. Install an open-source agent framework such as Hermes Agent and connect it to your Telegram bot, so messages you send reach the agent and its replies come back.",
-    "1. Write a Claude Code skill (a saved instruction file) that tells Claude how to edit a reel: cut dead air, add captions, export vertical video with ffmpeg.",
-    "1. Tell the agent to watch the Drive folder, and to run the skill on each new clip or batch, with several edits running in parallel.",
-    "1. Have the agent send Telegram progress messages with the time left, then the finished reel when it's done.",
-    "1. Reply in the same chat with what you want changed, such as \"cut the intro\" or \"bigger captions\", and have the agent re-run the edit with that note.",
-    "1. Finish in CapCut or your scheduler, for example Metricool, if you want a sound or a post time.",
-    "Watch out: the whole chain only runs while the computer is on, awake and online, so the agent stops when it sleeps and clips wait until it wakes.",
+    "This page gives you the setup for editing reels from your phone with a Telegram bot, so you stop editing at a desk. You drop raw clips in, and finished reels come back.",
+    "At a glance: 2 hours · Advanced · You need: Google Drive, Telegram, Hermes, Claude Code, a computer that stays on",
+    "## What you are building",
+    "Raw clips land in a Google Drive folder, and a Hermes bot on your computer notices them and runs a Claude video-editing skill. Telegram keeps you updated while it works, and your replies there send changes back to the bot.",
+    "## The pieces",
+    "- Google Drive: the drop point where you put raw clips from your phone.",
+    "- Hermes: the bot that watches the folder, starts the edits and talks to you.",
+    "- Claude Code: runs your video-editing skill, which turns the raw clips into a finished reel.",
+    "- Telegram: your control panel, where the bot reports the time left and takes your change requests.",
+    "- Your computer: does the actual editing, so it has to be on.",
+    "## Why it works",
+    "Editing is a repeatable set of decisions, so you write those decisions down once as a skill. A bot then runs the skill without you, and Telegram gives you a way to approve or correct the result from anywhere. Because the work happens on your computer, your phone only needs to send clips and messages.",
+    "## How to set it up",
+    "1. Create a Google Drive folder for raw clips, one you can reach from your phone.",
+    "1. Write a video-editing skill for Claude Code that turns a set of raw clips into one finished reel.",
+    "1. Install Hermes on your computer and connect it to Telegram with a bot.",
+    "1. Tell Hermes to watch the Drive folder and run your editing skill whenever new clips arrive.",
+    "1. Allow it to edit three reels at the same time, so a batch of clips does not queue up.",
+    "1. Have Hermes message you in Telegram with the time left on each reel.",
+    "1. Reply in Telegram with what to change on a reel you do not like, and let the bot re-edit it.",
+    "Watch out: your computer has to stay on, because the editing runs there. If it sleeps or shuts down, nothing gets edited.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a phone-controlled video editing workflow. I work on <Windows/Mac/Linux> and have Google Drive for desktop, Telegram, ffmpeg and <Claude Code / ChatGPT Codex> installed. My raw clips will land in a synced Drive folder called <folder name>.\nBuild this:\n1. A Claude Code skill (or equivalent instruction file) that edits a raw clip into a vertical 9:16 reel: remove silence and dead air, add word-level captions, and export with ffmpeg. My style is <describe: caption look, length limit, music or silent>.\n2. An agent script, using <Hermes Agent / another open-source agent framework>, that watches the Drive folder and runs the skill on each new clip. Allow up to <3> edits at once.\n3. A Telegram bot integration, using my bot token stored in an environment variable and restricted to my chat id only, that sends me progress with an estimated time left and delivers the finished file.\n4. A feedback path: if I reply with changes, re-run the edit with my note and send the new version, keeping the old one.\nNever hard-code secrets. Log errors and message me on failure. Return the full file list, setup steps, and a short test plan using one sample clip.\n```"
+    "```\nHelp me build a system that edits video reels from my phone.\nSetup I have: a Google Drive folder for raw clips, a Telegram account, Claude Code, and a computer that stays on.\nBuild this:\n1. A Claude Code skill that takes raw clips and produces one finished reel. Ask me for my editing rules (captions, cuts, length, <my style notes>) and write them into the skill.\n2. A Hermes bot connected to Telegram that watches <my Google Drive folder> and runs the skill when new clips appear.\n3. Support for editing up to three reels at the same time.\n4. Telegram messages that tell me the time left on each reel.\n5. A way for me to reply in Telegram with changes, which makes the bot re-edit that reel.\nConstraints: keep secrets such as tokens in environment variables, not in code. Tell me clearly that the computer must stay on.\nReturn: a step by step setup guide, the skill file, the bot configuration, and a short test I can run with one sample clip.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812fb34ce955f03c0420"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4812fb34ce955f03c0420",
+  "guideTitle": "Edit reels from your phone with Telegram"
 }

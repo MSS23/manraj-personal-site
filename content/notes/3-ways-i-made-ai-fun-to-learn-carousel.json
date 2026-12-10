@@ -7,7 +7,7 @@
   "episode": null,
   "pillar": "Building in public",
   "hook": "3 ways I made AI fun to learn",
-  "keyword": "BUILD",
+  "keyword": "PROCESS",
   "summary": "",
   "body": [],
   "tags": [],
@@ -18,6 +18,24 @@
   "slides": [],
   "cover": null,
   "views": 717,
-  "guide": null,
-  "guideUrl": null
+  "guide": [
+    "This page shows you three ways to use AI inside any process you already run, so you can pick the right one for each step.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Claude Code, a process you repeat, a notes app",
+    "## The takeaway",
+    "Any process is a chain of steps, and AI can sit in a step in three ways. It can do the step for you, help you do it, or check it once it is done. Most people use AI in one way only. Matching the way to the step is what makes the result reliable.",
+    "## Why it works",
+    "A process fails at specific steps, not everywhere. When you look at each step on its own, you can see whether it needs speed, judgement or a second pair of eyes, and give AI the role that fits. You keep control of the steps that matter and hand off the ones that only cost you time.",
+    "## Try it this week",
+    "1. Write your process as a plain list of steps, one line each, in a notes app.",
+    "1. Mark each step as repetitive, needs your judgement, or needs a check.",
+    "1. For repetitive steps, ask ChatGPT or Claude Code to do the step from a clear input and return a fixed format.",
+    "1. For judgement steps, ask the assistant for a draft or options, then you decide and edit.",
+    "1. For checking steps, give the assistant the finished output and a short list of what must be true, then ask it to flag anything that fails.",
+    "1. Run the whole process once with all three roles, then keep the roles that saved time and drop the rest.",
+    "Watch out: do not let AI do a step that needs your judgement without reviewing the result, because a confident wrong answer travels down the rest of the process.",
+    "## Prompt to build your own",
+    "```\nYou are a process analyst. I will describe a process I repeat. Your job is to show me where AI can help in three ways: doing a step for me, helping me do a step, and checking a step once it is done.\nMy process: <describe your process, one step per line>\nMy tools: <ChatGPT, Claude Code, or other tools I already have>\nMy constraints: <time I have, data I cannot share, steps that must stay manual>\nDo this:\n1. Rewrite my process as a numbered list of steps.\n2. Label each step Do, Help or Check, and give one sentence on why.\n3. For each step you labelled Do or Check, write the exact prompt I can paste, with placeholders in <angle brackets>.\n4. For each step you labelled Help, say what draft or options to ask for and what I should decide myself.\n5. List the one step where a mistake would cost me most, and how I should review it.\nReturn a table of steps and labels, then the prompts. Keep it short and plain.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48118b338c7c3a0eaee6f",
+  "guideTitle": "Find three places AI fits any process"
 }

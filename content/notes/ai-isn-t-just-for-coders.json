@@ -13,7 +13,8 @@
     "How I use Claude AI for everyday tasks (no coding needed) 👇",
     "AI shouldn't only be for developers. Here are 3 ways I use it for normal life admin:",
     "1. Google Drive clean-up. Claude's Google Drive connector sorted my mess into folders and flagged files to review before deleting.\n2. Notion dashboard. Claude connects to Notion, so I just talk to it and it tidies my content and planning pages.\n3. Email triage. Claude reads my inbox and pulls out what actually needs a reply, so mornings feel a lot lighter.",
-    "Bonus: I talk to it with Wispr Flow instead of typing."
+    "Bonus: I talk to it with Wispr Flow instead of typing.",
+    "Comment CLAUDE and I'll send you how I set it up."
   ],
   "tags": [],
   "links": {
@@ -24,16 +25,30 @@
   "cover": "/notes/ai-isn-t-just-for-coders/cover.jpg",
   "views": 441,
   "guide": [
-    "Use Claude's connectors to hand three everyday admin jobs (Google Drive tidying, a Notion dashboard clean-up and email triage) to an assistant you talk to; you need a Claude account, a Google account, a Notion workspace and, optionally, Wispr Flow for voice.",
-    "1. Open Claude and turn on the Google Drive connector in its connector settings, signing in with the Google account you want it to read.",
-    "1. Connect the Notion connector the same way, and share with it only the pages you want tidied.",
-    "1. Ask Claude to sort a messy Drive folder into folders and to list the files you should review before deleting, rather than deleting anything.",
-    "1. Ask Claude to tidy your Notion content and planning pages, for example merging duplicates, grouping related pages and naming them clearly.",
-    "1. Connect your email through Claude's Gmail connector, then ask it to read your inbox and list the messages that need a reply.",
-    "1. Install Wispr Flow and speak your instructions to Claude instead of typing them.",
-    "Watch out: Have Claude flag files for review and never delete them itself, and check each change before you accept it.",
+    "This page shows you how to set Claude up to clean up your Google Drive, tidy your Notion dashboard and sort your email, with no coding.",
+    "At a glance: 30 minutes · Beginner · You need: Claude, Wispr Flow, Google Drive, Notion, an email account",
+    "## What you are building",
+    "You speak a request into Wispr Flow, and it types the request into Claude. Claude then uses its connections to Google Drive, Notion and your email to do the work. You do not write any code.",
+    "## The pieces",
+    "- Claude: the assistant you give instructions to. It carries out the work through its connections.",
+    "- Google Drive connector: lets Claude see your files and sort them into folders. It also flags files for you to review before anything is deleted.",
+    "- Notion connection: lets Claude read your workspace and clean up your content and planning pages while you talk to it.",
+    "- Email connection: lets Claude read your inbox and pull out the messages that need a reply.",
+    "- Wispr Flow: lets you speak to your computer instead of typing. Saying \"I need this done this way\" is quicker than writing it out.",
+    "## Why it works",
+    "Claude can only help with what it can reach. The connections give it the same view of your files, pages and inbox that you have, so you can ask for a result in plain words instead of doing each step by hand. Speaking your request lets you give more detail, and more detail gives a better first attempt.",
+    "## How to set it up",
+    "1. Open Claude and find its connections for Google Drive, Notion and your email, then switch on each one you want to use.",
+    "1. Install Wispr Flow so you can speak your requests instead of typing them.",
+    "1. For Drive, ask Claude to put your files into folders and to flag anything that looks like it should be deleted, so you can review it later.",
+    "1. Look through the flagged files yourself, then decide what to delete.",
+    "1. For Notion, tell Claude what the workspace is for, such as content or planning, and ask it to tidy your dashboard.",
+    "1. For email, ask Claude to read your inbox and list the messages that need a reply.",
+    "1. Work through that list the next morning, starting with the messages Claude pulled out.",
+    "Watch out: Claude flags files to review and does not delete them for you, so always check the flagged list yourself before anything is removed.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up Claude to handle everyday admin without any coding. I use <Google Drive / Notion / Gmail> and I want to work by talking, using <Wispr Flow or typing>.\nGive me a short, numbered plan for three jobs:\n1. Tidy a messy Google Drive folder called <folder name> into sensible folders, and list files I should review before deleting. Do not delete or move anything until I approve the list.\n2. Clean up my Notion workspace for <what the pages are used for, for example content planning>, merging duplicates and naming pages clearly, with a summary of the changes before you make them.\n3. Read my inbox from <time period> and list only the emails that need a reply, with one line on why each does.\nFor each job, tell me which Claude connector to switch on, which permissions to grant and which to withhold, and the exact first message to say to Claude. Keep the language plain, assume I have never coded, and finish with a short checklist for reviewing Claude's work before I accept it.\n```"
+    "```\nYou are my everyday admin assistant. I am not a developer, so keep every instruction in plain English and show me each step.\nI use <Google Drive / Notion / email provider> and want to connect them to <Claude or ChatGPT>. I will give instructions by voice using <Wispr Flow or typing>.\nBuild me a simple routine for three jobs:\n1. Google Drive: sort my files in <folder name> into sensible folders, and list any files I should review before deleting. Never delete anything yourself.\n2. Notion: tidy my <page or dashboard name>, which I use for <content, planning or finances>, and show me what you plan to change before you change it.\n3. Email: read my inbox and list the messages that need a reply, most urgent first, with one line on why each matters.\nConstraints: ask me before making any change that cannot be undone. Keep the routine short enough to repeat each week.\nReturn: the exact connections I need to switch on, a ready-to-use request for each job, and a checklist I can follow each morning.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48168af50d033aa9a04cd"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48168af50d033aa9a04cd",
+  "guideTitle": "Let Claude tidy your Drive, Notion and inbox"
 }

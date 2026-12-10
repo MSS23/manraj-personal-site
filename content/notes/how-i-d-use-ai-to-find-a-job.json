@@ -1,0 +1,55 @@
+{
+  "slug": "how-i-d-use-ai-to-find-a-job",
+  "title": "How I'd use AI to find a job",
+  "kind": "reel",
+  "date": "2026-12-08",
+  "series": null,
+  "episode": null,
+  "pillar": "Career & tech",
+  "hook": "If I was looking for a job and I needed AI to help me, this is what I would do. (on screen: how I'd use AI to find a job)",
+  "keyword": "HUNT",
+  "summary": "AI to find a job: here's what I'd do if I was looking.\nGive an agent like Grokbot, Muse or Instinct your CV and the job you want, and let it do the research.",
+  "body": [
+    "AI to find a job: here's what I'd do if I was looking.\nGive an agent like Grokbot, Muse or Instinct your CV and the job you want, and let it do the research.",
+    "1. Share your CV, what you do now and the job you're after\n2. Ask what you should learn and be up to date on\n3. Ask for matching job applications, the full list and the links\n4. Have it tailor your CV for each job and send you the lot",
+    "Save this for your next application.\nI'm Manraj Sidhu, AI developer.\nComment HUNT for the prompt. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "jobsearch",
+    "aiagents",
+    "careeradvice",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dgr2kA9thC9/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7716887143284526358"
+  },
+  "slides": [],
+  "cover": "/notes/how-i-d-use-ai-to-find-a-job/cover.jpg",
+  "views": 486,
+  "guide": [
+    "This page gives you the prompt for using AI to find a job: share your CV, learn what to brush up on, get matching jobs with links and have your CV tailored for each one.",
+    "At a glance: 30 minutes · Beginner · You need: your CV, the job title you want, an AI agent such as Grokbot, Muse or Instinct",
+    "## The prompts",
+    "### Start here: research what to learn and where to apply",
+    "```\nTake a look at my CV, attached.\nContext on what I do now: <your current role and experience>.\nI am looking for this job: <job title>.\nLocation or remote preference: <where you want to work>.\n1. What do you think I should learn, and what should I be up to date on for this role?\n2. Find job openings I can apply to that match my CV.\n3. Give me the full list in a file, with the company, job title and link for each.\nOnly include openings you have found a real link for. If you cannot browse the web, tell me.\n```",
+    "### Next: tailor your CV for each job",
+    "```\nUsing the job list you made and my original CV, create a tailored version of my CV for each job.\nReorder and reword my real experience to match each advert. Do not invent skills, employers, dates, qualifications or results. If a job asks for something I do not have, list it as a gap.\nSend me an attachment containing the job list with links and the matching CV for each job.\n```",
+    "## Why it works",
+    "The agent does the slow research, so your time goes on choosing and applying. Giving it your CV, your context and a named job lets it match openings to you, and a CV per job speaks to what each advert asks for.",
+    "## How to set it up",
+    "1. Open an AI agent such as Grokbot, Muse or Instinct and share your CV.",
+    "1. Tell it what you do now and name the job you are looking for.",
+    "1. Paste the first prompt to find out what to learn and to get matching jobs with links.",
+    "1. Check the file, open each link and remove jobs that are closed or unsuitable.",
+    "1. Paste the second prompt to get a tailored CV for each remaining job.",
+    "1. Read every CV, then send your email applications with the right one attached.",
+    "1. Test whether your agent can fill in website forms such as Workday, and check each entry before anything is submitted.",
+    "Watch out: form filling on sites such as Workday is untested, so do not assume it works, and never send a CV you have not read.",
+    "## Prompt to build your own",
+    "```\nHelp me build a job hunting workflow using an AI agent. I have <ChatGPT with Codex or Claude Code>, my CV as <file type> and I am looking for <job title> in <location or remote>. My background: <what you do now>.\nThe workflow should:\n1. Read my CV and context.\n2. Tell me what to learn and keep up to date on for this role.\n3. Find matching job openings and save them to a file with company, title and link.\n4. Create a tailored CV for each job from my real experience only.\n5. Give me all the CVs and the job list together, with a draft application email for each.\nConstraints: invent nothing about me, include only links you have checked, and do not send or submit anything without my approval. Treat filling in website application forms as an experiment to test separately.\nReturn the setup steps, the files or code needed and how to run it again next week.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481299c21e3d6c1bf8142",
+  "guideTitle": "Run your job hunt with an AI agent"
+}

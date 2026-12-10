@@ -48,5 +48,6 @@
     "1. Batch, then forget about it",
     "1. Save this one"
   ],
-  "guideUrl": null
+  "guideUrl": null,
+  "guideTitle": ""
 }

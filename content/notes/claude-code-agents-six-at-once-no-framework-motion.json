@@ -1,0 +1,57 @@
+{
+  "slug": "claude-code-agents-six-at-once-no-framework-motion",
+  "title": "Claude Code agents: six at once, no framework",
+  "kind": "motion",
+  "date": "2026-11-30",
+  "series": "Agent Notes",
+  "episode": null,
+  "pillar": "Claude & skills",
+  "hook": "Six Claude Code agents need no framework.",
+  "keyword": "PARALLEL",
+  "summary": "Claude Code agents in parallel: decide who owns which file first.",
+  "body": [
+    "Claude Code agents in parallel: decide who owns which file first.",
+    "Six terminal windows, one session in each, gives you six workers at the same time. The setup that matters is the boundary: one job and one set of files per session.",
+    "1. Cut the job into pieces that don't wait on each other\n2. Give every piece a terminal and a Claude Code session\n3. Fence off the files each session may touch\n4. Short on windows? Ask your prompt for a swarm of agents\n5. Check the merged work and ask who changed what",
+    "Heads up: a tool without sub-agents answers as a single agent, so stick to separate terminals there. Save this for your next big job.",
+    "I'm Manraj Sidhu, AI developer, and this is the real build.\nBuilt with @claudeai",
+    "Comment PARALLEL and I'll send you the swarm prompt, file rules included. Follow @manrajtalks"
+  ],
+  "tags": [
+    "ai",
+    "aiagents",
+    "claudecode",
+    "subagents",
+    "manrajtalks"
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgYA8sjywbb/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7714027125560462614"
+  },
+  "slides": [],
+  "cover": "/notes/claude-code-agents-six-at-once-no-framework-motion/cover.jpg",
+  "views": 709,
+  "guide": [
+    "This page shows you how to run six Claude Code agents at the same time, using only Claude Code and no agent framework.",
+    "At a glance: 30 minutes · Intermediate · You need: Claude Code",
+    "## What you are building",
+    "One Claude Code session acts as the lead. It hands six separate tasks to six agents, which work at the same time. Each agent reports back to the lead, and the lead combines the results.",
+    "## The pieces",
+    "- Claude Code (lead session): receives your goal, splits it into six tasks and starts the agents.",
+    "- Claude Code agents (six): each takes one task, works on it alone and returns its result to the lead.",
+    "## Why it works",
+    "Six independent tasks do not need to wait for each other, so running them together takes about as long as the slowest one. Claude Code already has agents built in, so you do not need a framework to route messages or track state. The lead holds the plan, and each agent holds only its own task.",
+    "## How to set it up",
+    "1. Open Claude Code in the project you want the agents to work on.",
+    "1. Write down your goal, then split it into six tasks that do not depend on each other.",
+    "1. Write each task as one clear instruction with a defined result, such as a summary, a list or a changed file.",
+    "1. Ask Claude Code to start one agent for each task and to run all six at the same time.",
+    "1. Let the agents finish, then read what each one returned.",
+    "1. Ask the lead session to combine the six results and flag anything that conflicts.",
+    "Watch out: if two tasks need to edit the same file, they are not independent. Merge them into one task, or run them one after the other.",
+    "## Prompt to build your own",
+    "```\nYou are helping me run several Claude Code agents in parallel, with no agent framework.\nMy goal: <describe the overall goal>.\nMy project: <describe the project and where it lives>.\nThe tool I have: Claude Code only.\nDo this:\n1. Split the goal into six tasks that do not depend on each other and do not edit the same files.\n2. For each task, write a one-paragraph instruction for an agent. Include what to do, what to leave alone and what result to return.\n3. Start one Claude Code agent per task, all six at the same time.\n4. When all six finish, combine their results into one summary. List anything that conflicts or needs my decision.\nConstraints: do not add any framework or extra tool. If two tasks would touch the same file, merge them or tell me before starting. Return the six task instructions first and wait for my approval before running them.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e4813e9a57fa8b489e49bd",
+  "guideTitle": "Run six Claude Code agents at once"
+}

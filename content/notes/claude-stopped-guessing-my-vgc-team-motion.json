@@ -8,9 +8,9 @@
   "pillar": "Pokémon VGC",
   "hook": "How do you stop AI guessing your Pokémon VGC team? Give Claude real calculators.",
   "keyword": "BUILD",
-  "summary": "How do you stop AI guessing your Pokémon VGC team? Give Claude real calculators.\nI built 157 tools (vgc-mcp, live as Manny VGC Calc): it finds the three threats my team loses to, shows who outspeeds who, checks real usage, breaks down my replays, fixes one spread with exact EVs and writes the lead pair and game plan. You still choose the team.\nI'm Manraj Sidhu, AI developer, and this is my real VGC stack.\nBuilt with @claudeai\nFollow @manrajtalks",
+  "summary": "How do you stop AI guessing your Pokémon VGC team? Give Claude real calculators.\nI built 157 tools (vgc-mcp, live as Manny VGC Calc): it finds the three threats my team loses to, shows who outspeeds who, checks real usage, breaks down my replays, fixes one spread with exact EVs and writes the lead pair and game plan. You still choose the team.\nI'm Manraj Sidhu, AI developer, and this is my real VGC stack.\nBuilt with @claudeai\nComment VGC and I'll send you the server link. Follow @manrajtalks",
   "body": [
-    "How do you stop AI guessing your Pokémon VGC team? Give Claude real calculators.\nI built 157 tools (vgc-mcp, live as Manny VGC Calc): it finds the three threats my team loses to, shows who outspeeds who, checks real usage, breaks down my replays, fixes one spread with exact EVs and writes the lead pair and game plan. You still choose the team.\nI'm Manraj Sidhu, AI developer, and this is my real VGC stack.\nBuilt with @claudeai\nFollow @manrajtalks"
+    "How do you stop AI guessing your Pokémon VGC team? Give Claude real calculators.\nI built 157 tools (vgc-mcp, live as Manny VGC Calc): it finds the three threats my team loses to, shows who outspeeds who, checks real usage, breaks down my replays, fixes one spread with exact EVs and writes the lead pair and game plan. You still choose the team.\nI'm Manraj Sidhu, AI developer, and this is my real VGC stack.\nBuilt with @claudeai\nComment VGC and I'll send you the server link. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -27,17 +27,23 @@
   "cover": "/notes/claude-stopped-guessing-my-vgc-team-motion/cover.jpg",
   "views": 374,
   "guide": [
-    "Build a small app or site around something you already care about, using an AI coding assistant to do the heavy lifting. You need ChatGPT (Codex) or Claude Code, plus a free Vercel account and, if the app stores data, a free Supabase project.",
-    "1. Pick one thing you care about (travel, a collection, a local shop, your money, your wardrobe) and write one sentence on what the app should do for it.",
-    "1. List the two or three screens or features that sentence needs, and drop everything else.",
-    "1. Ask ChatGPT (Codex) or Claude Code to scaffold the app with those screens and run it on your computer.",
-    "1. If the app needs to remember things, such as a card collection or user posts, create a Supabase project and ask the assistant to connect it and create the tables.",
-    "1. Add one feature at a time and check it works before asking for the next, for example showing what each card in your collection is worth.",
-    "1. Publish it on Vercel so you can open it on your phone and share the link.",
-    "1. When you get stuck, paste the exact error message back into the assistant and ask it to explain the cause before it changes anything.",
-    "Watch out: do not start from \"I should learn AI\". Start from something you care about, because that is what keeps you going through the hard parts.",
+    "This page shows you how to learn AI by building things you already care about, instead of starting with a course.",
+    "At a glance: 2 hours to pick and start your first project · Beginner · You need: ChatGPT (Codex) or Claude Code, Vercel, Supabase",
+    "## The takeaway",
+    "The fastest way to learn AI is to build something you want to exist. A travel app, a tracker for a collection and a website for a favourite shop are three very different projects, and none of them starts with \"I should learn AI\". Each starts with something the builder already cares about. When the project matters to you, you keep going through the hard parts.",
+    "## Why it works",
+    "Courses teach tools in the abstract, so there is no reason to push past the first obstacle. A project you care about gives every new skill a purpose. You learn what you need, when you need it, and you finish because you want the result.",
+    "## Try it this week",
+    "1. Write down three things you care about, such as travel, collecting, food, finance or fashion.",
+    "1. Next to each one, note a small problem you have with it: something to track, explain, compare or choose.",
+    "1. Pick the one you would use yourself, and describe it in a single sentence.",
+    "1. Open ChatGPT (Codex) or Claude Code and ask it to plan the smallest first version.",
+    "1. Build that version, using Vercel to put it online and Supabase to store any data.",
+    "1. Show it to one person who shares the interest, then fix the first thing they trip over.",
+    "Watch out: do not start with a course or a tool to learn. Start with the project, and learn each tool only when the project needs it.",
     "## Prompt to build your own",
-    "```\nYou are my coding assistant. Help me build a small <web app or website> for <the thing I care about, for example my card collection, a local gelateria, travel plans>. I am <a beginner / have some coding experience> and I have <ChatGPT (Codex) or Claude Code>, a free Vercel account and <a Supabase project, or no database yet>.\nThe app should do this one thing: <one sentence describing the main job>. Start with only these screens or features: <screen or feature 1>, <screen or feature 2>, <screen or feature 3>. Do not add anything else yet.\nConstraints: keep the code simple and explain each step in plain English. Use a common stack such as Next.js. Store data in Supabase only if the app needs to remember things, and keep any keys out of the code by using environment variables. Build one feature at a time and tell me how to check each one works before moving on.\nReturn: the project structure, the commands to run it on my computer, the code for the first feature, and the steps to publish it on Vercel.\n```"
+    "```\nYou are a patient senior developer helping me learn AI by building something I care about. I am a beginner.\nMy interest: <topic I care about, for example travel, cards, food, finance, fashion>.\nThe problem I want to solve: <one sentence about something I would use myself>.\nTools I have: ChatGPT or Claude Code, a Vercel account and a Supabase account.\nDo the following:\n1. Suggest the smallest version of this project that I could finish in one weekend, and list what it will and will not do.\n2. Break it into 5 to 8 small steps, each one something I can finish in under an hour.\n3. For the first step, give me the exact instructions and any code, and explain in plain words why each part is there.\n4. Tell me which Vercel and Supabase settings I will need, and what to check to confirm it works.\nKeep the project small, avoid extra features, and explain any new term the first time you use it. Return the plan first, then wait for me to say I am ready for step one.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f5a030f0b670ee3c7a"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e4abb2fe03611412bb",
+  "guideTitle": "Learn AI by building what you love"
 }

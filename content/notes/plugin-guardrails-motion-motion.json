@@ -14,7 +14,7 @@
     "Our PRs kept landing with errors in them. The fix was one Claude plugin: a backpack of tools and rules Claude loads every session. Now every commit triggers it, it verifies and checks that everything works, and only then does the PR go up.",
     "Plugins are guardrails. The code is correct before anyone else has to review it.",
     "I'm Manraj Sidhu, AI developer, and this is the real setup my team uses.\nBuilt with @claudeai @github",
-    "Which plugin would you build?\nFollow @manrajtalks"
+    "Which plugin would you build? Comment PLUGIN with your idea.\nFollow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -31,17 +31,27 @@
   "cover": "/notes/plugin-guardrails-motion-motion/cover.jpg",
   "views": 352,
   "guide": [
-    "A Claude Code plugin that checks every commit before the pull request goes up. You need Claude Code, a GitHub repository and a few minutes to write your checks.",
-    "1. Decide what \"correct\" means for your project: the tests, the linter, the type check and any rules your team keeps repeating in reviews.",
-    "1. Write those checks as a Claude Code plugin, a bundle of instructions, commands and tools that Claude loads at the start of every session.",
-    "1. Add a Claude Code hook that fires the plugin whenever Claude makes a commit.",
-    "1. Have the plugin run your checks, read the output and fix what fails, then re-run until everything passes.",
-    "1. Stop the pull request being opened until the checks pass, using the hook or a rule in the plugin.",
-    "1. Open the pull request on GitHub with the GitHub CLI once the commit is clean.",
-    "1. Share the plugin with your team so everyone gets the same checks.",
-    "Watch out: the plugin only helps if it blocks the pull request when a check fails, so test it against a deliberately broken commit first.",
+    "This page shows you how to set up a Claude Code plugin that checks every commit and verifies that everything works before a pull request goes up to GitHub, so reviewers stop being your bug catchers.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude Code, GitHub, a code project with a repository",
+    "## What you are building",
+    "Claude Code loads a plugin at the start of every session. Each commit triggers the plugin, which verifies the work and checks that everything runs. Only after those checks pass does the pull request go to GitHub.",
+    "## The pieces",
+    "- Claude Code: the assistant that loads the plugin every session and runs the checks.",
+    "- Claude Code plugin: a backpack of tools and rules that Claude carries into every session.",
+    "- GitHub: where the pull request goes, and only once the checks have passed.",
+    "## Why it works",
+    "Reviewers are a second line of defence, and a late one. If errors reach the pull request, a person has to find them. A plugin moves the check to the commit, so the code is already correct when anyone else looks at it. The plugin loads every session, so the guardrail is there every time, not only when you remember it.",
+    "## How to set it up",
+    "1. Write down the errors that keep landing in your pull requests.",
+    "1. Create a Claude Code plugin to hold the tools and rules you want Claude to load every session.",
+    "1. Add a rule that tells Claude to verify the work and check that everything runs.",
+    "1. Set the plugin to trigger on every commit, not only on request.",
+    "1. Hold back the pull request to GitHub until the checks pass.",
+    "1. Make a test commit with a deliberate error and confirm the pull request is not opened.",
+    "Watch out: a check that only runs when you remember it is not a guardrail, so make sure every commit triggers it and the pull request waits for it.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a Claude Code plugin that checks my code before any pull request is opened.\nMy project is <describe the project and language>, hosted on GitHub. My test command is <test command>, my linter is <linter or \"none yet\">, and my type check is <type check command or \"none\">. My team's review rules are: <list the mistakes reviewers keep finding>.\nBuild the plugin so that:\n- it contains the instructions and commands Claude should follow to run these checks;\n- a hook runs it every time Claude commits;\n- it reads the results, fixes any failures and re-runs until everything passes;\n- it refuses to open the pull request while any check is failing;\n- once clean, it opens the pull request with the GitHub CLI.\nReturn the full plugin folder with every file, how to install it, and a short test plan that uses a deliberately broken commit to prove the pull request is blocked. Ask me about anything unclear before you start. Do not add features I have not listed.\n```"
+    "```\nYou are helping me build a Claude Code plugin that stops broken pull requests before they reach reviewers.\nMy project: <describe the project and its language>.\nThe errors that keep reaching my pull requests: <list the errors>.\nTools I have: Claude Code and a GitHub repository at <repository name>.\nBuild a plugin that Claude Code loads every session. It should bundle the tools and rules needed to:\n1. Trigger on every commit.\n2. Verify the work and check that everything runs, using <the checks that suit my project>.\n3. Allow the pull request to be opened on GitHub only after every check passes.\nConstraints: keep it small, use only the tools I have, and explain what talks to what, in order.\nReturn: the plugin files with their contents, the rules written in plain English, step by step install instructions, and a test I can run with a deliberate error to prove the pull request is blocked.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b29f9bc43d558b7c93"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481b29f9bc43d558b7c93",
+  "guideTitle": "Stop broken pull requests before review"
 }

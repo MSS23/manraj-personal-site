@@ -25,5 +25,31 @@
   },
   "slides": [],
   "cover": "/notes/can-claude-run-your-whole-content-pipeline-motion/cover.jpg",
-  "views": null
+  "views": null,
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e48193a7b9c61b6d7bb8ea",
+  "guide": [
+    "This page shows how four free Claude skills can write your script, cut your reel, build your carousel and make your motion video from one chat.",
+    "At a glance: 45 minutes · Intermediate · You need: Claude, four Claude skills, your raw footage and ideas",
+    "## The setup",
+    "- Script skill: turns your topic into a script, so every piece of content starts from the same plan.",
+    "- Reel skill: cuts your footage into a reel.",
+    "- Carousel skill: builds a carousel from the same topic.",
+    "- Motion video skill: makes a motion video, so one idea becomes a second format.",
+    "- One chat: holds all four skills, so the topic and the wording carry from step to step.",
+    "The video reports 92 carousels and 24 reels from a single chat, and says the reel in the video was made by the same pack.",
+    "## Why it works",
+    "Each skill does one narrow job, so each output is easy to check and fix. Because they share one chat, the script you approve first feeds every later format. You change the idea once and the whole pipeline follows.",
+    "## How to set it up",
+    "1. Open a new chat in Claude and name the one topic you want to turn into content.",
+    "2. Add the script skill and ask it for a script on that topic, then edit the script until you are happy with it.",
+    "3. Add the reel skill and give it your footage and the approved script so it can cut the reel.",
+    "4. Add the carousel skill and ask for a carousel built from the same script.",
+    "5. Add the motion video skill and ask for a motion video on the same topic.",
+    "6. Check each output against the script, then ask the chat to fix anything that drifted.",
+    "7. Keep working in the same chat for your next topic, so the pipeline repeats without a new setup.",
+    "Watch out: the video does not name the four skills, so choose skills that each do one job, and test each one alone before you chain them.",
+    "## Prompt to build your own",
+    "```\nYou are my content pipeline assistant. I use Claude with four skills: a script skill, a reel-cutting skill, a carousel skill and a motion video skill. Help me run all four from this one chat.\nMy topic: <topic>\nMy audience: <who the content is for>\nMy raw footage: <description or file names>\nMy skills: <names of the four skills I have installed>\nDo this in order:\n1. Write a short script on the topic and wait for my approval.\n2. Use the approved script and my footage to plan the reel cuts.\n3. Build a carousel from the same script, one idea per slide.\n4. Plan a motion video on the same topic.\nConstraints: keep the wording consistent across all four formats, use plain English, and do not add claims that are not in the script.\nReturn: the script, the reel cut list, the carousel slide text, the motion video plan, and a checklist of anything I should review by hand before publishing.\n```"
+  ],
+  "guideTitle": "Run your content pipeline with Claude skills"
 }

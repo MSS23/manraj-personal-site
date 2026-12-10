@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "TRAVEL APP",
-  "summary": "Day 7 of building the biggest travel app in the world",
+  "summary": "TikTok caption: Day 7 of building the biggest travel app in the world #traveltok #travel #app #brown #desi",
   "body": [
-    "Day 7 of building the biggest travel app in the world",
+    "TikTok caption: Day 7 of building the biggest travel app in the world #traveltok #travel #app #brown #desi",
     "Transcript (auto, from the TikTok video): This is day seven of building the greatest and the biggest social media platform for people who travel. I've really been enjoying the process. A lot of things have changed today. I've actually updated a lot of the UI. I realize it's not really super intuitive to upload a picture of memories and a lot of my friends have been testing it and have told me ways to improve the applications that I've been able to do. There's a couple bugs I had to fix up as well. I'm really glad that I've started building up this cadence of getting real-time feedback and being able to fix this application. I'm really happy with how the user interface looks outside of the uploading of an album and the Spotify-wrapped version works as intended with yourself adding more albums onto the application. A lot of the functionality is definitely there and we're going to continue to build this out and I'd love to hear in the comments below what you think to add to this application and really enjoying the process."
   ],
   "tags": [],
@@ -21,17 +21,24 @@
   "cover": "/notes/day-7-of-building-the-biggest-travel-app/cover.jpg",
   "views": 252,
   "guide": [
-    "Build a travel-memories app where friends upload photo albums and get a yearly \"wrapped\" style summary. You need ChatGPT (Codex) or Claude Code, a free Supabase account and a free Vercel account.",
-    "1. Describe the app to Claude Code or ChatGPT (Codex) in plain English: users, photo albums, and a summary page built from those albums.",
-    "1. Create a Supabase project and let the assistant set up the tables for users, albums and photos, plus file storage for the images.",
-    "1. Ask the assistant to build the web app (a Next.js front end works well) with album upload, an album list and the summary page.",
-    "1. Deploy it to Vercel so it has a public link.",
-    "1. Send the link to a few friends and ask them to try uploading an album.",
-    "1. Write down every confusing screen or bug they report, then paste that list back into the assistant to fix.",
-    "1. Redeploy to Vercel and repeat the loop daily, so each version is tested by real people.",
-    "Watch out: the album upload was the least intuitive screen, so test it with someone who has never seen the app before you add more features.",
+    "This page gives you the plan for building a social app for people who travel: upload albums of trip memories, get a Spotify Wrapped style recap, and improve the app every day with feedback from friends.",
+    "At a glance: About 1 week, 1 to 2 hours a day · Beginner · You need: ChatGPT (Codex) or Claude Code, a few friends who will test",
+    "## The takeaway",
+    "A travel app gets good when real people try it and tell you where they got stuck. In the video, the app improved fastest once friends tested it and reported what felt confusing. Uploading a picture of a memory was the clearest example, so the interface was reworked and a few bugs were fixed. Start small, ship it to friends, and fix what they find.",
+    "## Why it works",
+    "Your own eyes skip past problems you have already learned to ignore. Friends meet the app fresh, so they find confusing screens and bugs in minutes. A daily loop of build, test and fix keeps each change small and easy to check. A recap view that fills up as albums are added gives people a reason to keep uploading.",
+    "## Try it this week",
+    "1. Write one sentence describing the app: a place where travellers share albums of memories.",
+    "1. Ask ChatGPT (Codex) or Claude Code to build a first version where a user can create an album and upload pictures to it.",
+    "1. Add a recap page in the style of Spotify Wrapped that summarises a user's albums and updates every time they add one.",
+    "1. Send the app to three or four friends and ask them to add an album, then watch where they hesitate.",
+    "1. Write down every confusing step and bug they report, starting with the upload flow.",
+    "1. Fix the list with your assistant, check that the recap still works as albums are added, and send the new version back to your friends.",
+    "1. Repeat the loop each day and ask your audience what feature the app should get next.",
+    "Watch out: do not assume the upload step is obvious. It was the weakest part of the interface in the video, so test it first and test it most.",
     "## Prompt to build your own",
-    "```\nYou are helping me build a travel-memories web app. I am <your experience level> and I use <ChatGPT Codex or Claude Code>.\nBuild a Next.js app with Supabase for the database, photo storage and sign-in, deployed on Vercel. Users can create an account, create an album with a title, a destination and a date, and upload several photos to it. Add a summary page that shows each user's albums as a \"wrapped\" style recap: <number of albums, places visited, a featured photo>.\nConstraints: keep the interface simple enough for a first-time user to upload an album without instructions; keep all secret keys in environment variables, never in the code; use Supabase row-level security so people only see what they should.\nReturn: the folder structure, the SQL for the tables and storage bucket, the full code for each page, and step-by-step instructions to deploy on Vercel. Then list three things my friends are likely to find confusing, so I can test them.\n```"
+    "```\nYou are my senior app developer. Help me build a social app for people who travel. I am a beginner, so explain each step briefly and keep the code simple.\nBuild a first version with these features:\n1. Users can create an account and create a travel album.\n2. Users can upload pictures of memories into an album, with a clear and intuitive upload screen.\n3. A recap page, in the style of Spotify Wrapped, summarises a user's albums and updates automatically when they add another album.\nMy tools: <ChatGPT (Codex) or Claude Code>, a laptop, and <my hosting choice, or recommend a free one>.\nConstraints: keep the interface clean, make the upload flow as short as possible, and avoid features I did not ask for.\nReturn: the folder structure, the code for each file, how to run the app locally, and a checklist of five things my friends should test first. Then ask me which feedback they gave and help me fix it one item at a time.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48170be3fe786f00ad482"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48170be3fe786f00ad482",
+  "guideTitle": "Build a travel memories app with friends"
 }

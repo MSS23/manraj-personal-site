@@ -8,10 +8,8 @@
   "pillar": null,
   "hook": "",
   "keyword": null,
-  "summary": "2 Vercel settings before your bill grows: drop Turbo builds, add an Ignored Build Step.",
-  "body": [
-    "2 Vercel settings before your bill grows: drop Turbo builds, add an Ignored Build Step."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/p/De6xSiFiIwQ/",
@@ -21,18 +19,26 @@
   "cover": null,
   "views": 261,
   "guide": [
-    "This cuts your Vercel bill by lowering the build machine size and stopping every GitHub push from triggering a build. You need a Vercel account with a project connected to a GitHub repository.",
-    "1. Open the Vercel dashboard, go to Usage and look at build minutes per project to find which projects spend the most.",
-    "1. Open that project's Settings, go to the build and deployment section and find the build machine setting.",
-    "1. Change the build machine from the fastest option (turbo) to the lowest one if you can wait a little longer for each deploy.",
-    "1. Decide which pushes deserve a build, for example only the main branch, or only commits that change the app itself rather than notes or docs.",
-    "1. Add that rule to the project with Vercel's Ignored Build Step, a short script or command that tells Vercel to skip the build when a push doesn't need one.",
-    "1. Push a small change on a branch you excluded and check that Vercel skips the deployment.",
-    "1. Push a real change to the branch you kept and check that it still builds and deploys.",
-    "1. Look at build minutes again after a week or two to confirm the numbers have dropped.",
-    "Watch out: the fastest build machine is the default on new projects and the minutes add up quickly, so check both settings when you first create a site, not after a surprise bill.",
+    "This page gives you the two Vercel settings that stop build minutes adding up: the lowest build machine, and no build for GitHub pushes that do not need one.",
+    "At a glance: 15 minutes · Beginner · You need: Vercel, GitHub",
+    "## The checklist",
+    "- Build machine on the lowest setting: a new Vercel project starts with turbo mode on the build, which uses up build minutes very quickly. Open the project's build settings and check which machine is selected. If it is turbo, move it to the lowest setting. This only costs you a slightly slower deployment, so it suits you if you are happy to wait for a new deployment to go through.",
+    "- Not every GitHub push triggers a build: by default each push to your connected repository can start a build, and every build uses minutes. Add a check to the project so that pushes which do not need a deployment skip the build. In Vercel this is the Ignored Build Step. To tell whether it is missing, push a small change, such as a note in a text file, and see if a build starts anyway. If one does, add the check.",
+    "## Why it works",
+    "Build minutes are billed by use. The machine you build on sets how fast they are used, and the number of builds sets how many you run. You can lower both without changing your app. The platform stays easy to deploy on. You only stop paying for speed and builds you do not need.",
+    "## How to set it up",
+    "1. Sign in to Vercel and open the project you deploy from GitHub.",
+    "1. Open the project's settings and find the build and deployment options.",
+    "1. Check whether the build machine is set to turbo, and switch it to the lowest setting.",
+    "1. Find the Ignored Build Step setting in the same area.",
+    "1. Add a check there so a push that should not be deployed skips the build.",
+    "1. Push a small change that should not deploy, and confirm Vercel skips the build.",
+    "1. Push a real code change, and confirm it still builds and deploys.",
+    "1. Look at your build minutes over the next few weeks to see whether the bill stops creeping up.",
+    "Watch out: the bill can climb well past what you expected, so check both settings on every new project, because turbo mode is on from the start.",
     "## Prompt to build your own",
-    "```\nYou are helping me reduce my Vercel build minutes without breaking deployments. I use Vercel with a GitHub repository, and my project is <project name> using <framework, e.g. Next.js>.\nDo the following:\n1. Explain where to find the build machine setting in the Vercel project settings, and which option is the cheapest. I am happy to wait longer for deploys.\n2. Write an Ignored Build Step script for my project that skips the build unless the push is to <branch to always build> or changes files in <folders that affect the app>. It must exit with the code Vercel expects for skip and build, and must still build if it cannot work out what changed.\n3. Show me exactly where to paste the script in the Vercel dashboard, or how to set it in the project config file if that is cleaner.\n4. Give me a short test plan: one push that should be skipped and one that should build.\n5. Tell me which Vercel usage page to check afterwards to confirm build minutes fell.\nKeep the explanation in plain English, number the steps, and warn me about anything that could stop a needed deploy from running.\n```"
+    "```\nYou are helping me cut my Vercel build minutes. I deploy a web app from a GitHub repository to Vercel, and my builds use more minutes than I expect.\nDo two things.\n1. Explain how to set the project's build machine to the lowest setting in the Vercel dashboard, and what I give up by doing so (slower deployments).\n2. Write an Ignored Build Step command for my project that skips the build when a push does not need a deployment. For my repository, a push needs a build only when it changes <folders or file types that affect the app>. Pushes that only change <files that should not trigger a build, such as notes or docs> should skip it.\nMy project is a <framework, for example Next.js>. My repository layout is <short description of folders>.\nKeep the command short and easy to read. Tell me how to test that it skips a build and that a real change still builds. Return the steps as a numbered list, then the command in a code block.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4814fb55bc2737c3b8208"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48173a2ccf8bf577fe042",
+  "guideTitle": "Cut your Vercel build minutes and bill"
 }

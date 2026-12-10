@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "When you build something, make sure it benefits everyone.",
   "keyword": "update docs on every commit with AI agents",
-  "summary": "When you build something, make sure it benefits everyone. My AI agents update the docs on every commit, so the whole team works from docs that match the code.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
@@ -18,6 +18,30 @@
   "slides": [],
   "cover": "/notes/update-docs-on-every-commit-with-ai-agents/cover.jpg",
   "views": 730,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you the agent skill that updates your project docs every time code is committed, so a new teammate gets the full context from day one.",
+    "At a glance: 30 minutes · Intermediate · You need: GitHub, Claude Code (or ChatGPT / Codex), a code repository",
+    "## What you are building",
+    "Your team pushes code to GitHub through an AI coding agent. The agent follows a skill, a short written set of instructions, that makes it update the project docs as part of each commit. The docs then change in step with the code, so they never fall behind.",
+    "## The pieces",
+    "- GitHub: holds the code and the docs together, so every commit can carry its doc changes.",
+    "- AI coding agent (Claude Code, or ChatGPT / Codex): makes the commits and follows the skill.",
+    "- The agent skill: the written instructions that tell the agent which docs to check and update whenever code changes.",
+    "- The docs themselves: the written context a new teammate reads first.",
+    "## Why it works",
+    "On a project with five people pushing code, nobody has time to rewrite the docs by hand, so they drift. Someone who joins three months in has not watched the code evolve, so stale docs leave them without context. Making the doc update part of every commit means the context is rebuilt each time the code changes, and a new joiner starts from the current picture.",
+    "## How to set it up",
+    "1. Pick the docs a new teammate would read first, such as the README and any setup or architecture notes in your GitHub repository.",
+    "1. Write a skill for your AI agent that says: after any code change, check those docs and update whatever the change made out of date.",
+    "1. Tell the skill what good looks like: docs that explain what the code does and why, written for someone who has not seen its history.",
+    "1. Add the skill to the project so every teammate's agent loads it, not just yours.",
+    "1. Make the doc update part of the commit step, so the code and its doc changes are committed together.",
+    "1. Commit a small code change and check that the agent updated the right docs.",
+    "1. Ask a new or less familiar teammate to follow only the docs, and fix any gap they hit in the skill.",
+    "Watch out: write for someone who joined yesterday, because a new teammate does not have the context the code's history gave the team.",
+    "## Prompt to build your own",
+    "```\nYou are helping me keep documentation current as code changes. I use <AI coding agent, e.g. Claude Code or Codex> on a <language or framework> project hosted on GitHub, and <number> people push to it.\nWrite me an agent skill, as a single instructions file, that the agent follows every time it commits code. The skill must:\n1. Look at what changed in the commit.\n2. Check these docs: <list of docs, e.g. README, setup guide, architecture notes>.\n3. Update anything the change made inaccurate or incomplete.\n4. Write for a teammate who joined recently and has not seen how the code evolved, explaining what the code does and why.\n5. Include the doc changes in the same commit as the code.\nKeep the skill short, in plain English, with a numbered checklist. Then tell me where to save it in my repository so every teammate's agent loads it, and give me one small test commit to confirm it works.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481689e4cc56f85769578",
+  "guideTitle": "Keep project docs current on every commit"
 }

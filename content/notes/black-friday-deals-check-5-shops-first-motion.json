@@ -28,10 +28,29 @@
   },
   "slides": [],
   "cover": "/notes/black-friday-deals-check-5-shops-first-motion/cover.jpg",
-  "views": null,
+  "views": 657,
   "guide": [
-    "1. Pick the exact product and copy its link from Amazon or another shop. For a Nintendo Switch 2 the card must be microSD Express.\n2. Open an AI agent that can browse the web, such as Muse, Instinct or Grok Bot (what each can do depends on your country and plan).\n3. Say what you need in one line, for example \"I need a microSD Express card for my Switch 2\", and paste the link.\n4. Paste the prompt below and let it search.\n5. Open the top results yourself and check the exact model, seller, delivery cost and returns.\nWatch out: some shops block agents, so give the product name as well as the link, and only let an agent pay if you trust the service, set a spending limit and make it ask before every purchase.",
-    "## Prompt to build your own\n```\nFind the best possible deal for this product: <product link>.\nProduct name and exact model: <name>. I am in <country> and my budget is <amount>.\nSearch the web and compare at least 5 trusted shops. Match the exact model, not a lookalike.\nReturn a table with: shop, price, delivery cost, delivery date, returns policy and link.\nCompare each price with the usual price where you can find it, and flag discounts that look fake.\nSay which one you would pick and why. Do not sign in, add to basket or buy anything unless I say so.\n```"
+    "This page gives you the prompt for handing a Black Friday deal search to an AI agent: say what you need, paste the product link, and ask it to find the best price across the web.",
+    "At a glance: 15 minutes · Beginner · You need: Muse, Instinct or Grok Bot, a product link",
+    "## The prompts",
+    "### When you know the product you want",
+    "```\nI need <the product you want, for example an SD card for my Switch 2>.\n```",
+    "### When you have a link to the exact product",
+    "```\nHere is the product I want to buy: <paste the product link>. Find the best possible deal for this product. Search the web and then return to me what this looks like.\n```",
+    "## Why it works",
+    "An agent can search many shops and compare them faster than you can open tabs. The product name tells it what you need. The link tells it exactly which item you mean, so it does not guess. Asking it to return what the options look like gives you something to check before any money moves.",
+    "## How to set it up",
+    "1. Pick an agent to try: Muse, Instinct or Grok Bot.",
+    "1. Open the shop page for the product you want and copy its link.",
+    "1. Tell the agent exactly what you need, using the first prompt.",
+    "1. Paste the link and ask for the best possible deal across the web, using the second prompt.",
+    "1. Read what it returns: the sellers, the prices and how the options compare.",
+    "1. Check the seller and the price yourself before you buy.",
+    "1. Decide whether to buy it yourself or let the agent do it. Some agents can buy for you once you add a payment card, and Instinct needs its US version for this.",
+    "Watch out: only add a card to an agent you trust, and always check the seller and price first, because an agent that can buy can also buy the wrong thing.",
+    "## Prompt to build your own",
+    "```\nYou are my deal-finding assistant. I want to buy <product name and key details, for example capacity or model> and I have this link to the exact item: <product link>. My budget is <maximum price> and I am shopping in <country>.\nSearch the web for the best possible deal on this exact product. Return a short table with: seller, price, delivery cost, delivery time and the link. Rank the options from best to worst overall value.\nFlag any seller that looks unfamiliar, any price that seems too good to be true, and any listing that is not the exact product I linked.\nDo not buy anything. End with your single recommendation and one line on what I should check before I pay.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e4811ea823eee0d70dfd58",
+  "guideTitle": "Find the best Black Friday deal with AI"
 }

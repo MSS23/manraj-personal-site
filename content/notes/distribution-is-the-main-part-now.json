@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "TRAVEL APP",
-  "summary": "Building the best travel app in the world, distribution is the main part now! this is what we are working towards to ensure we get more feedback and listen to our users!",
+  "summary": "TikTok caption: Building the best travel app in the world, distribution is the main part now! this is what we are working towards to ensure we get more feedback and listen to our users! #brown #tech #traveltok #southasian #travelapp",
   "body": [
-    "Building the best travel app in the world, distribution is the main part now! this is what we are working towards to ensure we get more feedback and listen to our users!",
+    "TikTok caption: Building the best travel app in the world, distribution is the main part now! this is what we are working towards to ensure we get more feedback and listen to our users! #brown #tech #traveltok #southasian #travelapp",
     "Transcript (auto, from the TikTok video): This is day nine of the challenge. I do apologize for not recording. I got a little bit busy But we're at the pod distribution distribution is obviously an important part of Building out an application because you can make something amazing But no one knows about it and I'm at the stage now where I'm starting to distribute a little bit more I put up a post already on side projects to talk about this travel app I'm obviously doing this whole a challenge as we speak to kind of boost up some engagement and understanding of what this Applications about if you don't know about this challenge I'm effectively building out and have built out a shareable travel memories Application so you have like a globe and you share the globe with other people and you can see the Compatibility between two people that go traveling a bit of a Instagram for travel Application and I want to make it super big and that's the journey that we're on But this is just me sharing a little bit about what today's goal was and it's about marketing and making sure that You're posting and sharing content about what you're building You"
   ],
   "tags": [],
@@ -21,18 +21,26 @@
   "cover": "/notes/distribution-is-the-main-part-now/cover.jpg",
   "views": 696,
   "guide": [
-    "This post is about getting a finished app in front of people. You need an app you've built, a short video of it, and accounts on the platforms you want to post to.",
-    "1. Write down one clear sentence on what your app does and who it's for, so every post says the same thing.",
-    "1. Ask ChatGPT (Codex) or Claude Code to draft three short post ideas from that sentence, each showing one feature.",
-    "1. Record a short phone video of the feature working and trim it in CapCut.",
-    "1. Schedule the clip to your chosen platforms with Metricool so it goes out without you being at your phone.",
-    "1. Post the same story in the communities where your users already are, such as side-project groups.",
-    "1. Ask viewers directly what they'd change, and keep a list of the replies in Notion.",
-    "1. Review that list weekly and turn the most repeated request into your next feature.",
-    "Watch out: A good app that nobody has seen gets no feedback, so set a daily slot for posting and keep to it, even on a busy day.",
+    "This page shows how a travel app that lets people share a globe of memories is being built in public, and gives you a way to get your own project seen the same way.",
+    "At a glance: 20 minutes · Beginner · You need: a project you are building, a phone camera, a social media account",
+    "## The takeaway",
+    "A great app that nobody knows about gets no feedback and no users. Once the app works, spreading the word becomes the main job. Post about what you are building, say what today's goal was, and keep doing it so people can follow along and tell you what they think.",
+    "## What the app in the video is",
+    "The app is a shareable travel memories app. You get a globe and share it with other people. You can also see how compatible two people are as travel partners. Think of it as an Instagram for travel. Its builder is using a public build challenge, now at day nine, to explain the app and get more engagement.",
+    "## Why it works",
+    "People cannot react to something they have never seen. A steady stream of short posts about the build shows what the app is, who it is for and how it is changing. Each post gives people something to answer, which is the feedback you need to improve the app.",
+    "## Try it this week",
+    "1. Write one sentence that says what your app does and who it is for.",
+    "1. Pick a challenge with a day count, such as a set number of days of building, so each post has a clear place in a series.",
+    "1. Record a short video each day about that day's goal and what you did towards it.",
+    "1. Say plainly what your app is in the first post, so newcomers understand the series.",
+    "1. Share the app in communities for side projects, not only on your own page.",
+    "1. Ask viewers what they would want from the app, then read the replies.",
+    "1. Note which posts get the most comments and plan the next ones around those topics.",
+    "Watch out: if you miss a day, say so and carry on. Skipping posts is a bigger risk than an imperfect one, because distribution only works if you keep going.",
     "## Prompt to build your own",
-    "```\nYou are helping me promote an app I have already built. My app is <app name>. It does <one sentence>, for <target user>. I use <ChatGPT / Claude Code>, CapCut, Metricool and Notion. Please do the following. First, write a one-sentence description of the app in plain English and check it makes sense to someone who has never heard of it. Second, suggest seven short video ideas, one per day, each showing a single feature, with a spoken script of no more than 60 words and a caption. Third, design a Notion database to record feedback with the columns date, platform, comment, feature requested and status, plus a simple weekly review routine that picks the most requested feature. Fourth, give me a posting checklist for Metricool covering platforms, times and captions. Use British spelling, no hype and no hashtags. Return the description, the seven ideas, the database layout and the checklist as separate sections.\n```",
-    "Ponytail note: I only used the post's own content, so the steps are generic; I didn't check which platforms the source post actually used besides TikTok and side-project communities."
+    "```\nYou are a content planner for people who build apps in public. I am building <describe your app in one sentence> for <who it helps>. I have <time per day> a day, a phone camera and an account on <platform>. Create a <number> day posting challenge for me. For each day give: the day number, a goal I can finish that day, a 30 second video outline that starts with the day number and the goal, and one question I can ask viewers to get feedback. Include a first post that explains what the app is for people who are new to it, and one post aimed at a community for side projects. Keep the language plain and the tone honest, with no hype. If I miss a day, show me a short line I can use to say so and continue. Return the plan as a table with one row per day, followed by a short list of the replies I should read and answer each week.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48101ab5ff2625af2e22f"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48101ab5ff2625af2e22f",
+  "guideTitle": "Get your app seen by sharing the build"
 }

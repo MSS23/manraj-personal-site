@@ -12,7 +12,7 @@
   "body": [
     "Claude edits my reels, so I'm not paying for an editing course.",
     "My last take ran 57 seconds. The reel is 42 seconds with 16 cuts, from one prompt, and I never opened an editor. Claude Code and HyperFrames do the cutting, I only finish it in CapCut.\nI'm Manraj Sidhu, AI developer, and this is the real workflow.\nBuilt with @claudeai",
-    "Which expert myth would you call out? Tell me below.\nFollow @manrajtalks"
+    "Which expert myth would you call out? Tell me below. Comment CLAUDE and I'll send you my editing prompt and help you set up your own.\nFollow @manrajtalks"
   ],
   "tags": [
     "claudeai",
@@ -29,17 +29,28 @@
   "cover": "/notes/claude-edits-my-reels-motion-motion/cover.jpg",
   "views": 720,
   "guide": [
-    "This shows how to have Claude add icons, on-screen text, motion graphics and transitions to a talking-head video, so you don't need an editing course. You need Claude Code (or ChatGPT/Codex), ffmpeg, your raw clip and CapCut for the final polish.",
-    "1. Film your clip as normal and save it to one folder on your computer, along with any logos or icons you want to use.",
-    "1. Install ffmpeg, then open Claude Code in that folder so it can read your clip and run commands.",
-    "1. Ask Claude to transcribe the clip with a speech-to-text tool, so it has the words with timestamps.",
-    "1. Describe the look you want (icons, captions, background elements, transitions) and ask Claude to write the motion graphics as code, such as HTML and CSS animation, rendered to video frames.",
-    "1. Have Claude use ffmpeg to lay those graphics over your clip, timed to the words it transcribed.",
-    "1. Watch the result, tell Claude what to change (timing, size, wording), and rerun until it looks right.",
-    "1. Open the final file in CapCut for any last touches, then export for Instagram and TikTok.",
-    "Watch out: The post says the newest Claude model (Opus 5.5) is what makes the motion design good, so use the strongest model available and check every cut yourself before posting.",
+    "This page gives you a prompt and a setup for your own Claude video-editing workflow, so Claude adds the icons, text, motion graphics and transitions for you.",
+    "At a glance: 30 minutes · Intermediate · You need: Claude (Opus 5.5), a video clip you have recorded",
+    "## What you are building",
+    "You hand Claude a clip and a clear brief. Claude plans the edit and builds the icons, on-screen text, background elements, motion graphics and transitions around your footage. You review the result, ask for changes in plain words, and repeat until it is ready to post.",
+    "## The pieces",
+    "- Claude on the Opus 5.5 model: the editor. It is strong at motion design and motion graphics, which is what makes the effects look polished.",
+    "- Your video clip: the raw material. Claude builds around what you recorded.",
+    "- Your editing brief: the written rules for how every video should look. It is the prompt at the end of this page.",
+    "## Why it works",
+    "Editing effects such as icons, captions and transitions follow patterns, and a strong model can produce those patterns when you describe them clearly. A written brief means you explain your style once and reuse it on every clip. That is why a course is not needed to get started.",
+    "## How to set it up",
+    "1. Open Claude and choose the Opus 5.5 model.",
+    "1. Pick one short clip you have already recorded, so the first test stays small.",
+    "1. Write down the look you want: which icons, what text style, what sits in the background, and how scenes transition.",
+    "1. Paste the prompt below, fill in the placeholders, and attach or point to your clip.",
+    "1. Review the first edit and note what you would change, such as timing, text size or the number of effects.",
+    "1. Send those notes back to Claude and ask for a revised version.",
+    "1. Save the final wording of your brief so you can reuse it on your next clip.",
+    "Watch out: do not ask for everything at once. Start with one clip and one style, then add effects step by step, or the edit gets cluttered.",
     "## Prompt to build your own",
-    "```\nYou are my video-editing assistant. I have a vertical talking-head clip at <path to clip> and want you to turn it into a finished short-form reel with icons, on-screen text, background graphics and transitions.\nTools I have: <Claude Code or ChatGPT/Codex>, ffmpeg installed, and CapCut for final touches.\nPlease do this:\n1. Transcribe the clip with word-level timestamps, using <speech-to-text tool you prefer>.\n2. Propose a short edit plan: which words get captions, where icons or background graphics appear, and where transitions go. Wait for my approval.\n3. Build the graphics as code (for example HTML and CSS animation rendered to a transparent video or image sequence) in the style of <describe the look, colours and fonts>.\n4. Use ffmpeg to overlay the graphics on my clip, timed to the transcript, and export a 9:16 file at <resolution>.\n5. Keep captions inside the area that platform interface buttons do not cover.\nReturn the final video file, the commands you ran, and a list of settings I can change to adjust timing, size and style. Do not overwrite my original clip.\n```"
+    "```\nYou are my video editor. I will give you a short video clip, and you will plan and build an edit around it using icons, on-screen text, background elements, motion graphics and transitions.\nAbout my video:\n- Topic: <what the video is about>\n- Format: <for example vertical 9:16, length in seconds>\n- Platform: <where it will be posted>\nMy style rules:\n- Text: <font feel, size, colours, where it sits on screen>\n- Icons: <the kind of icons you want and when they appear>\n- Background: <what should appear behind the speaker>\n- Transitions: <how scenes should change>\n- Things to avoid: <for example too many effects at once>\nWhat to do:\n1. Read my clip and list the moments that deserve an effect.\n2. Propose the edit as a short timeline, with a time and an effect for each moment.\n3. Build the edit, using only tools I already have: <your tools>.\n4. Explain how I open or run the result.\nReturn the timeline first, then the steps to produce the finished video, and ask me what to adjust.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e382bbd0d4fd38def5"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48176aaeaec4c7ac55a0a",
+  "guideTitle": "Set up Claude as your video editor"
 }

@@ -12,7 +12,7 @@
   "body": [
     "Meta Muse agent: can it clear your inbox and test your ideas?\nI connected it to one of my Gmail accounts and use it to draft replies every day. It's also my research teammate before I build.",
     "Save this prompt:\n1. What do you think about this idea?\n2. What's the research around it?\n3. What am I missing? Help me fill the gaps.",
-    "I'm Manraj Sidhu, AI developer, and this is the real build.\nFollow @manrajtalks"
+    "I'm Manraj Sidhu, AI developer, and this is the real build.\nComment MUSE for the setup and prompt, and tell me how you're using it. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -26,17 +26,27 @@
   },
   "slides": [],
   "cover": "/notes/how-i-use-the-meta-muse-agent/cover.jpg",
-  "views": 726,
+  "views": 907,
   "guide": [
-    "1. Get the Muse app on iOS or Android, or use muse.ai or WhatsApp (UK adults, 18+).",
-    "1. Connect the Gmail account you want it to work on. Start with one, not all of them.",
-    "1. Each day, ask it to draft replies to what has come in, then read and send them yourself.",
-    "1. For a new idea, write down the problem, your solution and how you plan to turn it into a product.",
-    "1. Ask: \"Tell me what you think about this. What should I do? What's the research around it? What am I missing?\"",
-    "1. Ask it to help you fill each gap and keep the conversation going until every gap has an answer.",
-    "1. Watch out: check every draft before it goes out and every research claim before you act on it, and only connect accounts you're happy for it to read.",
+    "The setup for using the Meta Muse agent to draft your Gmail replies, plus the prompt that turns it into a research teammate before you build.",
+    "At a glance: 20 minutes · Beginner · You need: Meta Muse agent, a Gmail account",
+    "## The prompts",
+    "### When you have an idea and want it tested before you build",
+    "```\nWhat do you think about this idea?\nWhat's the research around it?\nWhat am I missing? Help me fill the gaps.\nMy idea: <describe the idea and the problem it solves>\n```",
+    "## Why it works",
+    "The prompt makes the agent do three jobs in order: give an opinion, bring evidence, then point out what you have not considered. Asking for the gaps stops it from simply agreeing with you. Because it turns into a conversation, each answer shapes the next question. The Gmail connection works on the same principle: the agent reads what has come in, and you only review and send.",
+    "## How to set it up",
+    "1. Open the Meta Muse agent in the Meta AI app or site.",
+    "1. Connect the Gmail account you want it to help with, and start with one account if you have several.",
+    "1. Ask the agent to draft responses to the messages arriving in that inbox each day.",
+    "1. Read every draft and edit it before you send anything.",
+    "1. Write your idea and the problem it solves in a few plain sentences.",
+    "1. Paste the prompt above with your idea filled in.",
+    "1. Answer its questions and keep asking for research until the gaps are filled.",
+    "Watch out: connect one Gmail account first, and treat every draft as a draft, because the agent is brand new and you are the one who sends the reply.",
     "## Prompt to build your own",
-    "```\nBe my research teammate and inbox assistant. About me: <your role>.\nIdea: <the problem> / <your solution> / <how you plan to build it>.\nTell me what you think about it, what research and existing products exist (with links), what I am missing, and what I should do next. Ask me one question at a time to fill the gaps.\nFor email: draft replies to new messages in <connected account> in my tone (<short, friendly>). Never send, delete or buy anything. Return drafts for me to approve and mark anything you are unsure about.\n```"
+    "```\nYou are my personal assistant inside the Meta Muse agent. I have connected one Gmail account: <Gmail account>.\nDo two things.\nFirst, each day, read the new messages in that inbox and draft a reply to each one that needs an answer. Match the tone I use with <type of contact, for example customers or colleagues>. Never send anything. Give me the drafts to review and say which messages you left alone and why.\nSecond, act as my research teammate. When I give you an idea, tell me what you think of it, summarise the research around it, and list what I am missing. Then help me fill each gap through a back and forth conversation, asking me questions where you need more detail.\nMy idea to start with: <describe the idea and the problem it solves>\nReturn the inbox drafts first, then your assessment of the idea in three headed sections: opinion, research, gaps.\n```"
   ],
-  "guideUrl": null
+  "guideUrl": "https://manraj-sidhu.notion.site/42b0d01124e481c0866acafa755be59b",
+  "guideTitle": "Draft Gmail replies and test ideas with Muse"
 }

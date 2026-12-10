@@ -43,5 +43,6 @@
     "1. Updated every episode",
     "1. Where should I go first?"
   ],
-  "guideUrl": null
+  "guideUrl": null,
+  "guideTitle": ""
 }

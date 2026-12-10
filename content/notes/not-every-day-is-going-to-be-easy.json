@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "",
   "keyword": "BUILD",
-  "summary": "Not everyday is going to be easy",
+  "summary": "TikTok caption: Not everyday is going to be easy #tech #app #travelapp #travel #brown",
   "body": [
-    "Not everyday is going to be easy",
+    "TikTok caption: Not everyday is going to be easy #tech #app #travelapp #travel #brown",
     "Transcript (auto, from the TikTok video): This is day six of the building of the best social globe app in the world I'll be honest. I'm like Hovered from my night routine and my application actually stopped working So I had to like fix it. This is the truth when it comes to the building these things Sometimes it goes really well There's a few things that you can put each thoughts out and there's oftentimes where I'm just getting emails Your uptime bot is telling you that your website's not running and there's a few bugs you need to fix and that's around the situation And I wanted to be as raw and as honest as possible Like I said, I'm Hovered from my night routine and I've literally got something to fix and that's part of the journey And one thing I implore everyone to do is just to enjoy this process I'm one like a journey myself to build something great and I know it requires a lot of work And I just wanted to be completely real with you guys forward to bed. Thank you so much. And this is your update"
   ],
   "tags": [],
@@ -21,17 +21,24 @@
   "cover": "/notes/not-every-day-is-going-to-be-easy/cover.jpg",
   "views": 716,
   "guide": [
-    "This is a story about the honest side of building an app in public, so the steps below are what you can do to keep a project running when something breaks. You need a live app, an uptime monitor, and an AI coding assistant.",
-    "1. Put your app on a host such as Vercel, with Supabase or a similar service for the database, so it runs without your laptop.",
-    "1. Set up an uptime monitor such as UptimeRobot or Better Stack to email you when the site stops responding.",
-    "1. When an alert arrives, open the host's deployment and runtime logs to find the first error, not the last.",
-    "1. Paste the error, the failing file and what you changed last into Claude Code or Codex, and ask for the cause before asking for a fix.",
-    "1. Test the fix locally, deploy it, and wait for the monitor to report the site as up again.",
-    "1. Write one line in a notes page, such as Notion, with what broke and what fixed it, so the same bug is quicker next time.",
-    "1. Film or write the update as it happened, including the bug, because it shows the real process.",
-    "Watch out: Do not push a fix you have not run, as a rushed change at night can break the site again, so confirm the monitor is green before you stop.",
+    "This page shows you how to handle the days when a build stops working: let an alert tell you, fix the bug, and keep going in public.",
+    "At a glance: 20 minutes · Beginner · You need: an uptime monitor, an email address, ChatGPT or Claude Code",
+    "## The takeaway",
+    "Building an app is not a straight line. Some days go well and you put out plenty of progress. Other days an uptime bot emails you to say your website is not running, and a few bugs need fixing before you can move on. The video makes one point: show those days honestly, because fixing what broke is part of the journey, and you should enjoy the process even when the work is heavy.",
+    "## Why it works",
+    "A build has good days and broken days, so you need a plan for the broken ones before they arrive. An alert tells you something is wrong without you checking by hand. A habit of fixing the bug and sharing the update stops a bad day from stopping the project. Counting your days, as the video does with day six, shows how far you have come.",
+    "## Try it this week",
+    "1. Set up an uptime bot with an uptime monitoring service so it emails you when your website stops running.",
+    "1. Send those alerts to an email address you read every day, so you hear about a break straight away.",
+    "1. When an alert arrives, write down what stopped working and fix that bug before anything else.",
+    "1. List any other bugs you know about, so the fixes are in one place and you can work through them.",
+    "1. Number each day of your build, as the video does with day six, so progress is easy to see.",
+    "1. Record a short, honest update after each day, good or bad, saying what went well and what you had to fix.",
+    "1. Remind yourself that the work is heavy and that fixing things is part of the journey, then enjoy the process.",
+    "Watch out: do not hide the broken days, because the fixes are part of the story and the video says to be as raw and as honest as possible.",
     "## Prompt to build your own",
-    "```\nYou are helping me keep my web app running and fix it when it breaks. My app is <app name>, built with <framework>, hosted on <Vercel or other host>, with <Supabase or other database>. I use <UptimeRobot or Better Stack> to watch <my site URL> and it emails me when the site is down.\nDo the following:\n1. Read my project and list the most likely causes of downtime, such as failed builds, missing environment variables, database limits, or unhandled errors.\n2. Add a simple health-check route at <path> that returns a short status message and checks the database connection.\n3. Show me how to point the uptime monitor at that route.\n4. When I paste an error log, explain the likely cause in plain English first, then propose the smallest fix, and tell me how to test it locally before deploying.\n5. Draft a short template for a notes page with fields for date, symptom, cause and fix.\nDo not change anything unrelated to the bug. Do not add new dependencies unless you explain why. Return the health-check code, the monitor setup steps and the notes template.\n```"
+    "```\nYou are helping me keep a project running on days when it breaks. I am building <describe your app> and I have <uptime monitor name> set up to email me when my website at <your website address> stops running.\nBuild me a simple daily routine I can follow in ChatGPT or Claude Code. It should include:\n1. A short checklist for when an uptime alert arrives, covering what to check first and how to find the cause of the bug.\n2. A bug list template where I record each bug, what it affects and whether it is fixed.\n3. A day counter and a three-line update template I can fill in at the end of each day: what went well, what broke, what I fixed.\nKeep it plain and short. Ask me any questions you need before you start, then return the checklist, the bug list template and the update template as three separate sections I can copy.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f8876deb5bd8dad7ec"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481f8876deb5bd8dad7ec",
+  "guideTitle": "Keep building when your app breaks"
 }

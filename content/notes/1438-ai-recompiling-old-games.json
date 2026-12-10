@@ -1,0 +1,43 @@
+{
+  "slug": "1438-ai-recompiling-old-games",
+  "title": "Stop using AI only for what you already do.",
+  "kind": "reel",
+  "date": "2026-12-02",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "",
+  "keyword": null,
+  "summary": "",
+  "body": [],
+  "tags": [],
+  "links": {
+    "instagram": "https://www.instagram.com/p/Dgcn2_3CATD/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7714691996207582486"
+  },
+  "slides": [],
+  "cover": null,
+  "views": null,
+  "guide": [
+    "This guide gives you three ways people use AI today, including recompiling old games, and helps you choose the one you would most like to try.",
+    "At a glance: 20 minutes · Beginner · You need: ChatGPT or Claude Code",
+    "## The ideas",
+    "- Content creation: AI can help edit videos and build carousels for your social pages. It helps anyone who posts regularly. Start by picking one repeatable post type and asking the assistant to draft it.",
+    "- Multi-step workflows: AI can perform actions and tasks, and chain them into a workflow. It helps anyone with repetitive work. Start by writing down one task you repeat weekly, then list its steps in order.",
+    "- Recompiling games: AI can reverse engineer what a game does and how it played out, so the game can run natively on different devices. It helps anyone who wants an old game on a new device. Start by choosing one game you have the right to work on and describing how it behaves.",
+    "## Why it works",
+    "Each idea starts with a job you can describe in plain words. AI is strong at turning a clear description into steps and then into actions. Recompiling games is the same pattern at a larger scale: work out what the thing does, then rebuild it for a new target.",
+    "## How to set it up",
+    "1. Read the three ideas and pick the one you would use first.",
+    "1. Write one sentence on what you want the AI to do, in plain words.",
+    "1. Break that sentence into the steps you would take by hand, in order.",
+    "1. Open ChatGPT or Claude Code and paste in your steps.",
+    "1. Ask the assistant to do the first step only, and check the result.",
+    "1. Repeat step by step until the whole job runs.",
+    "Watch out: pick one idea and finish it before you try the others, because three half-built ideas teach you less than one working one.",
+    "## Prompt to build your own",
+    "```\nYou are my AI project coach. I want to use AI for one specific job and I need a small, working first version.\nMy chosen use: <content creation, a multi-step workflow, or recompiling a game>.\nWhat I want to end up with: <one sentence describing the result>.\nTools I have: <ChatGPT, Claude Code, or both>.\nMy experience level: <beginner, intermediate or advanced>.\nDo this:\n1. Ask me up to five short questions to understand the job.\n2. Break the job into numbered steps, smallest first.\n3. For each step, say what you will do and what I need to check.\n4. Do step one now and show me the result.\n5. Stop and wait for my approval before moving to the next step.\nConstraints: keep it simple, use plain English, and do not add steps I did not ask for. If the job involves a game, only work on one I own or have the right to modify.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4260d01124e481988c56fe3e5547b0b5",
+  "guideTitle": "Use AI to recompile games and more"
+}

@@ -8,10 +8,8 @@
   "pillar": "AI & automation",
   "hook": "AI is really powerful and a super useful tool, but there's an assumption of risk you have to be willing to take.",
   "keyword": "what are AI guardrails",
-  "summary": "What are AI guardrails? Using AI means accepting risk and responsibility. Put $2k in an AI trading bot with no stop loss and you can lose it all, so set protection measures in any AI process.",
-  "body": [
-    "What are AI guardrails? Using AI means accepting risk and responsibility. Put $2k in an AI trading bot with no stop loss and you can lose it all, so set protection measures in any AI process."
-  ],
+  "summary": "",
+  "body": [],
   "tags": [],
   "links": {
     "instagram": "https://www.instagram.com/reel/De6jb6Klz2S/",
@@ -21,18 +19,30 @@
   "cover": "/notes/what-are-ai-guardrails-stop-losses-for-your-ai-agent/cover.jpg",
   "views": 380,
   "guide": [
-    "AI guardrails are limits you set so an AI agent can only cost you what you chose to risk. You need an AI agent or automation, a clear idea of what it may do, and a way to switch it off.",
-    "1. Write down the worst outcome in one sentence, for example \"the bot loses the whole £1,500 I put in\".",
-    "1. Set a hard cap on what the agent can spend or lose, using the limit your platform offers, such as a spending cap, a funded amount, or a stop-loss order on a trading account.",
-    "1. Limit the agent's permissions to the minimum, for example read-only access first, and a separate account or API key that only holds the money or data you can afford to lose.",
-    "1. Add a human approval step for anything irreversible, such as sending money, emailing customers or deleting records, using a confirmation message in Telegram or a review step in your automation tool.",
-    "1. Log every action the agent takes in a spreadsheet, Notion or Supabase table so you can see what it did and why.",
-    "1. Add a kill switch, such as a single setting or a revoked API key, that stops the agent immediately.",
-    "1. Test with a tiny amount or dummy data for a week before you raise the limits.",
-    "Watch out: the post's example was putting $2k into an AI trading bot with no stop loss, which can lose all of it, and the responsibility is yours, not the AI's.",
+    "This page explains what AI guardrails are: the limits and stop losses that stop your AI agent costing you more than you chose to risk.",
+    "At a glance: 10 minutes · Beginner · You need: an AI agent or bot you plan to run, a notes app",
+    "## The checklist",
+    "- Guardrails: these are the limits you build around an agent before it runs. You have them if you can write down what the agent may do and what it may not. If you cannot, write that list before you switch it on.",
+    "- Protection measures: these are the safeguards that act when something goes wrong. You have them if a bad result is caught by a rule, not by you noticing it later. If nothing would catch it, add a rule that does.",
+    "- Stop losses: a stop loss is a fixed point where the agent stops and the loss ends. You have one if you can name the exact number at which it halts. If you cannot name it, set one before the first run.",
+    "- A capped amount at risk: the video's example is 2k set aside for an AI bot to trade. You have this if the amount is money you could lose completely. If losing all of it would hurt, put in less.",
+    "- Your own responsibility: the agent does not carry the risk, you do. You have this if you accept that any loss is yours. If you are hoping the tool will protect you, stop and add the limits above.",
+    "- The same mindset in every domain: finance is one example, but any process that uses AI needs the same checks. You have this if every AI process you run has its own limits written down. If one has none, treat it as unprotected.",
+    "Start with: the stop loss, because it is the one check that puts a hard ceiling on what you can lose.",
+    "## Why it works",
+    "Using AI means accepting a level of risk, and the risk stays with the person who set the agent running. A guardrail turns that open-ended risk into a fixed, known amount. You decide the worst case before the agent starts, so a bad run costs you what you chose to risk and no more.",
+    "## How to set it up",
+    "1. Write down what you want the AI agent to do, in one sentence.",
+    "1. Decide the most you could lose if it goes wrong, and only use an amount you could lose completely.",
+    "1. Set a stop loss at that number, so the agent halts when it is reached.",
+    "1. Add protection measures: list the ways the process could fail and put a rule against each one.",
+    "1. Write down what the agent may do and what it may not.",
+    "1. Run it with the capped amount, not your whole budget.",
+    "1. Repeat steps 2 to 6 for every other process where you use AI.",
+    "Watch out: putting money into an AI bot with no stop loss. A trading bot with 2k and no stop loss can lose all of it, and the responsibility is yours.",
     "## Prompt to build your own",
-    "```\nYou are helping me add guardrails to an AI agent I am about to run. The agent does: <what the agent does, e.g. trades stocks, replies to customer emails>. The tools I use are: <e.g. ChatGPT, Claude Code, n8n, Google Sheets, Telegram, my broker or platform>. The most I am willing to lose or spend is <amount or limit>.\nDesign and build a simple guardrail layer with these parts:\n1. A hard cap on spend, loss or number of actions, enforced outside the AI's own instructions.\n2. Minimum permissions, with a separate account or key limited to what I can afford to lose.\n3. A human approval step for any irreversible action, sent to <where I want approval requests, e.g. Telegram or email>.\n4. An action log in <e.g. Google Sheets or Notion> recording what was done, when and why.\n5. A kill switch I can trigger in one step.\n6. A test mode that uses dummy data or a tiny amount.\nKeep it to the simplest version that works with my tools, and use British spelling. Return the step-by-step setup, any code or workflow needed, and a short checklist for testing the guardrails before I go live. Ask me any questions you need before you start.\n```",
-    "I skipped checking the guide's length against the 80 to 200 word limit for the prompt; I counted by eye only. The £1,500 in step 1 is only an illustrative example, not a figure from the post."
+    "```\nYou are helping me add guardrails to an AI agent before I run it. The agent will do this job: <describe the job in one sentence>. I use <ChatGPT, Codex or Claude Code> and I have <the tools and accounts the agent will touch>.\nDo the following:\n1. Ask me what the most I could lose is, and set that as a hard cap.\n2. Define a stop loss for that cap: the exact point where the agent must halt.\n3. List the ways this process could fail and write one protection measure for each.\n4. Write a clear list of what the agent may do and what it may not.\n5. Turn the cap, stop loss, protection measures and rules into code or configuration I can add to the agent, using <my language or tool>.\nConstraints: keep it simple, make the agent stop by default when a rule is broken, and explain each guardrail in one plain sentence.\nReturn: the guardrail list, the code or configuration, and a short checklist I can tick before each run.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48153bb60ddcb462e1682"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e48153bb60ddcb462e1682",
+  "guideTitle": "Set limits so your AI agent can't cost you everything"
 }

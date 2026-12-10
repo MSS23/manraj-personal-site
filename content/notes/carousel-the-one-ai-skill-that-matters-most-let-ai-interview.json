@@ -19,17 +19,24 @@
   "cover": null,
   "views": 719,
   "guide": [
-    "This turns a vague idea into a working build by making the AI ask you questions first, so it stops guessing. You need ChatGPT (or Codex) or Claude Code, and an idea you can describe in a sentence.",
-    "1. Open ChatGPT, Codex or Claude Code and state the idea in one or two plain sentences, without asking it to build anything yet.",
-    "1. Tell the assistant to interview you: one question at a time, and no building until it has asked everything it needs.",
-    "1. Answer each question honestly, including \"I don't know\", so it can suggest a default rather than invent one.",
-    "1. Let it cover who the thing is for, what goes in, what should come out, and what counts as done.",
-    "1. Ask it to summarise your answers as a short spec and correct anything it got wrong.",
-    "1. Only then tell it to build from that spec, and ask it to build the smallest working version first.",
-    "1. Test the result against the \"done\" line you agreed in step 4, and go back to the assistant with what is missing.",
-    "Watch out: if you skip the interview and ask for the whole build in one go, the AI fills every gap with its own guesses, and you only find out after it has built the wrong thing.",
+    "This page shows you how to stop telling AI to build something from a vague idea. You let it interview you first, so it builds what you actually want.",
+    "At a glance: 20 minutes · Beginner · You need: ChatGPT (Codex) or Claude Code",
+    "## The takeaway",
+    "When you ask AI to build something straight away, it fills every gap you left with a guess. You then spend your time fixing the guesses. Flip the order: tell the AI your rough idea, and ask it to question you until it understands what you want before it writes anything.",
+    "## Why it works",
+    "You already know most of what you want, but you rarely write it all down. Questions pull it out of you one piece at a time, which is far easier than writing a perfect brief. The AI then builds from your answers instead of its own assumptions, so you get fewer rebuilds and fewer surprises.",
+    "## Try it this week",
+    "1. Pick one small thing you have been meaning to build, such as a simple app, a script or an automation.",
+    "1. Open ChatGPT (Codex) or Claude Code and describe the idea in two or three plain sentences.",
+    "1. Add one instruction: ask me questions one at a time, and do not build anything yet.",
+    "1. Answer each question honestly, and say \"I don't know\" when you do not. That tells the AI to suggest options.",
+    "1. When the questions run out, ask the AI to summarise what it understood in a short list.",
+    "1. Correct anything in the summary that is wrong, then tell the AI to build.",
+    "1. Review the result against your answers, and send corrections as short follow-ups.",
+    "Watch out: do not let the AI start building until you have read its summary. A wrong assumption caught at that stage costs you one sentence, and caught after the build it costs you a rewrite.",
     "## Prompt to build your own",
-    "```\nYou are my product interviewer and then my builder. I want to build <one-sentence description of what I want>. The people who will use it are <who it is for>. I have access to <ChatGPT / Codex / Claude Code, plus any other tools or accounts I use>.\nDo not write any code or produce any build yet. First, interview me. Ask one question at a time and wait for my answer before the next. Cover who it is for, what goes in, what should come out, what tools or accounts I already have, what must never happen, and how we will know it is done. If I say I do not know, propose a sensible default and ask me to confirm it. Stop asking when you could build it without guessing.\nThen write a short spec in plain English from my answers: the goal, the inputs, the outputs, the steps in order, and the definition of done. Ask me to confirm or correct it.\nOnce I confirm, build the smallest working version that meets the spec. Return the finished build, a short list of the steps to run it, and a list of anything you assumed. Use British spelling and plain English, and do not add features I did not ask for.\n```"
+    "```\nYou are my interviewer before you are my builder. I want to build: <one or two sentences describing your idea>.\nAbout me: I use <ChatGPT (Codex) or Claude Code>, and my experience level is <beginner, intermediate or advanced>. My limits are <time, budget, tools you must or must not use>.\nDo not write any code or produce the final result yet. First, ask me questions one at a time. Cover who it is for, what it must do, what it must not do, what a good result looks like and what could go wrong. Keep each question short. If I answer \"I don't know\", offer two or three sensible options and let me choose.\nStop asking when you have enough to build it well. Then give me a summary in bullet points of what you understood, and a list of any assumptions you are still making. Wait for me to confirm or correct the summary. Only after I say \"build it\", create <the thing you want: an app, a script, a document or a plan> and explain how to run or use it.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481448a3ce28fb95e6a81"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481448a3ce28fb95e6a81",
+  "guideTitle": "Get better AI builds by being interviewed first"
 }

@@ -8,7 +8,7 @@
   "pillar": "AI & automation",
   "hook": "This one's going to be all about Supabase",
   "keyword": "Supabase backend setup",
-  "summary": "Supabase is the database behind my Vercel projects: it lets a site save and read data, like the reports users create.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
@@ -19,17 +19,28 @@
   "cover": "/notes/supabase-backend-setup-the-database-behind-my-vercel-project/cover.jpg",
   "views": 871,
   "guide": [
-    "Add a database to a web app with Supabase and Vercel, so your site can save and read data (for example, reports users create). You need a free Supabase account, a Vercel account, and a web project hosted on Vercel.",
-    "1. Create a new project in Supabase and choose a region close to your users.",
-    "1. Open the Supabase table editor and create a table for what you want to store, such as reports, with a column for each field.",
-    "1. Copy the project URL and the public (anon) key from the Supabase project settings.",
-    "1. Add both values as environment variables in your Vercel project settings.",
-    "1. Install the Supabase client library in your web app and connect it using those two variables.",
-    "1. Change your app to save and load that data through Supabase instead of keeping it only on the page.",
-    "1. Deploy on Vercel and check that the saved data appears in the Supabase table editor.",
-    "Watch out: keep secret keys (the service role key) out of your front-end code and only ever put the public key in the browser.",
+    "This guide shows you how to give a website or web app a backend database with Supabase, connected straight into a Vercel project.",
+    "At a glance: 30 minutes · Beginner · You need: Supabase account, Vercel account, a web app project, ChatGPT (Codex) or Claude Code",
+    "## What you are building",
+    "Your site is deployed on Vercel, and it saves and reads its data in a Supabase database instead of keeping it only on the page. A visitor uses the site, the site's server code talks to Supabase, and Supabase stores the data in the backend.",
+    "## The pieces",
+    "- Vercel: deploys your site and holds the settings it needs to reach the database.",
+    "- Supabase: the database behind the site, where your data is stored and read back.",
+    "- Your web app: the code that sends data to Supabase and shows what comes back.",
+    "## Why it works",
+    "A site on its own forgets everything that is not saved somewhere. A database in the backend keeps your data safe and separate from the pages people see. Supabase connects directly into Vercel projects, so deployment and storage work hand in hand and you do not run a server yourself.",
+    "## How to set it up",
+    "1. Create a new project in your Supabase account and wait for it to finish setting up.",
+    "1. Create a table in Supabase for the thing your site needs to keep, such as reports, with one column for each piece of information.",
+    "1. Copy the project URL and the public API key from your Supabase project settings.",
+    "1. Open your project in Vercel and add the URL and key as environment variables, or connect the project to Supabase from Vercel.",
+    "1. Add the Supabase client library to your web app and write the code that saves to and reads from your table.",
+    "1. Redeploy the project on Vercel so it picks up the new variables.",
+    "1. Use the live site to save something, then open the table in Supabase to confirm the row is there.",
+    "Watch out: keep your keys in Vercel's environment variables and never paste them into code you share or publish.",
     "## Prompt to build your own",
-    "```\nYou are helping me add a database backend to my web app using Supabase, deployed on Vercel. My app is <describe your app, e.g. a site where users create and view reports>, built with <framework, e.g. Next.js>. I have a Supabase account and a Vercel account, and my code is in <GitHub repo or local folder>.\nPlease:\n1. Design a simple table schema for <what I want to store> and give me the SQL to create it in Supabase.\n2. Show me how to install the Supabase JavaScript client and create a client using environment variables for the project URL and public anon key.\n3. Write the code to save a new <item> and to load the list of <items>.\n4. Explain exactly which environment variables to add in Vercel and where.\n5. Enable row level security on the table and write a basic policy that suits <who should read and write the data>.\nConstraints: never expose the service role key in browser code, keep the code beginner friendly, and explain each step in plain English. Return the SQL, the code files with their names, and a short checklist for testing after deploying.\n```"
+    "```\nYou are helping me add a backend database to a web app. I have a web app deployed on Vercel and a Supabase account. I want to store <what the site saves, for example user reports> in a Supabase database instead of only showing it on the page.\nPlease do the following:\n1. Design a simple table for <describe the data> and give me the SQL to create it in Supabase.\n2. Show me how to add the Supabase client library to my <framework, for example Next.js> project.\n3. Write server-side code that saves a new <item> to the table and reads the saved items back.\n4. List the exact environment variables I need and where to add them in Vercel, using placeholders for the real values.\n5. Give me a short checklist to confirm the data reaches Supabase after I redeploy.\nConstraints: keep it beginner friendly, use plain steps, never put real keys in code, and do not add tools beyond Supabase and Vercel. Return the SQL, the code and the checklist in that order.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810b93abdc10acf6ffd9"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e4810b93abdc10acf6ffd9",
+  "guideTitle": "Add a database to your web app"
 }

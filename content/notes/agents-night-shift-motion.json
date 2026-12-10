@@ -8,9 +8,9 @@
   "pillar": "Building in public",
   "hook": "24 AI agents build my app overnight. I just review it.",
   "keyword": "SWARM",
-  "summary": "Can AI agents build your app overnight? Yes: 24 of them build mine while I sleep.\nOne command in Claude Code. Research agents scope my Linear tickets, build agents implement them, and by morning there is one draft PR and a Discord ping. I decide what ships.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nFollow @manrajtalks",
+  "summary": "Can AI agents build your app overnight? Yes: 24 of them build mine while I sleep.\nOne command in Claude Code. Research agents scope my Linear tickets, build agents implement them, and by morning there is one draft PR and a Discord ping. I decide what ships.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nComment SWARM for the setup. Follow @manrajtalks",
   "body": [
-    "Can AI agents build your app overnight? Yes: 24 of them build mine while I sleep.\nOne command in Claude Code. Research agents scope my Linear tickets, build agents implement them, and by morning there is one draft PR and a Discord ping. I decide what ships.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nFollow @manrajtalks"
+    "Can AI agents build your app overnight? Yes: 24 of them build mine while I sleep.\nOne command in Claude Code. Research agents scope my Linear tickets, build agents implement them, and by morning there is one draft PR and a Discord ping. I decide what ships.\nI'm Manraj Sidhu, AI developer, and this is the real build.\nComment SWARM for the setup. Follow @manrajtalks"
   ],
   "tags": [
     "ai",
@@ -27,17 +27,31 @@
   "cover": "/notes/agents-night-shift-motion/cover.jpg",
   "views": 824,
   "guide": [
-    "Run a batch of AI agents overnight so that by morning you have one draft pull request to review. You need Claude Code, a ticket tracker such as Linear, a GitHub repository and a chat app such as Discord.",
-    "1. Write your work as real tickets in Linear, each with a clear description of what \"done\" looks like.",
-    "1. Create a Claude Code command (a saved slash command) that starts the whole run, so you only type one thing before bed.",
-    "1. Wave one: have the command launch research agents, one per ticket, that read the code and write a short plan for each ticket.",
-    "1. Wave two: have it launch build agents that each take one plan and implement it on a separate branch.",
-    "1. Merge the finished branches into a single branch and open one draft pull request on GitHub, never a direct change to your main branch.",
-    "1. Add a Discord webhook (a URL that posts a message into a channel) and have the command post the pull request link there when the run ends.",
-    "1. In the morning, read the draft pull request, run the app, and decide what ships.",
-    "Watch out: never let agents write to main, and keep the thinking (research) and the doing (build) in separate waves, so a bad plan is caught before any code is written.",
+    "This page gives you the setup for having about 24 AI agents work through your app's tickets overnight, so you wake up to one draft pull request to review.",
+    "At a glance: 2 hours · Advanced · You need: Claude Code, Linear, Discord, a Git repository with pull requests",
+    "## What you are building",
+    "One command in Claude Code starts the run. A first wave of research agents reads the tickets waiting in Linear and scopes each one, then a second wave of build agents implements them. By morning there is a single draft pull request and a Discord message telling you it is ready.",
+    "## The pieces",
+    "- Claude Code: runs the command and starts the agents in both waves, about 24 in total.",
+    "- Linear: holds the real tickets. They are the work orders the agents start from.",
+    "- Research agents (wave one): read each ticket and scope it, so the build agents know what to do.",
+    "- Build agents (wave two): implement the scoped tickets.",
+    "- Draft pull request: collects everything the agents built into one place for you to review.",
+    "- Discord: carries the report, so the result reaches you somewhere you will see it.",
+    "## Why it works",
+    "Most people use AI to code faster while they sit and watch. This setup lets the work happen while you are away. Splitting the job into a thinking wave and a doing wave keeps each agent focused. Collapsing the output into one draft pull request means you still make the only decision that matters: what ships.",
+    "## How to set it up",
+    "1. Write the work as real tickets in Linear, each one a task you would be happy to see done.",
+    "1. Create one command in Claude Code that starts the whole run.",
+    "1. Make wave one a set of research agents that read the tickets in Linear and scope each one.",
+    "1. Make wave two a set of build agents that implement the scoped tickets, about 24 agents in total across both waves.",
+    "1. Point every agent at a branch, never at main, and have the run collect its changes into one draft pull request.",
+    "1. Set the run to send a Discord message when it finishes, with a link to the draft pull request.",
+    "1. Start the command before bed, then review the draft pull request in the morning and decide what ships.",
+    "Watch out: never let agents write to main. Keep the four rules in place: work from real tickets, split thinking from doing, and report where you will see it.",
     "## Prompt to build your own",
-    "```\nYou are helping me set up an overnight multi-agent workflow in Claude Code. I use <ticket tracker, e.g. Linear>, <code host, e.g. GitHub> and <chat app, e.g. Discord>. My project lives in <repository name>.\nBuild a single saved slash command called <command name> that does the following in order:\n1. Fetch the open tickets labelled <label> from my tracker.\n2. Wave one: start one research sub-agent per ticket. Each reads the codebase and returns a short written plan. Agents must not edit files in this wave.\n3. Wave two: start one build sub-agent per plan, each working on its own branch, implementing only that plan and running the project's tests.\n4. Combine the passing branches into one branch and open a single draft pull request. Never push to or merge into main.\n5. Post the pull request link and a one-line summary per ticket to a <chat app> webhook.\nConstraints: cap the number of agents at <maximum agents>, stop and report if tests fail, and keep all secrets in environment variables, not in the command file.\nReturn the command file, any setup steps I must do by hand, and a short test plan I can run on two small tickets before trusting it.\n```"
+    "```\nYou are helping me set up an overnight multi-agent build in Claude Code.\nMy project: <describe your app and repository>.\nMy ticket tracker: Linear, project <project name>.\nMy notification channel: Discord, channel <channel name>.\nBuild me one Claude Code command that does the following:\n1. Wave one: start research agents that read the open tickets in Linear and scope each one into a short implementation plan.\n2. Wave two: start build agents that implement those plans, about <number> agents in total across both waves.\n3. Never let any agent write to main. Every agent works on a branch, and the run combines the results into one draft pull request.\n4. When the run finishes, post a Discord message with a link to the draft pull request and a short summary of what was built.\nConstraints: work only from real tickets, keep research and building as separate steps, and ask me before anything touches main.\nReturn the command definition, any agent instructions it needs, and the setup steps in order.\n```"
   ],
-  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481daac32de505992fadb"
+  "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481daac32de505992fadb",
+  "guideTitle": "Have AI agents build your tickets overnight"
 }

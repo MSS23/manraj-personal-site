@@ -8,7 +8,7 @@
   "pillar": "Claude & skills",
   "hook": "I don't know how to use every AI tool, and that's perfectly okay.",
   "keyword": "know every AI tool",
-  "summary": "I don't know how to use every AI tool, and that's fine. Get good at one before you chase the next.",
+  "summary": "",
   "body": [],
   "tags": [],
   "links": {
@@ -18,6 +18,29 @@
   "slides": [],
   "cover": "/notes/know-every-ai-tool-you-don-t-need-to/cover.jpg",
   "views": 677,
-  "guide": [],
-  "guideUrl": null
+  "guide": [
+    "This page gives you a simple way to stop worrying about every AI tool: pick one, get comfortable with it and see what comes from it.",
+    "At a glance: 10 minutes to start, 30 days to judge · Beginner · You need: One AI tool such as ChatGPT or Claude, a real task from work or a personal project",
+    "## The takeaway",
+    "You do not need to know every AI tool, or even one tool really well, to get value from them. Different tools serve different purposes, so depth in one beats a shallow look at ten. The progress comes from choosing a tool, using it until it feels comfortable and seeing what it makes possible.",
+    "## The tools mentioned",
+    "- ChatGPT: a good first pick for the 30 day trial of a single tool.",
+    "- Claude: where you pick up ideas such as hooks and MD files once you start programming with it.",
+    "- Cursor: an IDE, which is the kind of tool you reach for when you write code.",
+    "- Google Antigravity: a tool worth one short session to find out what it is and what it is for.",
+    "## Why it works",
+    "A single tool used for 30 days gives you enough time to see real results, not a first impression. Learning one tool also teaches you the habits that carry over to the next. Tools change quickly, so one you dropped a year or two ago may now be very different.",
+    "## Try it this week",
+    "1. Choose one AI tool, such as ChatGPT or Claude, and commit to it for 30 days.",
+    "1. Write down one real task from work or a personal project that the tool could help with.",
+    "1. Use the tool on that task a little each day until it feels comfortable.",
+    "1. Pick one tool you have never understood, such as Google Antigravity, and spend one evening finding out what it is.",
+    "1. Reopen a tool you gave up on a year or two ago, because it may have been completely revamped.",
+    "1. After 30 days, decide whether the tool earns a place in your workflow and note which one helped most.",
+    "Watch out: do not try to learn every tool at once, because the gain comes from getting comfortable with one.",
+    "## Prompt to build your own",
+    "```\nAct as a practical coach helping me choose and test one AI tool over 30 days.\nMy situation: I work as <your role or project>, and I want AI to help with <one real task>. The tool I will start with is <ChatGPT, Claude or another tool>. I have <time per day> each day to spend on it.\nBuild me a 30 day plan with these parts:\n1. A first week of small daily exercises, each on my real task.\n2. A short weekly check where I write down what worked and what did not.\n3. One evening, in week three, to look at a tool I have never understood: <tool name>.\n4. One tool I dropped before: <tool name>. Give me a quick way to retest it.\n5. A final checklist to decide whether this tool belongs in my workflow.\nKeep every step small and concrete. Use plain English and do not recommend tools I have not named. Return the plan as a numbered list with the daily exercises in a table.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/42d0d01124e481a3820ae3aee909a588",
+  "guideTitle": "Choose one AI tool and make it useful"
 }
