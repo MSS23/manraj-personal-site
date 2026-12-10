@@ -8,13 +8,14 @@ const navItems = [
   { id: "about", href: "/#about", label: "About" },
   { id: "work", href: "/#work", label: "Work" },
   { id: "notes", href: "/notes", label: "Notes" },
+  { id: "guides", href: "/guides", label: "Guides" },
   { id: "newsletter", href: "/#newsletter", label: "Newsletter" },
   { id: "portfolio", href: "/portfolio", label: "Portfolio" },
 ];
 
 export function Masthead() {
   const pathname = usePathname();
-  const page = pathname.startsWith("/notes") ? "notes" : pathname.startsWith("/portfolio") ? "portfolio" : null;
+  const page = pathname.startsWith("/notes") ? "notes" : pathname.startsWith("/portfolio") ? "portfolio" : pathname.startsWith("/guides") ? "guides" : null;
   const onNotes = page !== null;
   const [scrolled, setScrolled] = useState(false);
   const [spied, setActive] = useState<string | null>(null);

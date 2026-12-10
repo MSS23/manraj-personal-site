@@ -36,11 +36,12 @@ Dev only: `BREAK_UI=1 npm run dev` adds stress-test fixtures as `/notes/w1`…`/
 
 | Route | What it is |
 | --- | --- |
-| `/` | Home: hero, about, figures, work index, expertise, newest six notes, contact |
+| `/` | Home: hero, featured guides, about, figures, work index, expertise, newest six notes, contact |
 | `/portfolio` | Every project's full case study, grouped by shelf (bucket) |
 | `/notes`, `/notes/<slug>` | Reels, motion reels and carousels with their write-ups and build guides |
-| `/r` | Every guide a comment keyword unlocks |
-| `/r/<keyword>`, `/r/<keyword>/<post>` | Short links the comment-keyword DM sends; they redirect to the note's guide, or to `/r` when nothing matches |
+| `/guides` | Every guide a comment keyword unlocks, with keyword search |
+| `/r` | Permanent redirect to `/guides` |
+| `/r/<keyword>`, `/r/<keyword>/<post>` | Short links the comment-keyword DM sends; they redirect to the note's guide, or to `/guides` when nothing matches |
 | `/feed.xml`, `/sitemap.xml`, `/robots.txt` | Feeds for readers and crawlers |
 
 Canonical URLs, `metadataBase`, the sitemap and the feed all use `https://www.manrajssidhu.com` (the apex redirects to `www`).
@@ -56,7 +57,7 @@ Each note is one JSON file in `content/notes/<slug>.json` (type `Note` in `src/l
 - a real summary once production notes are stripped,
 - a cover image that exists under `public/`.
 
-Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/r`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them. It trims each line first, then matches production labels only at the start of a sentence, so indented metadata is caught too (`Metricool: scheduled`, `Drive:`, `Master:`, `Motion slides`, ...) plus two structured shapes anywhere (a `G:/My Drive/` path, a tracker code in brackets like `(STACK-24)`), so copy that names a tool (`I use Metricool: it ...`), a workflow (`Gmail trigger → new row in Google Sheets → Slack`) or a slide (`Save slide 4 for the prompt`) stays; `test/clean-text.test.mjs` pins both sides. The build log names every posted note the gate holds back, with the reason (`[notes] ... posted but held back:`).
+Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/guides`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them. It trims each line first, then matches production labels only at the start of a sentence, so indented metadata is caught too (`Metricool: scheduled`, `Drive:`, `Master:`, `Motion slides`, ...) plus two structured shapes anywhere (a `G:/My Drive/` path, a tracker code in brackets like `(STACK-24)`), so copy that names a tool (`I use Metricool: it ...`), a workflow (`Gmail trigger → new row in Google Sheets → Slack`) or a slide (`Save slide 4 for the prompt`) stays; `test/clean-text.test.mjs` pins both sides. The build log names every posted note the gate holds back, with the reason (`[notes] ... posted but held back:`).
 
 ## Projects
 
