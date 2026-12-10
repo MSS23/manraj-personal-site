@@ -18,6 +18,7 @@ export type Note = {
   keyword?: string | null;
   guide?: string[] | null; // "How to build it": the steps the comment keyword unlocks (site.py: captions.txt GUIDE: or the Notion row body)
   guideUrl?: string | null; // the same guide as a standalone public Notion page (guides.py public_page), sendable on its own
+  guideTitle?: string | null; // human-readable title for the guide (defaults to the note title when missing)
   summary: string;
   body: string[];
   tags: string[];
@@ -143,6 +144,23 @@ export function getRelatedNotes(
 
 /** "VIDEO EDIT" -> "video-edit": the /r/<keyword> short link the comment-keyword DM sends. */
 export const keywordSlug = (k: string) => (k.toLowerCase().match(/[a-z0-9]+/g) ?? []).join("-");
+
+/**
+ * The note /r/<keyword> opens, from a newest-first list.
+ * START stays on how-to-actually-start-with-ai-3-steps: one-ai-tool-30-days-motion used to store
+ * "START (auto-DM: starter prompt template)", so its slug did not match /r/start. Cleaning that
+ * keyword to START must not steal the bare short link. /r/start/<post> still matches the post id first.
+ */
+export function pickNoteByKeyword<T extends { slug: string; keyword?: string | null }>(notes: T[], keyword: string): T | undefined {
+  const key = keywordSlug(keyword);
+  if (!key) return undefined;
+  const matches = notes.filter((n) => n.keyword && keywordSlug(n.keyword) === key);
+  if (key === "start") {
+    const kept = matches.find((n) => n.slug === "how-to-actually-start-with-ai-3-steps");
+    if (kept) return kept;
+  }
+  return matches[0];
+}
 
 /** TikTok video id from a post URL, for the embed player. */
 export function tiktokId(url?: string): string | undefined {

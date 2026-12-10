@@ -1,7 +1,7 @@
 // The publish gate decides which notes become pages. Pin the reasons so a refactor cannot silently ship drafts.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { draftReason, isHumanTitle, keywordSlug, readingTimeMinutes, getRelatedNotes } from "../src/lib/note-types.ts";
+import { draftReason, isHumanTitle, keywordSlug, pickNoteByKeyword, readingTimeMinutes, getRelatedNotes } from "../src/lib/note-types.ts";
 
 const posted = { tiktok: "https://www.tiktok.com/@manrajtalks/video/1" };
 
@@ -18,6 +18,18 @@ test("keywordSlug normalises comment keywords", () => {
   assert.equal(keywordSlug("VIDEO EDIT"), "video-edit");
   assert.equal(keywordSlug("  Stack-24 "), "stack-24");
   assert.equal(keywordSlug(""), "");
+});
+
+test("pickNoteByKeyword keeps /r/start on the note that owned it before the START cleanup", () => {
+  const notes = [
+    { slug: "one-ai-tool-30-days-motion", keyword: "START" },
+    { slug: "how-to-actually-start-with-ai-3-steps", keyword: "START" },
+    { slug: "the-person-behind-the-camera", keyword: "START" },
+  ];
+  assert.equal(pickNoteByKeyword(notes, "start")?.slug, "how-to-actually-start-with-ai-3-steps");
+  assert.equal(pickNoteByKeyword(notes, "START")?.slug, "how-to-actually-start-with-ai-3-steps");
+  assert.equal(pickNoteByKeyword([{ slug: "only", keyword: "PLUGIN" }], "plugin")?.slug, "only");
+  assert.equal(pickNoteByKeyword(notes, ""), undefined);
 });
 
 test("draftReason names each hold-back cause and publishes a complete note", () => {

@@ -8,5 +8,5 @@ type Params = { keyword: string; post: string };
 export default async function PostRedirect({ params }: { params: Promise<Params> }) {
   const { keyword, post } = await params;
   const note = getNoteByPost(decodeURIComponent(post)) ?? getNoteByKeyword(decodeURIComponent(keyword));
-  redirect(note ? `/notes/${note.slug}#guide` : "/r");
+  redirect(note ? `/notes/${note.slug}#guide` : "/guides");
 }

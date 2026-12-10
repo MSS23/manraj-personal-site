@@ -41,13 +41,60 @@ export function NoteCard({ note }: { note: Note }) {
         <div className="note-card-media">
           <TikTokEmbed {...em} cover={note.cover ?? undefined} title={note.title} />
         </div>
-        <Link href={`/notes/${note.slug}`} className="note-card-body">
-          <Body note={note} />
-        </Link>
+        <div className="note-card-body-wrap">
+          <Link href={`/notes/${note.slug}`} className="note-card-body">
+            <Body note={note} />
+          </Link>
+          {note.keyword && note.guideUrl && (
+            <div className="note-card-guide-link">
+              <span className="note-card-keyword-badge">{note.keyword}</span>
+              <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="note-card-guide-btn" aria-label={`Open ${note.keyword} guide`}>
+                Open guide
+              </a>
+            </div>
+          )}
+        </div>
       </article>
     );
   }
   const label = note.kind === "carousel" ? note.slides.length > 1 ? `${note.slides.length} slides` : KIND_LABEL.carousel : KIND_LABEL[note.kind];
+  
+  // For non-reel cards, we need to avoid nested links if there's a guide
+  if (note.keyword && note.guideUrl) {
+    return (
+      <article className={`note-card ${video ? "note-card-reel " : ""}note-card-${note.kind}`}>
+        <Link href={`/notes/${note.slug}`} className="note-card-media" tabIndex={-1} aria-hidden="true">
+          {note.cover ? (
+            <Image src={note.cover} alt="" fill sizes="(max-width: 40rem) 80vw, 20rem" />
+          ) : (
+            <div className="note-card-blank" aria-hidden="true">
+              <span>M</span>
+            </div>
+          )}
+          <span className="note-card-badge">
+            {video && (
+              <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+                <path d="M2 1.5v7l6-3.5z" fill="currentColor" />
+              </svg>
+            )}
+            {label}
+          </span>
+        </Link>
+        <div className="note-card-body-wrap">
+          <Link href={`/notes/${note.slug}`} className="note-card-body">
+            <Body note={note} />
+          </Link>
+          <div className="note-card-guide-link">
+            <span className="note-card-keyword-badge">{note.keyword}</span>
+            <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="note-card-guide-btn" aria-label={`Open ${note.keyword} guide`}>
+              Open guide
+            </a>
+          </div>
+        </div>
+      </article>
+    );
+  }
+  
   return (
     <Link href={`/notes/${note.slug}`} className={`note-card ${video ? "note-card-reel " : ""}note-card-${note.kind}`}>
       <div className="note-card-media">
