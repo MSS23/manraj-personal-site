@@ -155,7 +155,7 @@
 .guide-card-more { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: underline; text-decoration-color: var(--color-rule-strong); text-underline-offset: 3px; }
 @media (hover: hover) and (pointer: fine) { .guide-card-more:hover { color: var(--color-ink); text-decoration-color: var(--color-accent); } }
 @media (max-width: 60rem) { .guides-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); } }
-@media (max-width: 40rem) { .guide-card-actions .btn, .note-keyword-actions .btn { flex: 1 0 100%; } }
+@media (max-width: 40rem) { .guide-card-actions .btn, .note-keyword-actions .btn, .note-platforms .btn { flex: 1 0 100%; } }
 
 /* Featured guides section on homepage */
 .featured-guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin-top: var(--space-xl); }
