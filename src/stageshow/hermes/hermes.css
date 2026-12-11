@@ -1,0 +1,316 @@
+/* Hermes in Telegram for iOS (the glass design), from the kit's `telegram`
+   example, with the wallpaper moved to the site's blue-grey. Everything is
+   nested under .hm so it can share a page with other demos. Inside the phone,
+   1px is 1pt. */
+.hm {
+  --hm-blue: #2383e2;
+  --hm-ink: #000;
+  --hm-meta: #9aa5b1;
+  /* UIKit-quick: off the tap fast, long soft settle */
+  --hm-ui: cubic-bezier(0.3, 0.75, 0.1, 1);
+
+  /* The page is the ground: no plate behind the phone */
+  /* The page is the ground: no plate. Cut top and bottom, where the phone
+     runs off; open at the sides, so its shadow falls on the page */
+  .ss-stage.ss-stage {
+    overflow-x: visible;
+    overflow-y: clip;
+    background: transparent;
+  }
+
+  /* Runs off the top: the newest messages are the story, the header is
+     filler. 340 wide is 715 tall; 30 from the sides and the bottom, so 225
+     runs past the top */
+  .hm-phone {
+    position: absolute;
+    top: -225px;
+    left: 30px;
+  }
+  /* The phone column: a band of the phone, 330 wide (694 tall), 14 from the
+     sides. It runs off the bottom too, under the composer, so only the home
+     indicator (filler) is cut */
+  .ss-stage[data-layout='compact'] .hm-phone {
+    top: -184px;
+    left: 14px;
+  }
+
+  .ss-phone__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---- Wallpaper: Telegram's gradient and doodles, in the site's blue-grey.
+     It runs under the status bar ---- */
+  .ss-phone__screen {
+    background:
+      radial-gradient(60% 45% at 12% 8%, #e6edf3 0%, transparent 70%),
+      radial-gradient(70% 50% at 92% 30%, #c3d7ea 0%, transparent 70%),
+      radial-gradient(70% 50% at 10% 70%, #b9d0e6 0%, transparent 70%),
+      radial-gradient(70% 45% at 90% 96%, #dde7ef 0%, transparent 70%),
+      #cddcea;
+  }
+  .hm-paper {
+    position: absolute;
+    inset: 0;
+    background: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none" stroke="%231f3a5a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpath transform="translate(22 24) rotate(-20) scale(.8)" d="M-15 6 15-6 7 22 1 12Z M1 12 15-6"/%3E%3Cpath transform="translate(78 16) rotate(10) scale(.8)" d="M-9-2c0-5 7-7 9-2 2-5 9-3 9 2 0 6-9 11-9 11s-9-5-9-11Z"/%3E%3Cpath transform="translate(134 30) scale(.8)" d="M0-11l3.5 7 7.5 1-5.5 5 1.5 7.5-7-3.5-7 3.5 1.5-7.5-5.5-5 7.5-1Z"/%3E%3Cpath transform="translate(196 18) rotate(-12) scale(.8)" d="M4 9V-7l10-3V6 M4 9a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0Z M14 6a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0Z"/%3E%3Cpath transform="translate(40 72) scale(.8)" d="M-11 7h22a7 7 0 0 0 0-14 9 9 0 0 0-17-2 6 6 0 0 0-5 16Z"/%3E%3Cpath transform="translate(104 66) rotate(-15) scale(.8)" d="M-9 0a9 9 0 1 0 18 0 9 9 0 1 0-18 0Z M-2.5 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0Z"/%3E%3Cpath transform="translate(168 76) rotate(30) scale(.8)" d="M0-8l8 14h-16Z"/%3E%3Cpath transform="translate(210 118) scale(.8)" d="M-3-10c6 0 10 4 10 10s-4 10-10 10c4-3 5-6 5-10s-1-7-5-10Z"/%3E%3Cpath transform="translate(16 128) rotate(40) scale(.8)" d="M-9-5h18v14h-18Z M-5-5v-4h10v4"/%3E%3Cpath transform="translate(66 120) rotate(-8) scale(.8)" d="M-8 0l6 6 12-14"/%3E%3Cpath transform="translate(124 118) rotate(12) scale(.8)" d="M-11 5c0-6 5-10 11-10s11 4 11 10 M-5 5v-4 M5 5v-4"/%3E%3Cpath transform="translate(178 150) rotate(-25) scale(.8)" d="M-8 6c3-3 3-7 0-10m8 13c6-6 6-14 0-20m8 26c9-9 9-23 0-32"/%3E%3Cpath transform="translate(36 180) rotate(10) scale(.8)" d="M-12 0h24M0-12v24"/%3E%3Cpath transform="translate(92 170) scale(.8)" d="M-6-10h12l-2 20h-8Z M6-6h3a3 3 0 0 1 0 6h-3"/%3E%3Cpath transform="translate(146 196) rotate(-10) scale(.8)" d="M-15 6 15-6 7 22 1 12Z M1 12 15-6"/%3E%3Cpath transform="translate(206 206) rotate(20) scale(.8)" d="M-9-2c0-5 7-7 9-2 2-5 9-3 9 2 0 6-9 11-9 11s-9-5-9-11Z"/%3E%3C/svg%3E') 0 0 / 240px 240px;
+    /* One opaque ink, faded as a whole layer, so joins never darken */
+    opacity: 0.1;
+    pointer-events: none;
+  }
+
+  /* ---- Header: floating glass, back, the name pill, the avatar ---- */
+  .hm-glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(14px) saturate(1.6);
+    box-shadow:
+      0 0 0 0.5px rgba(0, 0, 0, 0.06),
+      0 4px 14px -4px rgba(30, 45, 70, 0.18);
+  }
+  .hm-head {
+    position: absolute;
+    top: 66px;
+    right: 16px;
+    left: 16px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+  }
+  .hm-back {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    color: #1c1c1e;
+  }
+  .hm-title {
+    position: absolute;
+    left: 50%;
+    display: grid;
+    justify-items: center;
+    gap: 1px;
+    min-width: 128px;
+    padding: 6px 22px 7px;
+    border-radius: 24px;
+    transform: translateX(-50%);
+  }
+  .hm-name {
+    color: var(--hm-ink);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 20px;
+  }
+  .hm-status {
+    color: var(--hm-blue);
+    font-size: 13px;
+    line-height: 16px;
+  }
+
+  /* ---- The thread: Telegram's bubbles, restyled from the kit's ---- */
+  .hm-thread {
+    --ss-them: #fff;
+    --ss-them-text: var(--hm-ink);
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    gap: 4px;
+    padding: 64px 10px 10px;
+  }
+  /* Telegram lets a message run wider than iMessage does */
+  .hm-thread .ss-bubble {
+    max-width: 88%;
+  }
+  /* The time sits inside the bubble, low on the last line */
+  .hm-meta {
+    position: relative;
+    top: 5px;
+    margin-left: 10px;
+    color: var(--hm-meta);
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  /* The phone column draws the phone a little smaller: its smallest type steps up to stay readable */
+  .ss-stage[data-layout='compact'] :is(.hm-meta, .hm-clip__len) {
+    font-size: 13px;
+  }
+  /* The date: a small tinted pill in the middle of the wallpaper */
+  .hm-date {
+    align-self: center;
+    margin: 8px 0;
+    padding: 3px 10px;
+    border-radius: 12px;
+    background: rgba(40, 60, 90, 0.26);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 16px;
+  }
+
+  /* ---- A video with a caption: the frame fills the bubble's top, the words
+     sit under it ---- */
+  .hm-clip {
+    position: relative;
+    display: block;
+    /* out to 2px from the bubble's edge, through the kit's own padding (0.42em 0.76em) */
+    margin: calc(2px - 0.42em) calc(2px - 0.76em) 4px;
+    overflow: hidden;
+    border-radius: 16px 16px 6px 6px;
+    background: #1b1f24;
+  }
+  .hm-clip > img {
+    display: block;
+    width: 216px;
+    height: 232px;
+    object-fit: cover;
+    object-position: center 22%;
+  }
+  /* The raw take: shorter in the thread, flat and a little dark, as it left the phone */
+  .hm-clip[data-raw] > img {
+    height: 150px;
+    filter: saturate(0.6) brightness(0.86) contrast(0.94);
+  }
+  .hm-clip__len {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 2px 7px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0;
+  }
+  .hm-clip__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.42);
+    color: #fff;
+    transform: translate(-50%, -50%);
+  }
+  /* The burned-in subtitle: the reason the reel reads as finished */
+  .hm-sub {
+    position: absolute;
+    right: 10px;
+    bottom: 18px;
+    left: 10px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 24px;
+    text-align: center;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+  }
+  .hm-sub > b {
+    padding: 1px 6px 2px;
+    border-radius: 6px;
+    background: var(--hm-blue);
+    font-weight: 800;
+    text-shadow: none;
+  }
+  .hm-cap {
+    display: block;
+  }
+
+  /* ---- The approval keys: Telegram's inline keyboard, hung under the reel.
+     One tap folds the row into the posting slot ---- */
+  .hm-keys > .ss-bubble {
+    --b: transparent;
+  }
+  .hm-keys .ss-bubble__tail {
+    display: none;
+  }
+  .hm-keyrow {
+    display: flex;
+    gap: 4px;
+    width: 220px;
+    /* flush with the bubbles above: back out of the kit's bubble padding */
+    margin: -0.42em -0.76em;
+    transition: gap 0.4s var(--hm-ui);
+  }
+  .hm-key {
+    display: grid;
+    flex: 1 1 0;
+    place-items: center;
+    min-width: 0;
+    height: 36px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: rgba(40, 60, 90, 0.34);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 20px;
+    white-space: nowrap;
+    will-change: transform;
+    transition:
+      flex-grow 0.4s var(--hm-ui),
+      opacity 0.18s ease,
+      background-color 0.3s ease,
+      transform 0.14s ease;
+  }
+  .hm-key--go {
+    flex-grow: 1.5;
+  }
+  .hm-key--info {
+    flex-grow: 0.6;
+  }
+  .hm-key[data-pressed] {
+    transform: scale(0.96);
+    background: rgba(40, 60, 90, 0.5);
+  }
+  .hm-keyrow[data-done] {
+    gap: 0;
+  }
+  .hm-keyrow[data-done] > .hm-key--fold {
+    flex-grow: 0;
+    opacity: 0;
+  }
+  .hm-keyrow[data-done] > .hm-key--go {
+    background: rgba(35, 131, 226, 0.92);
+  }
+
+  /* ---- The composer: attach, the field, the mic ---- */
+  .hm-compose {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 12px 40px;
+  }
+  .hm-round {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: #6d7279;
+  }
+  .hm-field {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    height: 44px;
+    padding: 0 16px;
+    border-radius: 22px;
+    color: #a2a6ab;
+    font-size: 17px;
+    letter-spacing: -0.02em;
+  }
+}

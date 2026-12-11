@@ -47,8 +47,8 @@ export function NoteCard({ note }: { note: Note }) {
           </Link>
           {note.keyword && note.guideUrl && (
             <div className="note-card-guide-link">
-              <span className="note-card-keyword-badge">{note.keyword}</span>
-              <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="note-card-guide-btn" aria-label={`Open ${note.keyword} guide`}>
+              <span className="guide-card-keyword">{note.keyword}</span>
+              <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="btn btn-quiet btn-small" aria-label={`Open guide: ${note.keyword}`}>
                 Open guide
               </a>
             </div>
@@ -85,8 +85,8 @@ export function NoteCard({ note }: { note: Note }) {
             <Body note={note} />
           </Link>
           <div className="note-card-guide-link">
-            <span className="note-card-keyword-badge">{note.keyword}</span>
-            <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="note-card-guide-btn" aria-label={`Open ${note.keyword} guide`}>
+            <span className="guide-card-keyword">{note.keyword}</span>
+            <a href={note.guideUrl} target="_blank" rel="noopener noreferrer" className="btn btn-quiet btn-small" aria-label={`Open guide: ${note.keyword}`}>
               Open guide
             </a>
           </div>

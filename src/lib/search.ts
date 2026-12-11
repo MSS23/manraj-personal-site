@@ -8,7 +8,6 @@ export const PAGES: SearchItem[] = [
   { t: "Notes", h: "/notes", g: "Page", k: "reels carousels posts videos" },
   { t: "Guides", h: "/guides", g: "Page", k: "free prompts how to build" },
   { t: "About", h: "/#about", g: "Page", k: "manraj bio" },
-  { t: "Newsletter", h: "/#newsletter", g: "Page", k: "substack email subscribe" },
   { t: "Get in touch", h: "/#contact", g: "Page", k: "contact email linkedin" },
 ];
 

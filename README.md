@@ -40,10 +40,12 @@ Dev only: `BREAK_UI=1 npm run dev` adds stress-test fixtures as `/notes/w1`…`/
 | `/search.json` | Static index for the site search palette (pages, projects, guides, notes); fetched when the palette first opens |
 | `/portfolio` | Every project's full case study, grouped by shelf (bucket) |
 | `/notes`, `/notes/<slug>` | Reels, motion reels and carousels with their write-ups and build guides |
-| `/guides` | Every guide a comment keyword unlocks, with keyword search |
+| `/guides` | Every guide a comment keyword unlocks, with keyword search (`?k=`). Cards are `src/components/GuideCard.tsx`, shared with the home page's featured guides |
 | `/r` | Permanent redirect to `/guides` |
 | `/r/<keyword>`, `/r/<keyword>/<post>` | Short links the comment-keyword DM sends; they redirect to the note's guide, or to `/guides` when nothing matches |
 | `/feed.xml`, `/sitemap.xml`, `/robots.txt` | Feeds for readers and crawlers |
+
+There is no newsletter signup: Substack is only a link in the follow row and the footer (see `design.md`, Positioning).
 
 Canonical URLs, `metadataBase`, the sitemap and the feed all use `https://www.manrajssidhu.com` (the apex redirects to `www`).
 

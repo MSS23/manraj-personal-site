@@ -2,7 +2,6 @@ import Link from "next/link";
 import { FollowRow } from "@/components/FollowRow";
 import { NoteCard } from "@/components/NoteCard";
 import { RailNav } from "@/components/RailNav";
-import { SubstackForm } from "@/components/SubstackForm";
 import { describeNotes, getNotes } from "@/lib/notes";
 
 export function Writing() {
@@ -17,7 +16,7 @@ export function Writing() {
           <p className="lead">
             {notes.length
               ? `${describeNotes(notes)} on building with AI, all collected here. The newest six:`
-              : "Carousels and reels on building with AI. Long-form on Substack, short clips on TikTok and Instagram."}
+              : "Carousels and reels on building with AI, posted on TikTok and Instagram."}
           </p>
         </div>
       </div>
@@ -44,17 +43,6 @@ export function Writing() {
 
       <div className="container section-s">
         <div className="ledger">
-          <div className="ledger-row" id="newsletter">
-            <h3>The longer version, <em>by email</em>.</h3>
-            <div className="ledger-body">
-              <p>
-                One email when something is worth your time: what I built, what broke, what I&apos;d do differently.
-                No schedule, no filler.
-              </p>
-              <SubstackForm compact />
-            </div>
-          </div>
-
           <div className="ledger-row">
             <h3>Follow along.</h3>
             <div className="ledger-body">
