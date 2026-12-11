@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { CommandPalette } from "@/components/CommandPalette";
 
 const navItems = [
   { id: "about", href: "/#about", label: "About" },
@@ -100,11 +101,13 @@ export function Masthead() {
             </Link>
           ))}
         </nav>
+        <CommandPalette />
         <Link href="/#contact" className="btn nav-cta">
           Get in touch
         </Link>
         </div>
       </div>
+      <span className="masthead-progress" aria-hidden="true" />
     </header>
   );
 }

@@ -37,6 +37,7 @@ Dev only: `BREAK_UI=1 npm run dev` adds stress-test fixtures as `/notes/w1`…`/
 | Route | What it is |
 | --- | --- |
 | `/` | Home: hero, featured guides, about, figures, work index, expertise, newest six notes, contact |
+| `/search.json` | Static index for the site search palette (pages, projects, guides, notes); fetched when the palette first opens |
 | `/portfolio` | Every project's full case study, grouped by shelf (bucket) |
 | `/notes`, `/notes/<slug>` | Reels, motion reels and carousels with their write-ups and build guides |
 | `/guides` | Every guide a comment keyword unlocks, with keyword search |

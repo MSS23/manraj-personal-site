@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/ContactForm";
+import { CopyEmail } from "@/components/CopyEmail";
 
 const EMAIL = "contact@manrajssidhu.com";
 
@@ -19,6 +20,7 @@ export function Contact() {
             <a href={`mailto:${EMAIL}?subject=${encodeURIComponent("Hello from your site")}`} className="email-line">
               <span>{EMAIL}</span>
             </a>
+            <CopyEmail email={EMAIL} />
             <p className="contact-channel-note">
               Prefer LinkedIn?{" "}
               <a href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">
