@@ -17,7 +17,7 @@ export function About() {
           <ol className="about-numbered">
             <li>
               <p className="lead">
-                I&apos;m Manraj, an AI engineer. I build agents and automations for small teams: the enquiry
+                I&apos;m Manraj, an AI engineer. I build agents and automations: the enquiry
                 replies, the reports, the data refreshes, the admin that eats a week. Everything on this site I ran
                 on my own work first, so I know where it breaks.
               </p>

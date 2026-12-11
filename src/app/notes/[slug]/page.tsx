@@ -205,7 +205,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
               {live.length > 0 && (
                 <div className="note-platforms">
                   {live.map((p) => (
-                    <a key={p.key} className={`btn ${p.key === live[0].key ? "" : "btn-quiet"}`} href={note.links[p.key]} target="_blank" rel="noopener noreferrer">
+                    <a key={p.key} className="btn btn-quiet" href={note.links[p.key]} target="_blank" rel="noopener noreferrer">
                       {video ? "Watch" : note.kind === "newsletter" ? "Read it" : "See it"} on {p.label}
                     </a>
                   ))}
