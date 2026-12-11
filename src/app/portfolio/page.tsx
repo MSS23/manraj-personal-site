@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Colophon } from "@/components/Colophon";
 import { FollowRow } from "@/components/FollowRow";
 import { Masthead } from "@/components/Masthead";
+import { ShelfNav } from "@/components/ShelfNav";
 import { NoteCard } from "@/components/NoteCard";
 import { ProjectEntry } from "@/components/ProjectEntry";
 import { bucketOrder, buckets, projects } from "@/data/projects";
@@ -73,11 +74,12 @@ export default async function PortfolioPage() {
           <div className="section-head is-stacked">
             <h2 id="projects-h">Things I&apos;ve built.</h2>
           </div>
+          <ShelfNav shelves={bucketOrder.map((id) => ({ id: `shelf-${id}`, title: buckets[id].title, count: projects.filter((x) => x.bucket === id).length }))} />
           {bucketOrder.map((bucketId) => {
             const bucket = buckets[bucketId];
             const items = projects.filter((p) => p.bucket === bucketId);
             return (
-              <div key={bucketId} className="work-bucket">
+              <div key={bucketId} className="work-bucket" id={`shelf-${bucketId}`}>
                 <header className="work-bucket-head">
                   <div className="work-bucket-row">
                     <p className="work-bucket-index" aria-hidden="true">{bucket.index}</p>

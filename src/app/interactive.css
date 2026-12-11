@@ -51,6 +51,8 @@
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .reveal > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0px entry 280px; }
+    /* /portfolio, /notes, /guides: each card or row rises as it enters, so a long grid never arrives all at once */
+    .notes-page .section-head, .notes-page .notes-grid > *, .guides-grid > *, .works > .entry > .entry-row, .offers > .offer, .links > .link-card, .work-bucket-head { animation: rise linear both; animation-timeline: view(); animation-range: entry 0px entry 180px; } /* the row, not .entry: an animated ancestor would become the containing block of the fixed zoom overlay */
   }
 }
 
@@ -137,4 +139,25 @@
   .featured-guide-card:hover, .guide-card:hover { transform: translateY(-3px); }
 }
 
-@media print { .ticker, .search-btn, .masthead-progress, .index-filter { display: none; } .reveal > *, .index > li { animation: none; } }
+/* ── Portfolio: shelf nav that sticks under the masthead ── */
+.shelf-nav { position: sticky; top: var(--shelf-top, var(--nav-h)); z-index: var(--z-sticky); display: flex; gap: var(--space-xs); margin: 0 calc(-1 * var(--gutter)) var(--space-xl); padding: var(--space-sm) var(--gutter); overflow-x: auto; scrollbar-width: none; background: var(--color-paper-glass); -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.shelf-nav::-webkit-scrollbar { display: none; }
+.shelf-nav .notes-chip { flex: none; text-decoration: none; white-space: nowrap; }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) { .shelf-nav { background: var(--color-paper); -webkit-backdrop-filter: none; backdrop-filter: none; } }
+html:has(.shelf-nav) { scroll-padding-top: calc(var(--shelf-top, var(--nav-h)) + 69px + var(--space-sm)); } /* masthead + the 69px shelf nav: focus and anchor jumps land below both */
+
+/* ── Hover polish: /portfolio, /notes, /guides ───────────── */
+.note-card-media > img { transition: scale var(--dur-long) var(--ease-out); }
+.entry-figure-lead img { transition: scale var(--dur-long) var(--ease-out); }
+.entry-figure-lead { overflow: hidden; }
+.link-card-title, .note-card-title { transition: translate var(--dur-short) var(--ease-out); }
+.link-card, .offers > .offer { transition: background-color var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .note-card:hover .note-card-media > img { scale: 1.04; }
+  .note-card:hover .note-card-title { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+  .zoom-trigger:hover .entry-figure-lead img, .entry-figure-lead:hover img { scale: 1.03; }
+  .link-card:hover { background: var(--color-paper-2); }
+  .link-card:hover .link-card-title { translate: 6px 0; }
+}
+
+@media print { .ticker, .search-btn, .masthead-progress, .index-filter, .shelf-nav { display: none; } .reveal > *, .index > li, .notes-page .section-head, .notes-page .notes-grid > *, .guides-grid > *, .works > .entry > .entry-row, .offers > .offer, .links > .link-card, .work-bucket-head { animation: none; } }
