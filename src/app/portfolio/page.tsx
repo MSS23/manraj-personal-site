@@ -124,7 +124,7 @@ export default async function PortfolioPage() {
                 <span>Professional</span>
               </div>
               <h3 className="link-card-title">LinkedIn</h3>
-              <p className="link-card-desc">The longer write-ups of each build, and where to reach me for work.</p>
+              <p className="link-card-desc">The longer write-ups of each build.</p>
               <p className="link-card-cta">Connect on LinkedIn</p>
             </a>
             <a className="link-card" href="https://www.instagram.com/manrajtalks/" target="_blank" rel="noopener noreferrer">
