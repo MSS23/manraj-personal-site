@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FollowRow } from "@/components/FollowRow";
 import { NoteCard } from "@/components/NoteCard";
+import { RailNav } from "@/components/RailNav";
 import { SubstackForm } from "@/components/SubstackForm";
 import { describeNotes, getNotes } from "@/lib/notes";
 
@@ -24,7 +25,7 @@ export function Writing() {
       {latest.length > 0 && (
         <div className="container">
           <div className="rail-wrap">
-            <ul className="rail" tabIndex={0} aria-label="Latest notes" style={{ listStyle: "none", margin: 0 }}>
+            <ul className="rail" id="notes-rail" tabIndex={0} aria-label="Latest notes" style={{ listStyle: "none", margin: 0 }}>
               {latest.map((n) => (
                 <li key={n.slug}>
                   <NoteCard note={n} />
@@ -36,6 +37,7 @@ export function Writing() {
             <Link href="/notes" className="btn btn-quiet">
               All {notes.length} notes
             </Link>
+            <RailNav target="notes-rail" />
           </p>
         </div>
       )}

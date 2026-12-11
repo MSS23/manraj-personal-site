@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Geist } from "next/font/google";
 import "./globals.css";
 import "./notes.css";
+import "./interactive.css";
 import { SOCIALS } from "@/components/FollowRow";
 
 const fraunces = Fraunces({

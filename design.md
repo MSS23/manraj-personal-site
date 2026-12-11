@@ -40,7 +40,17 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 - Fields: 44px, a 1px muted border, the focus ring as an inset outline.
 
 ## Motion
-- Character: still. No reveal; state changes at `--dur-short` on `--ease-out`; disclosures open on `grid-template-rows`; under reduced motion everything ends at once.
+- Character: restrained but alive (changed on purpose 2026-12-11; it was "still, no reveal"). The owner asked for a site people want to click around. All of it lives in `src/app/interactive.css`.
+- Entrances: the hero copy, portrait and run log rise once on load. Sections rise as they scroll in (`animation-timeline: view()`, CSS only; browsers without it show the page at rest). Index rows replay a short stagger when the shelf filter changes.
+- Loops: one, the stack ticker under the hero. It is decorative (`aria-hidden`; the stack is a row of the About facts), pauses under the pointer and stands still under reduced motion. The live dot beats three times and stops. Nothing else loops.
+- State changes at `--dur-short` on `--ease-out`; disclosures open on `grid-template-rows`; under reduced motion everything ends at once and scroll reveals are off.
+- The hero head and portrait animate position only, never opacity: they are the LCP candidates.
+
+## Interaction
+- Search: the masthead button, `/` or Ctrl/Cmd+K opens a `<dialog>` palette over pages, projects, guides and notes. The index is `/search.json` (static), fetched on first open; `matchItems()` in `src/lib/search.ts` ranks it and is unit-tested.
+- Index (`#work`): shelf filter chips (the `.notes-chip` control), and on a mouse a preview card with the project's screenshot and result line that follows the pointer. Touch and screen readers get the result line in the row.
+- Run log (hero): four claims, each a link to the case study that backs it. Add a line only when a case study on /portfolio supports it.
+- Figures count up once when they scroll into view; the server renders the final value.
 
 ## Exports
 `tokens.css` in this project. `tailwind.config.ts` mirrors the colour and font roles as `var()` utilities (`bg-paper`, `text-ink`, `font-display`). DTCG or shadcn blocks are added here on request, per `export-formats.md`.

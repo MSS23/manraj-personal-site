@@ -1,4 +1,4 @@
-const items = [
+export const STACK = [
   "Claude",
   "Claude Code",
   "MCP",
@@ -19,7 +19,7 @@ export function Marquee() {
   return (
     <div className="marquee">
       <dt>Stack</dt>
-      <dd>{items.join(", ")}</dd>
+      <dd>{STACK.join(", ")}</dd>
     </div>
   );
 }
