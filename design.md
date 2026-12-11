@@ -51,6 +51,8 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 - Index (`#work`): shelf filter chips (the `.notes-chip` control), and on a mouse a preview card with the project's screenshot and result line that follows the pointer. Touch and screen readers get the result line in the row.
 - Run log (hero): four claims, each a link to the case study that backs it. Add a line only when a case study on /portfolio supports it.
 - Figures count up once when they scroll into view; the server renders the final value.
+- Portfolio shelf nav (`ShelfNav.tsx`): the four shelves as chips that stick under the masthead while `#projects` scrolls, the shelf in view lit. Its offset is the measured masthead height, since the masthead is two rows on phones.
+- /portfolio, /notes, /guides: cards and rows rise one by one as they enter (same CSS scroll timeline). On the portfolio the animation sits on `.entry-row`, never on `.entry`: an animated ancestor becomes the containing block of the fixed zoom overlay and clips it.
 
 ## Exports
 `tokens.css` in this project. `tailwind.config.ts` mirrors the colour and font roles as `var()` utilities (`bg-paper`, `text-ink`, `font-display`). DTCG or shadcn blocks are added here on request, per `export-formats.md`.
