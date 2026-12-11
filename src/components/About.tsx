@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { Marquee } from "@/components/Marquee";
 
@@ -49,11 +50,7 @@ export function About() {
                 </li>
                 <li>
                   <p>
-                    I write the longer thoughts on{" "}
-                    <a href="https://substack.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
-                      Substack
-                    </a>{" "}
-                    and post the shorter ones on{" "}
+                    I post what I&apos;m building on{" "}
                     <a href="https://www.instagram.com/manrajtalks/" target="_blank" rel="noopener noreferrer">
                       Instagram
                     </a>{" "}
@@ -86,6 +83,10 @@ export function About() {
           </button>
         </div>
 
+        <figure className="portrait about-portrait">
+          <Image src="/assets/portrait-hero.webp" alt="Portrait of Manraj Sidhu." width={800} height={800} sizes="(max-width: 60rem) 90vw, 30vw" />
+        </figure>
+
         <dl className="facts">
             <div>
               <dt>Working on</dt>
@@ -106,7 +107,7 @@ export function About() {
             </div>
             <div>
               <dt>Writing</dt>
-              <dd>Substack, sporadic but honest</dd>
+              <dd>Build notes on this site, from the reels</dd>
             </div>
             <div>
               <dt>Short-form</dt>

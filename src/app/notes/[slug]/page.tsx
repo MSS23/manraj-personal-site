@@ -8,7 +8,6 @@ import { FollowRow } from "@/components/FollowRow";
 import { Masthead } from "@/components/Masthead";
 import { NoteCard } from "@/components/NoteCard";
 import { SlideDeck } from "@/components/SlideDeck";
-import { SubstackForm } from "@/components/SubstackForm";
 import { TikTokEmbed } from "@/components/TikTokEmbed";
 import { formatDate, getNote, getNotes, getRelatedNotes, isVideo, KIND_LABEL, readingTimeMinutes, reelEmbed } from "@/lib/notes";
 import { RESOURCES_URL, stripCta } from "@/lib/note-types";
@@ -179,10 +178,10 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
               )}
 
               <aside className="note-keyword" aria-label="Resources">
-                <span className="note-keyword-label">Resources</span>
+                <span className="note-keyword-label">{note.guideUrl ? "Free guide" : "Resources"}</span>
                 <span className="note-keyword-desc">
                   {note.guideUrl
-                    ? "This guide is a standalone Notion page you can send to anyone. The prompts, blueprints, checklists and setups behind every video are in the library."
+                    ? "The full setup, the tools and a prompt to build your own, on one page you can share."
                     : note.guide?.length
                       ? "The build steps are above. The prompts, blueprints, checklists and setups behind every video live in my Notion library."
                       : "The prompts, blueprints, checklists and setups behind every video live in my Notion library."}
@@ -224,7 +223,6 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
               <div className="note-follow">
                 <p className="note-follow-label">Follow for the next one</p>
                 <FollowRow compact />
-                <SubstackForm />
               </div>
             </div>
           </div>

@@ -3,12 +3,11 @@ import { Colophon } from "@/components/Colophon";
 import { FollowRow } from "@/components/FollowRow";
 import { Masthead } from "@/components/Masthead";
 import { NotesGrid } from "@/components/NotesGrid";
-import { SubstackForm } from "@/components/SubstackForm";
 import { describeNotes, getNotes, getSeries } from "@/lib/notes";
 
 export const metadata: Metadata = {
   title: "Notes · Manraj Sidhu",
-  description: "Every reel and post I've put out about building with AI, in one place. Watch them here and follow along on TikTok, Instagram and Substack.",
+  description: "Every reel and post I've put out about building with AI, in one place. Watch them here and follow along on TikTok and Instagram.",
   alternates: { canonical: "https://www.manrajssidhu.com/notes", types: { "application/rss+xml": "https://www.manrajssidhu.com/feed.xml" } },
   openGraph: {
     title: "Notes · Manraj Sidhu",
@@ -43,10 +42,7 @@ export default function NotesPage() {
           <div className="section-head is-stacked">
             <h2>Follow for the next one.</h2>
           </div>
-          <div className="notes-close">
-            <FollowRow />
-            <SubstackForm />
-          </div>
+          <FollowRow />
         </section>
       </main>
       <Colophon />

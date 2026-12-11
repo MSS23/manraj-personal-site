@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { GuidesList } from "@/components/GuidesList";
-import { Newsletter } from "@/components/Newsletter";
 import { Colophon } from "@/components/Colophon";
 import { Masthead } from "@/components/Masthead";
 import { getNotes } from "@/lib/notes";
@@ -53,14 +52,11 @@ export default function GuidesPage() {
         <section className="container notes-head">
           <h1>Guides</h1>
           <p className="lead">
-            Came from a video? Comment the keyword or search below.
-            Each guide includes the setup, tools, and a prompt to build your own.
+            Every guide from the videos, free to open. Search the keyword you saw, or browse.
+            Each one gives you the setup, the tools and a prompt to build your own.
           </p>
         </section>
         <GuidesList guides={guides} />
-        <section className="container" style={{ marginTop: "4rem" }}>
-          <Newsletter />
-        </section>
       </main>
       <Colophon />
     </>

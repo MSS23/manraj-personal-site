@@ -13,7 +13,7 @@ import { liveStats, withLive } from "@/lib/live";
 export const metadata: Metadata = {
   title: "Portfolio · Manraj Sidhu",
   description:
-    "The projects and the posts in one place, and where to follow along on Instagram, TikTok, LinkedIn and Substack.",
+    "The projects and the posts in one place, and where to follow along on Instagram, TikTok and LinkedIn.",
   alternates: { canonical: "https://www.manrajssidhu.com/portfolio" },
   openGraph: {
     title: "Portfolio · Manraj Sidhu",
@@ -119,14 +119,6 @@ export default async function PortfolioPage() {
             <h2 id="elsewhere-h">Same work, different rooms.</h2>
           </div>
           <div className="links">
-            <a className="link-card" href="https://substack.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
-              <div className="link-card-row">
-                <span>Longer letters</span>
-              </div>
-              <h3 className="link-card-title">Substack</h3>
-              <p className="link-card-desc">The longer write-ups, when something is worth an email. No schedule, no filler.</p>
-              <p className="link-card-cta">Read on Substack</p>
-            </a>
             <a className="link-card" href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">
               <div className="link-card-row">
                 <span>Professional</span>

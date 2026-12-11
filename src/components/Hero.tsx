@@ -1,27 +1,14 @@
-import Image from "next/image";
 import Link from "next/link";
 import { CountUp } from "@/components/CountUp";
 import { STACK } from "@/components/Marquee";
 import { projects } from "@/data/projects";
 import { getNotes, isVideo } from "@/lib/notes";
 import { fmt, type Live } from "@/lib/live";
+import { HermesDemo } from "@/stageshow/hermes/HermesDemo";
 
-const Tick = () => (
-  <svg className="runlog-tick" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
-);
-
-/** Stage hero: the head on seven columns, the portrait on five with the run log pinned to it; the stack ticker closes the stage. */
-export function Hero({ live }: { live: Live }) {
+/** Stage hero: the head on seven columns, the Hermes demo on five; the stack ticker closes the stage. */
+export function Hero() {
   const latest = getNotes()[0];
-  // each line is a claim a case study backs; the link goes to that case study
-  const log = [
-    { href: "/portfolio#entry-claude", text: "Day prepped by a scheduled agent" },
-    { href: "/portfolio#entry-hermes", text: "Raw clip captioned and given a posting slot" },
-    { href: "/portfolio#entry-mcp", text: "1,199 tests, bit-for-bit with Showdown" },
-    { href: "/portfolio#entry-draft-league", text: `${fmt(live.draftUsers)} sign-ups on the draft simulator` },
-  ];
   return (
     <>
     <section className="hero proof" id="top">
@@ -49,31 +36,17 @@ export function Hero({ live }: { live: Live }) {
           </div>
         </div>
 
-        <div className="hero-side">
-        <figure className="hero-figure hero-portrait">
-          <div className="sheet">
-            <div className="shot">
-              <Image src="/assets/portrait-hero.webp" alt="Portrait of Manraj Sidhu." width={800} height={800} sizes="(max-width: 60rem) 90vw, 40vw" preload />
-            </div>
+        <figure className="hero-side hero-demo" aria-label="Demo of Hermes, a Telegram bot: a raw clip lands in Drive, the bot cuts, subtitles and captions it, and one tap on Approve gives the reel a posting slot.">
+          {/* the figure label describes it; the chat inside is not read out a second time */}
+          <div aria-hidden="true">
+            <HermesDemo />
           </div>
+          <figcaption>
+            <Link href="/portfolio#entry-hermes">
+              How Hermes works <span aria-hidden="true">→</span>
+            </Link>
+          </figcaption>
         </figure>
-          <aside className="runlog" aria-label="Shipped and running">
-            <p className="runlog-head">
-              <span className="pulse" aria-hidden="true" />
-              Shipped and running
-            </p>
-            <ol>
-              {log.map((l, i) => (
-                <li key={l.href} style={{ "--i": i } as React.CSSProperties}>
-                  <Link href={l.href}>
-                    <Tick />
-                    <span>{l.text}</span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </aside>
-        </div>
       </div>
     </section>
 
