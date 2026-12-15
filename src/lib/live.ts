@@ -6,6 +6,7 @@ import type { Project } from "@/data/projects";
  * figure we knew, so the site never shows a zero.
  *
  * Env: CLERK_SECRET_KEY_VGC (VGC Team Report), CLERK_SECRET_KEY_DRAFT (Draft Simulator).
+ * GATE_SMOKE=1 (set by the local gate) always uses the fallback and sends no request.
  */
 export type Live = { vgcUsers: number; vgcActive30d: number; draftUsers: number };
 
@@ -39,6 +40,7 @@ async function active30d(key: string) {
 }
 
 export async function liveStats(): Promise<Live> {
+  if (process.env.GATE_SMOKE === "1") return FALLBACK;
   const vgc = process.env.CLERK_SECRET_KEY_VGC;
   const draft = process.env.CLERK_SECRET_KEY_DRAFT;
   const [vgcUsers, vgcActive30d, draftUsers] = await Promise.all([

@@ -12,22 +12,32 @@ How to change this site. For humans, start with `README.md`.
 
 ## Checks
 
-Run the full local suite before merging:
-
-```bash
-npm run ci:local   # typecheck, lint, test, build — same steps as GitHub Actions
-```
+Run the local gate (below) before merging. `npm run ci:local` is the same suite without the browser smoke.
 
 Paste the result in the PR or the squash commit message. `npm test` covers `cleanText` / `cleanGuide` and the publish gate (`draftReason`, titles, related notes, reading time).
 
-GitHub Actions also runs that suite on PRs and on pushes to `main`, except markdown-only changes (which are ignored) and notes-only pushes to `main` (Vercel already builds production for those). Put `[skip ci]` in the commit message when Actions minutes must not be used.
+The GitHub Actions workflow runs the `ci:local` steps and only starts by hand (`workflow_dispatch`).
+
+## Local gate
+
+```bash
+npm run check   # typecheck, lint, test, build, then a Playwright smoke
+```
+
+- The smoke (`scripts/smoke.mjs`) serves the production build and opens `/`, `/portfolio`, `/notes`, `/guides` and one note at 1280 and 390 px. Screenshots go to `gate-artifacts/screenshots/` (gitignored). It blocks browser requests to every other host and needs no env vars.
+- The gate sets `GATE_SMOKE=1`, which makes `src/lib/live.ts` return its fallback figures with no request. Any new server-side fetch must check it first. Never set it in Vercel.
+- The npm scripts call tools as `node node_modules/...` because the `&` in this folder's path breaks the `.bin` shims on Windows. Keep them that way.
+- `playwright` is pinned to the version whose Chromium is already in `%LOCALAPPDATA%\ms-playwright`. Do not bump it without checking that; never download another browser.
+- When the gate is green and a different model has reviewed the diff, squash to one commit and merge/push to `dev`.
+- Vercel never builds from Git (`vercel.json`; check with `sh scripts/test-vercel-ignore.sh`). That includes the daily notes sync: new notes go live only with the next production deploy.
+- Production only on Manraj's explicit yes: `vercel pull --yes --environment=production`, `vercel build --prod`, `vercel deploy --prebuilt --prod`, then verify the live URL.
 
 ## Review and promotion
 
 - A different model than the author reviews the change before it is merged into `dev`.
-- Promote `dev` to `main` only when those local (or CI) checks pass and that review is done.
-- Production is a merge or push to `main`; Vercel deploys automatically. `ignoreCommand` in `vercel.json` skips a build when only `docs/` or `*.md` changed since the last successful deploy. Test that with `sh scripts/test-vercel-ignore.sh`.
-- After a production deploy, confirm it via the GitHub deployments API and a live fetch of the canonical https://www.manrajssidhu.com (homepage and `/notes`).
+- Promote `dev` to `main` only when the local gate passes and that review is done.
+- Merging or pushing to `main` does not deploy. Production is the manual deploy in Local gate.
+- After a production deploy, confirm it with a live fetch of the canonical https://www.manrajssidhu.com (homepage and `/notes`).
 
 ## Content rules
 

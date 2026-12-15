@@ -4,22 +4,22 @@ Next.js (App Router), TypeScript and Tailwind. Live at https://www.manrajssidhu.
 
 ## Run locally
 
-Needs Node 22 (`engines` in `package.json`; CI uses the same).
+Needs Node 22 (`engines` in `package.json`).
 
 ```bash
 npm ci
 npm run dev        # http://localhost:3000
 ```
 
-Checks (the same steps `.github/workflows/ci.yml` runs on Node 22, except markdown/docs-only changes and notes-only pushes to `main`):
+Checks:
 
 ```bash
-npm run ci:local   # typecheck, lint, test, build
+npm run check      # local gate: typecheck, lint, test, build, browser smoke (see AGENTS.md, Local gate)
 ```
 
 `npm test` covers `cleanText` / `cleanGuide` and the publish gate. Agents should follow `AGENTS.md` for branching, review and promotion.
 
-Vercel skips a build only when nothing outside `docs/` and `*.md` changed since the last successful deploy (`VERCEL_GIT_PREVIOUS_SHA`). If that SHA is empty or not in the clone, or the diff fails, it builds. See `ignoreCommand` in `vercel.json`. Test it with `sh scripts/test-vercel-ignore.sh`.
+Vercel never builds from Git pushes; production is a manual deploy (see `AGENTS.md`, Local gate).
 
 ## Environment
 
