@@ -1,11 +1,11 @@
 // Local gate smoke: serves the production build, checks the main screens, saves screenshots.
 // Needs a finished `next build`. Browser requests to any other host are blocked,
 // and GATE_SMOKE stops the server fetching live figures.
-import { spawn, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { once } from "node:events";
 import { mkdirSync } from "node:fs";
-import { createServer } from "node:net";
 import { chromium } from "playwright";
+import { freePort, isRunning, startServer, waitUntilUp } from "./local-server.mjs";
 
 const OUT = "gate-artifacts/screenshots";
 const SCREENS = [
@@ -20,20 +20,10 @@ const VIEWPORTS = [
   { width: 390, height: 844 },
 ];
 
-const port = await new Promise((resolve, reject) => {
-  const s = createServer().once("error", reject);
-  s.listen(0, "127.0.0.1", () => {
-    const { port } = s.address();
-    s.close(() => resolve(port));
-  });
-});
+const port = await freePort();
 const base = `http://127.0.0.1:${port}`;
-const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-H", "127.0.0.1", "-p", String(port)], {
-  stdio: ["ignore", "ignore", "inherit"],
-  env: { ...process.env, GATE_SMOKE: "1" },
-});
-
-const serverRunning = () => server.exitCode === null && server.signalCode === null;
+const server = startServer(port, { stdio: ["ignore", "ignore", "inherit"] });
+const serverRunning = () => isRunning(server);
 
 /** Wait up to 5s for the server to exit, then force it, so the gate never leaves it behind. */
 async function stopServer() {
@@ -54,11 +44,7 @@ async function stopServer() {
 
 let browser;
 try {
-  const deadline = Date.now() + 30_000;
-  while (!(await fetch(base).then((r) => r.ok, () => false))) {
-    if (!serverRunning() || Date.now() > deadline) throw new Error("next start did not come up");
-    await new Promise((r) => setTimeout(r, 250));
-  }
+  await waitUntilUp(base, server);
 
   const notePath = (await (await fetch(`${base}/notes`)).text()).match(/href="(\/notes\/[^"#?]+)"/)?.[1];
   if (!notePath) throw new Error("/notes links to no note");

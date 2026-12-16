@@ -13,7 +13,7 @@
     "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
     "test": "node --experimental-strip-types --no-warnings --test test/*.test.mjs",
     "ci:local": "npm run typecheck && npm run lint && npm test && npm run build",
-    "check": "node scripts/gate.mjs"
+    "check": "node scripts/with-heavy-lock.mjs node scripts/gate.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

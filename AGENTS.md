@@ -25,6 +25,8 @@ npm run check   # typecheck, lint, test, build, then a Playwright smoke
 ```
 
 - The smoke (`scripts/smoke.mjs`) serves the production build and opens `/`, `/portfolio`, `/notes`, `/guides` and one note at 1280 and 390 px. Screenshots go to `gate-artifacts/screenshots/` (gitignored). It blocks browser requests to every other host and needs no env vars.
+- It takes the PC-wide heavy lock through `scripts/with-heavy-lock.mjs` (a copy of the fleet-ops template; do not edit it here). `[heavy-lock] waiting` means another repo's check is running. Without fleet-ops the gate just runs.
+- To drive a feature as a user and keep evidence, use `.cursor/skills/verify-manraj-site/SKILL.md`. It shares the gate's server code (`scripts/local-server.mjs`).
 - The gate sets `GATE_SMOKE=1`, which makes `src/lib/live.ts` return its fallback figures with no request. Any new server-side fetch must check it first. Never set it in Vercel.
 - The npm scripts call tools as `node node_modules/...` because the `&` in this folder's path breaks the `.bin` shims on Windows. Keep them that way.
 - `playwright` is pinned to the version whose Chromium is already in `%LOCALAPPDATA%\ms-playwright`. Do not bump it without checking that; never download another browser.
