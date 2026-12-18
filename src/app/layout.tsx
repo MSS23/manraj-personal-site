@@ -4,6 +4,9 @@ import { Fraunces, Geist } from "next/font/google";
 import "./globals.css";
 import "./notes.css";
 import "./interactive.css";
+import "./projects.css";
+import "./profile.css";
+import "./navigation.css";
 import { SOCIALS } from "@/components/FollowRow";
 
 const fraunces = Fraunces({

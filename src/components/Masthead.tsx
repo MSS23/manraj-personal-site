@@ -15,10 +15,10 @@ const navItems = [
 export function Masthead() {
   const pathname = usePathname();
   const page = pathname.startsWith("/notes") ? "notes" : pathname.startsWith("/portfolio") ? "portfolio" : pathname.startsWith("/guides") ? "guides" : null;
-  const onNotes = page !== null;
+
   const [scrolled, setScrolled] = useState(false);
   const [spied, setActive] = useState<string | null>(null);
-  const active = onNotes ? page : spied; // on /notes and /portfolio that link stays lit
+  const active = page ?? spied;
   const navRef = useRef<HTMLElement | null>(null);
   const [pill, setPill] = useState<{ left: number; width: number } | null>(null);
 
@@ -29,26 +29,29 @@ export function Masthead() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Scrollspy on the home page only; on /notes the Notes link stays lit.
+  // Track just the home sections represented in the main navigation.
   useEffect(() => {
-    if (onNotes) return;
-    if (!("IntersectionObserver" in window)) return;
-    const sections = [...navItems, { id: "work" }]
-      .map((n) => document.getElementById(n.id))
-      .filter((el): el is HTMLElement => Boolean(el));
-    if (!sections.length) return;
-    const spy = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) setActive(visible.target.id === "work" ? "portfolio" : visible.target.id);
-      },
-      { rootMargin: "-40% 0px -50% 0px", threshold: [0, 0.25, 0.5, 0.75, 1] },
-    );
-    sections.forEach((s) => spy.observe(s));
+    if (pathname !== "/" || !("IntersectionObserver" in window)) return;
+    const sections = new Map([
+      ["#about", "about"],
+      ["#work", "portfolio"],
+      [".featured-guides", "guides"],
+      ["#elsewhere", "notes"],
+    ]);
+    const targets = Array.from(sections, ([selector, id]) => ({
+      element: document.querySelector(selector), id,
+    }));
+    const visible = new Set<Element>();
+    const spy = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      }
+      setActive(targets.find(({ element }) => element && visible.has(element))?.id ?? null);
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    targets.forEach(({ element }) => { if (element) spy.observe(element); });
     return () => spy.disconnect();
-  }, [onNotes]);
+  }, [pathname]);
 
   // Measure the active link and slide the pill underneath it.
   useEffect(() => {
@@ -75,7 +78,7 @@ export function Masthead() {
   return (
     <header className={`masthead ${scrolled ? "is-scrolled" : ""}`}>
       <div className="container masthead-inner">
-        <Link href="/#top" className="mark" aria-label="Home">
+        <Link href="/#top" className="mark" aria-label="Manraj Sidhu home">
           <span className="mark-glyph">Manraj Sidhu</span>
         </Link>
         <div className="masthead-right">
@@ -93,7 +96,7 @@ export function Masthead() {
               href={item.href}
               data-id={item.id}
               className={active === item.id ? "is-active" : ""}
-              aria-current={active === item.id ? "page" : undefined}
+              aria-current={active === item.id ? (item.href === pathname ? "page" : "location") : undefined}
             >
               {item.label}
             </Link>
@@ -101,7 +104,7 @@ export function Masthead() {
         </nav>
         <CommandPalette />
         <Link href="/#contact" className="btn nav-cta">
-          Get in touch
+          Contact
         </Link>
         </div>
       </div>

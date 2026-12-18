@@ -1,8 +1,9 @@
 "use client";
 
+import Link from "next/link";
+
 import Image from "next/image";
 import { useState } from "react";
-import { Marquee } from "@/components/Marquee";
 
 export function About() {
   const [expanded, setExpanded] = useState(false);
@@ -12,7 +13,7 @@ export function About() {
       <div className="container about-grid">
 
         <div className="about-body">
-          <h2>What I’m working on.</h2>
+          <h2>A little about me</h2>
 
           <ol className="about-numbered">
             <li>
@@ -25,14 +26,13 @@ export function About() {
             </li>
             <li>
               <p>
-                I compete in Pokémon VGC, the official doubles format, and travel to regional tournaments when I
-                can. The format is full of repetitive analysis: damage maths, speed tiers, threat coverage. So I
-                built the tools I wished existed, for myself first and the community second.
+                I compete in Pokémon doubles tournaments. After rebuilding the same spreadsheet for each event,
+                I made <a href="/portfolio#entry-vgc">VGC Team Report</a> to spot difficult matchups before I play.
               </p>
             </li>
           </ol>
 
-          <div className={`about-rest ${expanded ? "is-open" : ""}`} id="about-rest" aria-hidden={!expanded}>
+          <div className={`about-rest ${expanded ? "is-open" : ""}`} id="about-rest" inert={!expanded}>
             <div className="about-rest-grid">
               <ol className="about-numbered about-numbered-rest" start={4} style={{ counterReset: "about 3" }}>
                 <li>
@@ -52,8 +52,7 @@ export function About() {
                     <a href="https://www.tiktok.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
                       TikTok as @manrajtalks
                     </a>
-                    . The thread through all of it is the same: AI inside a workflow, taking the parts of the job I
-                    never want to do again.
+                    .
                   </p>
                 </li>
               </ol>
@@ -68,7 +67,7 @@ export function About() {
             onClick={() => setExpanded((v) => !v)}
             suppressHydrationWarning
           >
-            <span className="about-toggle-label">{expanded ? "Show less" : "More about Manraj"}</span>
+            <span className="about-toggle-label">{expanded ? "Show less" : "More about me"}</span>
             <span className="about-toggle-chevron" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -82,35 +81,22 @@ export function About() {
         </figure>
 
         <dl className="facts">
-            <div>
-              <dt>Working on</dt>
-              <dd>AI agents, video editing and Atlaria</dd>
-            </div>
-            <div>
-              <dt>Tools</dt>
-              <dd>TypeScript, Python, Postgres, n8n</dd>
-            </div>
-            <Marquee />
-            <div>
-              <dt>Competing</dt>
-              <dd>Pokémon VGC regionals</dd>
-            </div>
-            <div>
-              <dt>Off-screen</dt>
-              <dd>Padel, badly and often</dd>
-            </div>
-            <div>
-              <dt>Writing</dt>
-              <dd>Build notes on this site, from the reels</dd>
-            </div>
-            <div>
-              <dt>Short-form</dt>
-              <dd><a href="https://x.com/manrajtalks">@manrajtalks on X</a>, Instagram and TikTok</dd>
-            </div>
-            <div>
-              <dt>Podcast</dt>
-              <dd>The DMC Podcast, 3 seasons on Spotify</dd>
-            </div>
+          <div>
+            <dt>Building</dt>
+            <dd><a href="/portfolio#entry-atlaria">Atlaria</a> and <a href="/portfolio#entry-hermes">Hermes</a></dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd>TypeScript, Python, Postgres, n8n</dd>
+          </div>
+          <div>
+            <dt>Writing</dt>
+            <dd><Link href="/notes">Notes on building with AI</Link></dd>
+          </div>
+          <div>
+            <dt>Social</dt>
+            <dd><a href="https://x.com/manrajtalks">@manrajtalks on X</a></dd>
+          </div>
         </dl>
       </div>
     </section>

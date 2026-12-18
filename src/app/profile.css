@@ -1,0 +1,49 @@
+/* Keep the caption outside the fade at the edges of the cropped phone. */
+.hero.proof {
+  mask-image: none;
+  padding-bottom: 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.hero .hero-inner { min-height: 0; }
+.hero .stage-copy { min-width: 0; }
+.hero .stage-copy .lead {
+  max-width: 42ch;
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+.hero .hero-demo > div {
+  mask-image: linear-gradient(transparent, var(--color-ink) 9%, var(--color-ink) 96%, transparent);
+}
+.hero .hero-demo figcaption a {
+  color: var(--color-ink);
+  text-underline-offset: var(--space-2xs);
+}
+.about-grid .about-body { gap: var(--space-lg); }
+.about-grid .about-numbered { gap: var(--space-md); }
+.about-grid .about-numbered > li { display: block; }
+.about-grid .about-numbered > li::before { content: none; }
+.about-grid .about-rest:not(.is-open) { margin-top: calc(-1 * var(--space-lg)); }
+.about-grid .about-rest.is-open .about-rest-grid { padding: 0; }
+.about-grid .about-rest-grid:focus-within { overflow: visible; }
+.about-grid .facts { margin-top: 0; }
+.about-grid .facts > div {
+  grid-template-columns: 6em minmax(0, 1fr);
+  gap: var(--space-sm);
+}
+.about-grid a { color: var(--color-ink); text-underline-offset: var(--space-2xs); }
+@media (min-width: 60.01rem) {
+  .about-grid .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 60rem) {
+  .hero .hero-inner { gap: var(--space-lg); padding-block: var(--space-lg); }
+  .hero .stage-copy { gap: var(--space-md); justify-self: center; }
+  .hero .stage-copy h1 { max-width: none; font-size: clamp(2.25rem, 11vw, 4rem); }
+  .hero .stage-copy h1 .line { display: inline; }
+  .hero .hero-demo figcaption { margin-top: var(--space-2xs); }
+  .about-grid .about-portrait { width: 100%; justify-self: center; }
+  .about-grid .about-portrait img { aspect-ratio: 1; }
+}
+@media (max-width: 25rem) {
+  .hero .hero-actions { gap: var(--space-xs); }
+  .hero .hero-actions .btn { padding-inline: var(--space-sm); font-size: var(--text-sm); }
+}

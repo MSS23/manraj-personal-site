@@ -19,9 +19,9 @@ export function FeaturedGuides() {
       <div className="container">
         <div className="section-head">
           <h2>
-            Start with these <em>free guides</em>.
+            Free guides
           </h2>
-          <p className="lead">Three to start with. Each one gives you the setup, the tools and a prompt to build your own.</p>
+          <p className="lead">The tools, setup and prompts behind my videos.</p>
         </div>
         <div className="featured-guides-grid">
           {available.map(({ keyword, guide }) => (

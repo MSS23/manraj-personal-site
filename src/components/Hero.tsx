@@ -15,7 +15,7 @@ export function Hero() {
             <span className="line">Manraj</span>{" "}
             <span className="line"><em>Sidhu.</em></span>
           </h1>
-          <p className="lead">I’m an AI engineer, entrepreneur and founder of Atlaria. I build tools for the things I do every week, from editing videos to finding a padel court.</p>
+          <p className="lead">I’m an AI engineer, entrepreneur and founder of Atlaria. I build tools that edit my videos, find padel courts and help me prepare for Pokémon tournaments.</p>
           <div className="hero-actions">
             <a href="/portfolio" className="btn">
               Explore projects
@@ -33,7 +33,7 @@ export function Hero() {
           </div>
           <figcaption>
             <Link href="/portfolio#entry-hermes">
-              How Hermes works <span aria-hidden="true">→</span>
+              How Hermes edits my videos <span aria-hidden="true">→</span>
             </Link>
           </figcaption>
         </figure>

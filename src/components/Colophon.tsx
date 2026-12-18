@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useSyncExternalStore } from "react";
 
 const noop = () => () => {};
@@ -14,12 +16,14 @@ export function Colophon() {
         <div className="colophon-mast">
           <p className="colophon-name">Manraj Sidhu</p>
           <p className="colophon-role">AI engineer and founder of Atlaria.</p>
+          <nav className="footer-nav" aria-label="Footer">
+            <Link href="/portfolio">Projects</Link>
+            <Link href="/notes">Notes</Link>
+            <Link href="/guides">Guides</Link>
+          </nav>
         </div>
         <ul className="colophon-links" aria-label="Elsewhere">
           <li><a href="https://x.com/manrajtalks">X @manrajtalks</a></li>
-          <li>
-            <a href="/portfolio">Portfolio</a>
-          </li>
           <li>
             <a href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">
               LinkedIn
@@ -56,7 +60,10 @@ export function Colophon() {
             <a href="mailto:contact@manrajssidhu.com">Email</a>
           </li>
         </ul>
-        <p className="colophon-meta">{year ? `© ${year} Manraj Sidhu.` : "© Manraj Sidhu."}</p>
+        <div className="colophon-meta">
+          <span>{year ? `© ${year} Manraj Sidhu.` : "© Manraj Sidhu."}</span>
+          <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
       </div>
     </footer>
   );

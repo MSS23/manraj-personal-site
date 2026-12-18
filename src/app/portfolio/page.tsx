@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Colophon } from "@/components/Colophon";
+import { SelectedProjects } from "@/components/SelectedProjects";
 import { FollowRow } from "@/components/FollowRow";
 import { Masthead } from "@/components/Masthead";
 import { ShelfNav } from "@/components/ShelfNav";
@@ -23,13 +24,10 @@ export const metadata: Metadata = {
   },
 };
 
-/** Featured projects in display order. */
-const SELECTED = ["entry-atlaria", "entry-vgc", "entry-hermes"] as const;
-
 export default async function PortfolioPage() {
   const live = await liveStats();
   const notes = getNotes();
-  const latest = notes.slice(0, 6);
+  const latest = notes.slice(0, 4);
   return (
     <>
       <a className="skip" href="#main">
@@ -39,36 +37,9 @@ export default async function PortfolioPage() {
       <main id="main" className="notes-page">
         <section className="container notes-head" id="portfolio">
           <h1>Projects</h1>
-          <p className="lead">The story behind each project, the tools I used and what happened after launch.</p>
-          <FollowRow />
+          <p className="lead">Three projects I use myself. Pick one to see how it works.</p>
         </section>
-
-        <section className="container section folio-section" id="selected" aria-labelledby="selected-h">
-          <div className="section-head">
-            <h2 id="selected-h">Selected projects</h2>
-            <p className="lead">A travel journal, a Pokémon team analyser and my video editing assistant.</p>
-          </div>
-          <ol className="offers offers-3">
-            {SELECTED.map((id) => {
-              const p = projects.find((x) => x.id === id);
-              if (!p) return null;
-              const live_ = withLive(p, live);
-              return (
-                <li key={id} className="offer">
-                  <h3>
-                    <a href={`#${id}`} className="entry-head-link">
-                      {p.title.split(" · ")[0]}
-                    </a>
-                  </h3>
-                  <p>{live_.result}</p>
-                  <p className="offer-proof">
-                    <a href={`#${id}`}>Read the case study</a>
-                  </p>
-                </li>
-              );
-            })}
-          </ol>
-        </section>
+        <SelectedProjects />
 
         <section className="container section folio-section" id="projects" aria-labelledby="projects-h">
           <div className="section-head is-stacked">
@@ -99,8 +70,8 @@ export default async function PortfolioPage() {
 
         <section className="container section folio-section" id="content" aria-labelledby="content-h">
           <div className="section-head">
-            <h2 id="content-h">The latest posts.</h2>
-            <p className="lead">{describeNotes(notes)}. Every post lands here the moment it goes out.</p>
+            <h2 id="content-h">Latest notes</h2>
+            <p className="lead">{describeNotes(notes)} about the tools and ideas behind my projects.</p>
           </div>
           <div className="notes-grid">
             {latest.map((n) => (
@@ -118,32 +89,7 @@ export default async function PortfolioPage() {
           <div className="section-head is-stacked">
             <h2 id="elsewhere-h">Find me online</h2>
           </div>
-          <div className="links">
-            <a className="link-card" href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">
-              <div className="link-card-row">
-                <span>Professional</span>
-              </div>
-              <h3 className="link-card-title">LinkedIn</h3>
-              <p className="link-card-desc">The longer write-ups of each build.</p>
-              <p className="link-card-cta">Connect on LinkedIn</p>
-            </a>
-            <a className="link-card" href="https://www.instagram.com/manrajtalks/" target="_blank" rel="noopener noreferrer">
-              <div className="link-card-row">
-                <span>Reels &amp; posts</span>
-              </div>
-              <h3 className="link-card-title">Instagram</h3>
-              <p className="link-card-desc">Every carousel and reel, posted daily by the engine.</p>
-              <p className="link-card-cta">Follow on Instagram</p>
-            </a>
-            <a className="link-card" href="https://www.tiktok.com/@manrajtalks" target="_blank" rel="noopener noreferrer">
-              <div className="link-card-row">
-                <span>Short-form</span>
-              </div>
-              <h3 className="link-card-title">TikTok</h3>
-              <p className="link-card-desc">The same reels, plus the occasional life advice.</p>
-              <p className="link-card-cta">Watch on TikTok</p>
-            </a>
-          </div>
+          <FollowRow />
         </section>
       </main>
       <Colophon />

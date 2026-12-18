@@ -1,0 +1,71 @@
+.masthead .nav-cta, .masthead .search-btn, .masthead .mark, .masthead .nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.masthead .mark-glyph { letter-spacing: var(--tracking-display); }
+.masthead .nav a { color: var(--color-ink); }
+.masthead .nav a.is-active { font-weight: 600; }
+.masthead .nav-pill { background: var(--color-accent-soft); }
+.masthead.is-scrolled { border-bottom-color: var(--color-rule-strong); }
+@media (hover: hover) and (pointer: fine) {
+  .masthead .nav a:hover, .colophon a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: var(--space-2xs);
+  }
+}
+@media (max-width: 60rem) {
+  .masthead-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: var(--space-2xs) var(--space-xs);
+    padding-block: var(--space-xs) var(--space-2xs);
+  }
+  .masthead-right { display: contents; }
+  .masthead .search-btn { grid-row: 1; grid-column: 2; }
+  .masthead .nav-cta { grid-row: 1; grid-column: 3; }
+  .masthead .nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    padding-inline: 0;
+    margin-inline: 0;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .masthead .nav a {
+    padding-inline: var(--space-xs);
+    justify-content: center;
+    flex: 1;
+    outline-offset: calc(-1 * var(--space-2xs));
+  }
+  .masthead .nav a.is-active { background: var(--color-accent-soft); }
+  html { scroll-padding-top: calc(var(--space-3xl) + var(--space-lg)); }
+}
+@media (max-width: 23.5rem) {
+  .masthead .nav a { padding-inline: var(--space-2xs); }
+  .masthead .nav-cta { padding-inline: var(--space-xs); }
+  .masthead .mark-glyph { font-size: var(--text-md); }
+}
+.footer-nav, .colophon .colophon-meta {
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+  flex-wrap: wrap;
+}
+.colophon .colophon-meta { justify-content: space-between; padding-top: var(--space-sm); }
+.colophon .colophon-links { gap: 0; }
+.colophon a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: 44px;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  color: var(--color-ink);
+}
+@media (max-width: 60rem) {
+  .colophon .colophon-inner { padding-block: var(--space-xl) var(--space-lg); row-gap: var(--space-lg); }
+  .colophon .colophon-mast { gap: var(--space-xs); }
+  .colophon .colophon-meta { gap: var(--space-xs); }
+}

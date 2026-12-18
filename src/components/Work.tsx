@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { WorkIndex } from "./WorkIndex";
-import { bucketOrder, buckets, countWord, projects } from "@/data/projects";
+import { bucketOrder, buckets, projects } from "@/data/projects";
 import { withLive, type Live } from "@/lib/live";
 
 /** Every project as an index row; the full case studies are on /portfolio. */
@@ -21,14 +21,14 @@ export function Work({ live }: { live: Live }) {
       <div className="container">
         <div className="section-head">
           <h2>
-            {countWord(projects.length)} projects, <em>{countWord(bucketOrder.length).toLowerCase()} shelves</em>.
+            Project index
           </h2>
-          <p className="lead">Choose a topic or open a project to see how I built it.</p>
+          <p className="lead">Browse by topic or choose a project to read the full story.</p>
         </div>
         <WorkIndex rows={rows} shelves={shelves} />
         <p className="index-foot">
           <Link href="/portfolio" className="btn btn-quiet">
-            See all {projects.length} projects
+            Explore the case studies
           </Link>
         </p>
       </div>

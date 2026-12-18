@@ -59,6 +59,30 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
   return (
     <>
       <div className="notes-toolbar" role="group" aria-label="Filter notes">
+        <label className="notes-search">
+          <span className="sr-only">Search notes</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="2" />
+            <path d="M20 20l-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          </svg>
+          <input
+            type="search"
+            enterKeyHint="search"
+            placeholder="Search notes…"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </label>
+        {!oneKind && (
+          <label className="notes-select notes-format">
+            <span className="sr-only">Format</span>
+            <select value={kind} onChange={(e) => setKind(e.target.value as Filter)}>
+              {chips.map(({ id, label }) => (
+                <option key={id} value={id}>{id === "all" ? "All formats" : label}</option>
+              ))}
+            </select>
+          </label>
+        )}
         {!oneKind && (
           <div className="notes-chips">
             {chips.map((c) => (
@@ -87,20 +111,6 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
             </select>
           </label>
         )}
-        <label className="notes-search">
-          <span className="sr-only">Search notes</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="2" />
-            <path d="M20 20l-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-          </svg>
-          <input
-            type="search"
-            enterKeyHint="search"
-            placeholder="Search notes…"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-        </label>
       </div>
 
       <div className="archive-controls">

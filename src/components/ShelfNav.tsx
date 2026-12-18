@@ -49,7 +49,7 @@ export function ShelfNav({ shelves }: { shelves: { id: string; title: string; co
   useEffect(() => {
     const link = ref.current?.querySelector<HTMLElement>('[aria-current="location"]');
     const row = ref.current;
-    if (link && row) row.scrollTo({ left: link.offsetLeft - row.clientWidth / 2 + link.offsetWidth / 2, behavior: "smooth" });
+    if (link && row) row.scrollTo({ left: link.offsetLeft - row.clientWidth / 2 + link.offsetWidth / 2, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }, [active]);
 
   return (
