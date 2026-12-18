@@ -3,7 +3,7 @@ import { Colophon } from "@/components/Colophon";
 import { FollowRow } from "@/components/FollowRow";
 import { Masthead } from "@/components/Masthead";
 import { NotesGrid } from "@/components/NotesGrid";
-import { describeNotes, getNotes, getSeries } from "@/lib/notes";
+import { getNotes, getSeries } from "@/lib/notes";
 
 export const metadata: Metadata = {
   title: "Notes · Manraj Sidhu",
@@ -28,10 +28,9 @@ export default function NotesPage() {
       <Masthead />
       <main id="main" className="notes-page">
         <section className="container notes-head" id="notes">
-          <h1>Everything I&apos;ve posted, in one place.</h1>
+          <h1>Notes</h1>
           <p className="lead">
-            {describeNotes(notes)} on building with AI: Claude, agents, the apps I ship and what goes wrong. Watch them
-            here, or follow along where they land first.{" "}
+            AI experiments, app development and travel.{" "}
             <a href="/feed.xml">RSS feed</a>.
           </p>
         </section>
@@ -40,7 +39,7 @@ export default function NotesPage() {
         </section>
         <section className="container section" aria-label="Follow along">
           <div className="section-head is-stacked">
-            <h2>Follow for the next one.</h2>
+            <h2>Follow along</h2>
           </div>
           <FollowRow />
         </section>

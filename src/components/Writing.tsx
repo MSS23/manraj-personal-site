@@ -2,7 +2,7 @@ import Link from "next/link";
 import { FollowRow } from "@/components/FollowRow";
 import { NoteCard } from "@/components/NoteCard";
 import { RailNav } from "@/components/RailNav";
-import { describeNotes, getNotes } from "@/lib/notes";
+import { getNotes } from "@/lib/notes";
 
 export function Writing() {
   const notes = getNotes();
@@ -12,12 +12,7 @@ export function Writing() {
     <section id="elsewhere" className="section">
       <div className="container">
         <div className="section-head">
-          <h2>Notes from the <em>workbench</em>.</h2>
-          <p className="lead">
-            {notes.length
-              ? `${describeNotes(notes)} on building with AI, all collected here. The newest six:`
-              : "Carousels and reels on building with AI, posted on TikTok and Instagram."}
-          </p>
+          <h2>Latest notes</h2>
         </div>
       </div>
 

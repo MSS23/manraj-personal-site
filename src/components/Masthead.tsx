@@ -7,10 +7,9 @@ import { CommandPalette } from "@/components/CommandPalette";
 
 const navItems = [
   { id: "about", href: "/#about", label: "About" },
-  { id: "work", href: "/#work", label: "Work" },
+  { id: "portfolio", href: "/portfolio", label: "Projects" },
   { id: "notes", href: "/notes", label: "Notes" },
   { id: "guides", href: "/guides", label: "Guides" },
-  { id: "portfolio", href: "/portfolio", label: "Portfolio" },
 ];
 
 export function Masthead() {
@@ -34,7 +33,7 @@ export function Masthead() {
   useEffect(() => {
     if (onNotes) return;
     if (!("IntersectionObserver" in window)) return;
-    const sections = navItems
+    const sections = [...navItems, { id: "work" }]
       .map((n) => document.getElementById(n.id))
       .filter((el): el is HTMLElement => Boolean(el));
     if (!sections.length) return;
@@ -43,7 +42,7 @@ export function Masthead() {
         const visible = entries
           .filter((e) => e.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) setActive(visible.target.id);
+        if (visible) setActive(visible.target.id === "work" ? "portfolio" : visible.target.id);
       },
       { rootMargin: "-40% 0px -50% 0px", threshold: [0, 0.25, 0.5, 0.75, 1] },
     );

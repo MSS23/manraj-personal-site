@@ -1,10 +1,10 @@
 /* Hallmark · checked: the project · redesign: full · the notes pages share globals.css's stamp and tokens */
 
 /* ── Notes index: Index hero ────────────────────────────── */
-.notes-head { padding-block: var(--space-2xl) 0; display: grid; gap: var(--space-lg); }
+.notes-head { padding-block: var(--space-xl) 0; display: grid; gap: var(--space-sm); }
 .notes-head h1 { max-width: 16ch; }
 .notes-head .lead { max-width: 52ch; }
-.notes-body { padding-block: var(--section-gap-s) 0; }
+.notes-body { padding-block: var(--space-lg) 0; }
 .notes-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); padding-bottom: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-ink); }
 .notes-chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .notes-chip { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-md); border: var(--rule-hair) solid var(--color-rule); border-radius: 2px; background: var(--color-paper-hi); color: var(--color-ink); font-size: var(--text-sm); cursor: pointer; transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
@@ -161,3 +161,38 @@
 .featured-guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin-top: var(--space-xl); }
 .featured-guides-cta { margin-top: var(--space-xl); }
 @media (max-width: 60rem) { .featured-guides-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.archive-controls, .archive-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding-block: var(--space-sm);
+}
+.archive-controls { flex-wrap: wrap; font-size: var(--text-sm); }
+.archive-controls .notes-chips { width: auto; margin-inline-start: auto; }
+.archive-list { padding: 0; margin: 0; list-style: none; }
+.archive-list li { border-top: var(--rule-hair) solid var(--color-rule); }
+.archive-list li > a:first-child {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 8em 1fr 7em;
+  align-items: center;
+  gap: var(--space-md);
+  padding-block: var(--space-sm);
+  color: var(--color-ink);
+  text-decoration: none;
+  font-size: var(--text-lg);
+}
+.archive-list time, .archive-list small, .archive-list li > a + a {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+.archive-list li > a + a { padding-block: var(--space-sm); color: var(--color-ink); }
+.archive-list li > a:first-child:hover span { text-decoration: underline; text-decoration-color: var(--color-accent); }
+@media (min-width: 60rem) {
+  .archive-list li { display: grid; grid-template-columns: minmax(0, 1fr) 5rem; }
+}
+@media (max-width: 60rem) {
+  .archive-list li > a:first-child { grid-template-columns: auto 1fr; gap: var(--space-xs) var(--space-md); }
+  .archive-list span { grid-column: 1 / -1; grid-row: 2; overflow-wrap: anywhere; }
+}

@@ -1,34 +1,24 @@
 import Link from "next/link";
 import { CountUp } from "@/components/CountUp";
-import { STACK } from "@/components/Marquee";
 import { projects } from "@/data/projects";
 import { getNotes, isVideo } from "@/lib/notes";
 import { fmt, type Live } from "@/lib/live";
 import { HermesDemo } from "@/stageshow/hermes/HermesDemo";
 
-/** Stage hero: the head on seven columns, the Hermes demo on five; the stack ticker closes the stage. */
+/** Stage hero: the head on seven columns, the Hermes demo on five. */
 export function Hero() {
-  const latest = getNotes()[0];
   return (
-    <>
     <section className="hero proof" id="top">
       <div className="container hero-inner">
         <div className="stage-copy">
-          {latest && (
-            <Link href={`/notes/${latest.slug}`} className="hero-pill">
-              <span className="hero-pill-tag">New</span>
-              <span className="hero-pill-title">{latest.title}</span>
-              <span aria-hidden="true">→</span>
-            </Link>
-          )}
           <h1>
-            <span className="line">Manraj</span>
+            <span className="line">Manraj</span>{" "}
             <span className="line"><em>Sidhu.</em></span>
           </h1>
-          <p className="lead">I build the boring half: AI agents, automations and products, tested on my own work first.</p>
+          <p className="lead">I’m an AI engineer, entrepreneur and founder of Atlaria. I build tools for the things I do every week, from editing videos to finding a padel court.</p>
           <div className="hero-actions">
             <a href="/portfolio" className="btn">
-              See the portfolio
+              Explore projects
             </a>
             <a href="#contact" className="btn btn-quiet">
               Get in touch
@@ -49,20 +39,6 @@ export function Hero() {
         </figure>
       </div>
     </section>
-
-    {/* decorative: the same stack is a row of the About facts list */}
-    <div className="ticker" aria-hidden="true">
-        <div className="ticker-track">
-          {[0, 1, 2].map((copy) => (
-            <ul key={copy}>
-              {STACK.map((s) => (
-                <li key={s}>{s}</li>
-              ))}
-            </ul>
-          ))}
-        </div>
-      </div>
-    </>
   );
 }
 

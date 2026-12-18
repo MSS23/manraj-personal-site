@@ -13,9 +13,10 @@ export function Colophon() {
       <div className="container colophon-inner">
         <div className="colophon-mast">
           <p className="colophon-name">Manraj Sidhu</p>
-          <p className="colophon-role">AI engineer. Agents, automations and products, built in public.</p>
+          <p className="colophon-role">AI engineer and founder of Atlaria.</p>
         </div>
         <ul className="colophon-links" aria-label="Elsewhere">
+          <li><a href="https://x.com/manrajtalks">X @manrajtalks</a></li>
           <li>
             <a href="/portfolio">Portfolio</a>
           </li>

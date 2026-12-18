@@ -8,10 +8,7 @@ export function Contact() {
     <section id="contact" className="section">
       <div className="container contact">
         <h2>Get in touch.</h2>
-        <p className="lead contact-lede">
-          Questions about any of the projects, an idea to collaborate on, a talk, or a conversation about agents or
-          VGC. A short email is plenty.
-        </p>
+        <p className="lead contact-lede">Curious about Atlaria or trying to figure out where AI could help your team? Tell me what you’re working on.</p>
 
         <div className="contact-split">
           <ContactForm />

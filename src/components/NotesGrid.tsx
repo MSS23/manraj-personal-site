@@ -2,7 +2,8 @@
 
 import { useDeferredValue, useMemo, useState } from "react";
 import { NoteCard } from "@/components/NoteCard";
-import type { Note, NoteKind } from "@/lib/note-types";
+import Link from "next/link";
+import { formatDate, KIND_LABEL, type Note, type NoteKind } from "@/lib/note-types";
 
 type Filter = "all" | NoteKind;
 
@@ -10,6 +11,13 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
   const [kind, setKind] = useState<Filter>("all");
   const [show, setShow] = useState<string>("");
   const [query, setQuery] = useState("");
+  const [grid, setGrid] = useState(false);
+  const filtered = Boolean(query || show || kind !== "all");
+  function reset() {
+    setKind("all");
+    setShow("");
+    setQuery("");
+  }
   const q = useDeferredValue(query.trim().toLowerCase());
 
   const counts = useMemo(
@@ -88,18 +96,39 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
           <input
             type="search"
             enterKeyHint="search"
-            placeholder="Search: claude, n8n, agents…"
+            placeholder="Search notes…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </label>
       </div>
 
-      <p className="notes-count" aria-live="polite">
-        {shown.length === notes.length ? `${notes.length} note${notes.length === 1 ? "" : "s"}` : `${shown.length} of ${notes.length} notes`}
-      </p>
+      <div className="archive-controls">
+        <span role="status">{shown.length} {shown.length === 1 ? "note" : "notes"}</span>
+        {filtered && <button type="button" className="notes-reset" onClick={reset}>Clear filters</button>}
+        <div className="notes-chips" role="group" aria-label="View notes as">
+          {["List", "Grid"].map((label) => (
+            <button key={label} type="button" aria-pressed={grid === (label === "Grid")}
+              className={grid === (label === "Grid") ? "notes-chip is-on" : "notes-chip"}
+              onClick={() => setGrid(label === "Grid")}>{label}</button>
+          ))}
+        </div>
+      </div>
 
-      {shown.length ? (
+      {shown.length && !grid ? (
+        <ul className="archive-list">
+          {shown.map((n) => (
+            <li key={n.slug}>
+              <Link href={`/notes/${n.slug}`} prefetch={false}>
+                <time dateTime={n.date}>{formatDate(n.date)}</time>
+                <span>{n.title}</span>
+                <small>{KIND_LABEL[n.kind]}</small>
+              </Link>
+              {n.guideUrl && <a href={n.guideUrl} aria-label={`Guide for ${n.title}`}>Guide ↗</a>}
+            </li>
+          ))}
+        </ul>
+      ) : shown.length ? (
         <div className="notes-grid">
           {shown.map((n) => (
             <NoteCard key={n.slug} note={n} />
@@ -107,18 +136,7 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
         </div>
       ) : (
         <p className="notes-empty">
-          Nothing matches that yet.{" "}
-          <button
-            type="button"
-            className="notes-reset"
-            onClick={() => {
-              setKind("all");
-              setShow("");
-              setQuery("");
-            }}
-          >
-            Clear filters
-          </button>
+          No matching notes. Try a different keyword or clear the filters above.
         </p>
       )}
     </>

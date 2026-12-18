@@ -23,7 +23,7 @@ export function Work({ live }: { live: Live }) {
           <h2>
             {countWord(projects.length)} projects, <em>{countWord(bucketOrder.length).toLowerCase()} shelves</em>.
           </h2>
-          <p className="lead">Filter by shelf. Each row opens into its case study on the portfolio.</p>
+          <p className="lead">Choose a topic or open a project to see how I built it.</p>
         </div>
         <WorkIndex rows={rows} shelves={shelves} />
         <p className="index-foot">

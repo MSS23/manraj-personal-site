@@ -12,7 +12,6 @@ export function ContactForm() {
     e.preventDefault();
     const form = e.currentTarget;
     const name = form.elements.namedItem("name") as HTMLInputElement;
-    const company = form.elements.namedItem("company") as HTMLInputElement;
     const about = form.elements.namedItem("about") as HTMLTextAreaElement;
     for (const field of [name, about]) field.toggleAttribute("aria-invalid", !field.checkValidity());
     if (!form.checkValidity()) {
@@ -21,7 +20,7 @@ export function ContactForm() {
       return;
     }
     const subject = `Hello from your site: ${about.value.trim().slice(0, 60)}`;
-    const body = [`Name: ${name.value.trim()}`, company.value.trim() ? `Company: ${company.value.trim()}` : "", "", about.value.trim()]
+    const body = [`Name: ${name.value.trim()}`, "", about.value.trim()]
       .filter((line, i, arr) => !(line === "" && arr[i - 1] === ""))
       .join("\n");
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -30,16 +29,10 @@ export function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={onSubmit} noValidate aria-label="Send a message">
-      <div className="contact-form-row">
-        <label>
-          <span>Your name</span>
-          <input name="name" type="text" autoComplete="name" required />
-        </label>
-        <label>
-          <span>Company, if any</span>
-          <input name="company" type="text" autoComplete="organization" />
-        </label>
-      </div>
+      <label>
+        <span>Your name</span>
+        <input name="name" type="text" autoComplete="name" required />
+      </label>
       <label>
         <span>What it is about</span>
         <textarea name="about" rows={4} required placeholder="A project on this site, an idea, a talk, or a question." />

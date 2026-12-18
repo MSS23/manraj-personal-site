@@ -26,15 +26,15 @@ export const viewport: Viewport = { themeColor: "#fbfbfa" };
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.manrajssidhu.com"),
-  title: "Manraj Sidhu · AI engineer",
+  title: "Manraj Sidhu · AI engineer and founder of Atlaria",
   description:
     "Manraj Sidhu, AI engineer. Agents, MCP servers, automation pipelines and shipped products built with Claude, MCP and n8n, plus the reels and notes on how they were made.",
   authors: [{ name: "Manraj Sidhu" }],
   alternates: { canonical: "/", types: { "application/rss+xml": "/feed.xml" } },
   openGraph: {
-    title: "Manraj Sidhu · AI engineer",
+    title: "Manraj Sidhu · AI engineer and founder of Atlaria",
     description:
-      "AI engineer. Agents, MCP servers, automation pipelines and shipped products built with Claude, MCP and n8n.",
+      "AI engineer and founder of Atlaria. Personal projects and notes on AI agents, video editing and competitive Pokémon.",
     type: "website",
     url: "https://www.manrajssidhu.com",
     images: [
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manraj Sidhu · AI engineer",
+    title: "Manraj Sidhu · AI engineer and founder of Atlaria",
     description:
-      "AI engineer. Agents, MCP servers, automation pipelines and shipped products built with Claude, MCP and n8n.",
+      "AI engineer and founder of Atlaria. Personal projects and notes on AI agents, video editing and competitive Pokémon.",
     images: ["https://www.manrajssidhu.com/assets/og-image.png"],
   },
   icons: {

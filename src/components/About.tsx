@@ -12,22 +12,16 @@ export function About() {
       <div className="container about-grid">
 
         <div className="about-body">
-          <h2>Run on my own work first.</h2>
+          <h2>What I’m working on.</h2>
 
           <ol className="about-numbered">
             <li>
               <p className="lead">
-                I&apos;m Manraj, an AI engineer. I build agents and automations: the enquiry
-                replies, the reports, the data refreshes, the admin that eats a week. Everything on this site I ran
-                on my own work first, so I know where it breaks.
-              </p>
+                I started <a href="https://atlaria.app">Atlaria</a> through Sidhu Studios Ltd. It’s a travel journal where you can pin photo albums to a globe and follow your friends’ trips.</p>
             </li>
             <li>
               <p>
-                My own setup is the test bed. Scheduled Claude routines prep my day, drain a queue and refresh a
-                dataset overnight. If a workflow survives a month on my desk, it&apos;s ready for someone
-                else&apos;s.
-              </p>
+                I’m experimenting with how much video editing I can do from my phone. I send a clip to Hermes, review the subtitles and approve the post in Telegram.</p>
             </li>
             <li>
               <p>
@@ -90,7 +84,7 @@ export function About() {
         <dl className="facts">
             <div>
               <dt>Working on</dt>
-              <dd>Agents, automation pipelines and AI enablement for teams</dd>
+              <dd>AI agents, video editing and Atlaria</dd>
             </div>
             <div>
               <dt>Tools</dt>
@@ -111,7 +105,7 @@ export function About() {
             </div>
             <div>
               <dt>Short-form</dt>
-              <dd>Instagram and TikTok, @manrajtalks</dd>
+              <dd><a href="https://x.com/manrajtalks">@manrajtalks on X</a>, Instagram and TikTok</dd>
             </div>
             <div>
               <dt>Podcast</dt>

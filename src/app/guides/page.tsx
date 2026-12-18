@@ -52,8 +52,7 @@ export default function GuidesPage() {
         <section className="container notes-head">
           <h1>Guides</h1>
           <p className="lead">
-            Every guide from the videos, free to open. Search the keyword you saw, or browse.
-            Each one gives you the setup, the tools and a prompt to build your own.
+            Free guides to the tools in my videos. Search by keyword for the setup steps and prompts.
           </p>
         </section>
         <GuidesList guides={guides} />

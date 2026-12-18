@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   },
 };
 
-/** The three that show the range first: a product with real users, an MCP server with its tests, a pipeline that runs daily. */
-const SELECTED = ["entry-vgc", "entry-mcp", "entry-hermes"] as const;
+/** Featured projects in display order. */
+const SELECTED = ["entry-atlaria", "entry-vgc", "entry-hermes"] as const;
 
 export default async function PortfolioPage() {
   const live = await liveStats();
@@ -38,15 +38,15 @@ export default async function PortfolioPage() {
       <Masthead />
       <main id="main" className="notes-page">
         <section className="container notes-head" id="portfolio">
-          <h1>What I&apos;ve built, and what I post.</h1>
-          <p className="lead">The projects and the posts in one place, and where to follow along.</p>
+          <h1>Projects</h1>
+          <p className="lead">The story behind each project, the tools I used and what happened after launch.</p>
           <FollowRow />
         </section>
 
         <section className="container section folio-section" id="selected" aria-labelledby="selected-h">
           <div className="section-head">
-            <h2 id="selected-h">Start with these three.</h2>
-            <p className="lead">A product with real users, an MCP server with its tests, and a pipeline that runs every day.</p>
+            <h2 id="selected-h">Selected projects</h2>
+            <p className="lead">A travel journal, a Pokémon team analyser and my video editing assistant.</p>
           </div>
           <ol className="offers offers-3">
             {SELECTED.map((id) => {
@@ -72,7 +72,7 @@ export default async function PortfolioPage() {
 
         <section className="container section folio-section" id="projects" aria-labelledby="projects-h">
           <div className="section-head is-stacked">
-            <h2 id="projects-h">Things I&apos;ve built.</h2>
+            <h2 id="projects-h">All projects</h2>
           </div>
           <ShelfNav shelves={bucketOrder.map((id) => ({ id: `shelf-${id}`, title: buckets[id].title, count: projects.filter((x) => x.bucket === id).length }))} />
           {bucketOrder.map((bucketId) => {
@@ -116,7 +116,7 @@ export default async function PortfolioPage() {
 
         <section className="container section folio-section" id="elsewhere" aria-labelledby="elsewhere-h">
           <div className="section-head is-stacked">
-            <h2 id="elsewhere-h">Same work, different rooms.</h2>
+            <h2 id="elsewhere-h">Find me online</h2>
           </div>
           <div className="links">
             <a className="link-card" href="https://www.linkedin.com/in/manraj-sidhu/" target="_blank" rel="noopener noreferrer">

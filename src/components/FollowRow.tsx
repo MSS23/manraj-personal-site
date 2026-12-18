@@ -1,4 +1,5 @@
 export const SOCIALS = [
+  { id: "x", label: "X", handle: "@manrajtalks", href: "https://x.com/manrajtalks" },
   { id: "instagram", label: "Instagram", handle: "@manrajtalks", href: "https://www.instagram.com/manrajtalks/" },
   { id: "tiktok", label: "TikTok", handle: "@manrajtalks", href: "https://www.tiktok.com/@manrajtalks" },
   { id: "linkedin", label: "LinkedIn", handle: "manraj-sidhu", href: "https://www.linkedin.com/in/manraj-sidhu/" },
@@ -7,6 +8,7 @@ export const SOCIALS = [
 ] as const;
 
 const ICONS: Record<(typeof SOCIALS)[number]["id"], React.ReactNode> = {
+  x: <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h5.6L21 21h-5.6ZM6 4.6l10.3 14.8H18L7.7 4.6Z" fillRule="evenodd"/><path d="M20 3 4 21" stroke="currentColor" strokeWidth="1.6"/></svg>,
   instagram: (
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="1.8" />
