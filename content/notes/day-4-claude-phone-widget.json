@@ -1,0 +1,52 @@
+{
+  "slug": "day-4-claude-phone-widget",
+  "title": "9 days to Christmas, and the countdown is on my home screen as a widget I made with Claude.",
+  "kind": "reel",
+  "date": "2026-12-17",
+  "series": null,
+  "episode": null,
+  "pillar": "Building in public",
+  "hook": "9 days to Christmas, and the countdown is on my home screen as a widget I made with Claude.",
+  "keyword": "WIDGET",
+  "summary": "Day 4 of 12 Days of Claudemas: I made a Christmas countdown widget with a little tree on my Google Pixel by asking Claude. The reel shows the widget, the prompt going into Claude and the countdown ready for the home screen.",
+  "body": [
+    "Day 4 of 12 Days of Claudemas: I made a Christmas countdown widget with a little tree on my Google Pixel by asking Claude. The reel shows the widget, the prompt going into Claude and the countdown ready for the home screen."
+  ],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7720227938829962518",
+    "instagram": "https://www.instagram.com/reel/DhDBqWchlwS/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 441,
+  "guide": [
+    "Cut v2 is ready (32.5 s, face lighting fixed on 16 Dec), waiting for Manraj's go. Not scheduled or posted.",
+    "- The WIDGET guide is listed as live, so v2 keeps the WIDGET ending.",
+    "- Local folder: Claude to Edit/reels/claude-christmas-widget/renders/",
+    "- Adding calendar items is said in the voiceover but not shown on screen.",
+    "This page gives you the prompt for making a Christmas countdown widget with a little tree, built by asking Claude and added to your phone's home screen.",
+    "At a glance: 10 minutes · Beginner · You need: Claude, an Android phone",
+    "## The prompts",
+    "### Start here: ask Claude for the widget",
+    "```\nI would like to make a widget. I have an Android phone. It should count down the days to Christmas and show a little Christmas tree.\n```",
+    "### Then customise it",
+    "```\nMake the widget more personal. Let me choose its size, and add a few things from my calendar to it.\n```",
+    "## Why it works",
+    "Claude can now create widgets for you, so you describe the result in plain words and it builds it. A prompt that names your phone and what the widget should show gives Claude what it needs to get close first time. After that you can change the details in follow-up messages, so the first version does not have to be perfect.",
+    "## How to set it up",
+    "1. Open Claude on your phone.",
+    "1. Type the starter prompt and say which phone you use, because the widget has to suit it.",
+    "1. Describe the countdown and the little tree you want on it.",
+    "1. Check the preview shows the number of days remaining and the tree.",
+    "1. Choose the option to add it to your home screen.",
+    "1. Place the widget where you will see it every day.",
+    "1. Open the size and customise options, then adjust it to suit your screen.",
+    "1. Ask Claude to add a few things from your calendar if you want them on the widget.",
+    "Watch out: tell Claude your phone type in the first prompt, because the video was made on Android.",
+    "## Prompt to build your own",
+    "```\nYou are helping me make a home screen widget with Claude's widget creation feature. I use <your phone type, for example an Android phone>. Build a widget that counts down the days to <your date or event> and shows <a small picture, for example a little Christmas tree>. Show the number of days remaining clearly in <your preferred colours>. Offer more than one size so I can choose how big it sits on my home screen. Add an option to show a few items from my calendar on the widget. Keep the design simple and easy to read at a glance. Explain how to add the finished widget to my home screen, step by step, for my phone. Return the widget, then a short list of changes I could ask for next.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/43a0d01124e481ee9edde988f4b60fe4",
+  "guideTitle": ""
+}

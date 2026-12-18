@@ -1,0 +1,41 @@
+{
+  "slug": "model-agnostic-ai-with-notion-could-you-switch-if-your-ai-su",
+  "title": "Model agnostic AI with Notion: could you switch if your AI subscription went up 200%?",
+  "kind": "reel",
+  "date": "2026-12-10",
+  "series": "Agent Notes",
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "Your AI price jumps 200%: could you switch?",
+  "keyword": "SWITCH",
+  "summary": "Your AI price jumps 200%: could you switch?",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7717629947073891606",
+    "instagram": "https://www.instagram.com/reel/DgxAZnbhqfF/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 940,
+  "guide": [
+    "This page shows you how to set up your AI work so you could switch tools if your AI price jumped 200%.",
+    "At a glance: 45 minutes · Beginner · You need: Notion, one AI assistant you already use (ChatGPT or Claude)",
+    "## The takeaway",
+    "Your work should live in your own workspace, not inside one AI subscription. Keep your notes, context and instructions in Notion, and treat the AI model as a part you can swap. If a price rises 200%, you change the model and keep everything else.",
+    "## Why it works",
+    "A model is only as useful as the context you give it. When that context sits in your own pages, any model can read it. Lock-in comes from storing your memory and habits inside a single vendor. Remove that and switching becomes a settings change, not a rebuild.",
+    "## Try it this week",
+    "1. Open Notion and create one page called \"AI context\" for your instructions, preferences and project notes.",
+    "1. Move anything useful out of your current AI's saved chats and memory into that page.",
+    "1. Write your most-used prompts into Notion as plain text, so they work in any assistant.",
+    "1. Run one real task with your current AI, pointing it at the Notion page instead of relying on its memory.",
+    "1. Run the same task in a second AI assistant using the same page, then compare the results.",
+    "1. Note in the page what each assistant did well, so you know which one to move to if prices rise.",
+    "Watch out: if your context only exists inside one AI's built-in memory, you cannot take it with you. Copy it into Notion first.",
+    "## Prompt to build your own",
+    "```\nYou are helping me make my AI workflow model agnostic, so I could switch AI providers if my subscription price rose by 200%.\nI use <current AI assistant> and I keep notes in Notion. My main tasks are <list your three most common tasks>.\nPlease:\n1. Ask me up to five questions about what context, preferences and instructions I rely on today.\n2. Design a simple Notion page structure that stores all of that outside any one AI tool.\n3. Rewrite my most-used prompts as plain text that works in any assistant.\n4. Give me a short test plan to run the same task in two different assistants and compare the results.\n5. List what I would need to move if I switched to <alternative AI assistant>.\nKeep the answer short and practical. Use numbered steps. Do not assume I can code.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4330d01124e48148a4fee6aee7b2aeef",
+  "guideTitle": ""
+}

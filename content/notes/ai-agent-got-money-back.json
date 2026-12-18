@@ -1,0 +1,42 @@
+{
+  "slug": "ai-agent-got-money-back",
+  "title": "My AI agent got my money back after the company said no.",
+  "kind": "reel",
+  "date": "2026-12-10",
+  "series": null,
+  "episode": null,
+  "pillar": "AI & automation",
+  "hook": "My AI agent got my money back after the company said no.",
+  "keyword": "REFUND",
+  "summary": "My AI agent got my money back after the company said no.",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7717737857607109910",
+    "instagram": "https://www.instagram.com/reel/Dg2J2bUq_5C/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 834,
+  "guide": [
+    "This page shows you how to use an AI agent to push for your money back after a company has already refused you.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Claude, your order and chat records, an email account",
+    "## The takeaway",
+    "A first \"no\" from a company is often a standard reply, not a final decision. An AI agent helps you stay organised, polite and persistent while you keep asking. It does the writing and the follow-up, and you supply the facts.",
+    "## Why it works",
+    "Companies often count on you giving up after the first refusal. An agent removes the effort that makes people stop. It drafts each message from your evidence, keeps your tone calm and reminds you what to send next. The idea carries over to any refund, charge or cancellation dispute, so adapt the steps to your own case.",
+    "## Try it this week",
+    "1. Collect your evidence: the order confirmation, payment record, the company's refusal and any chat or email history.",
+    "1. Write down the outcome you want in one sentence, such as a full refund to your original payment method.",
+    "1. Give ChatGPT or Claude those facts and ask it to list the strongest points in your favour and any gaps.",
+    "1. Ask it to draft a short, polite reply that states the facts, your desired outcome and a reasonable deadline.",
+    "1. Check every date, amount and name in the draft yourself, then send it from your own email account.",
+    "1. Ask the agent to draft a firmer follow-up for when the deadline passes, and send it.",
+    "1. If the company still refuses, ask the agent which next route fits your country, such as your payment provider's dispute process or a consumer body, and confirm the rules on the official site.",
+    "Watch out: never let an agent send claims you cannot prove. Keep your tone factual, because one invented detail can end the dispute.",
+    "## Prompt to build your own",
+    "```\nYou are my dispute assistant. A company has refused my refund request and I want to try again. Help me build a clear case and write the messages.\nMy situation: <what I bought, when, and the amount>\nThe company's reason for refusing: <their reply>\nThe outcome I want: <for example, a full refund to my original payment method>\nEvidence I have: <order confirmation, payment record, chat or email history>\nMy country: <country>\nDo this in order:\n1. Ask me any questions you need to fill gaps in the facts.\n2. List the strongest points in my favour and any weaknesses.\n3. Draft a short, polite, factual reply that states my desired outcome and a reasonable deadline.\n4. Draft a firmer follow-up for if the deadline passes.\n5. List the next official routes I can use if they still refuse, and tell me to check each one on its official site.\nUse only the facts I give you. Do not invent dates, amounts or rules. Keep every message calm and under 150 words.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4330d01124e481638dc9cf68672d9858",
+  "guideTitle": ""
+}
