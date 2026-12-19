@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 645,
+  "views": 646,
   "guide": [
     "This page shows you how to build an AI agent dashboard that lets you see what 10 agents are doing, with one checklist of tasks done and tasks left.",
     "At a glance: 1 hour · Intermediate · You need: ChatGPT (Codex) or Claude Code, a code editor, a shared checklist file",
