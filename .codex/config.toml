@@ -1,0 +1,2 @@
+# Unattended Codex runs may write only inside this repo. Codex reads this file once the project is trusted.
+sandbox_mode = "workspace-write"

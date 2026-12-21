@@ -34,6 +34,14 @@ npm run check   # typecheck, lint, test, build, then a Playwright smoke
 - Vercel never builds from Git (`vercel.json`; check with `sh scripts/test-vercel-ignore.sh`). That includes the daily notes sync: new notes go live only with the next production deploy.
 - Production only on Manraj's explicit yes: `vercel pull --yes --environment=production`, `vercel build --prod`, `vercel deploy --prebuilt --prod`, then verify the live URL.
 
+## Safety hooks
+
+- `.claude/settings.json` runs `scripts/hooks/safety-guard.mjs` before each Claude Code Bash, PowerShell, Read, Edit, Write, MultiEdit and NotebookEdit call. It blocks force pushes, `--no-verify`, `git reset --hard`, secret files (`.env.example` and the other templates stay readable), recursive deletes and file edits outside the repo, downloads piped into a shell, and `format`/`diskpart`/`shutdown`. `test/safety-guard.test.mjs` pins what it blocks and allows; add a case there with any rule change.
+- It assumes any `cd` may fail or be skipped, so `cd src; rm -rf ../.next` is blocked and `cd src && rm -rf ../.next` is not. Input it cannot read is blocked.
+- It catches mistakes, not a determined bypass: it cannot see inside script files or shell variables.
+- `.githooks/pre-push` runs `npm run check` before every push, including the notes sync's. Turn it on once per clone: `git config --local core.hooksPath .githooks`. Never skip it with `--no-verify`.
+- `.codex/config.toml` keeps Codex writes inside the repo. Codex ignores it until the project is trusted.
+
 ## Review and promotion
 
 - A different model than the author reviews the change before it is merged into `dev`.
