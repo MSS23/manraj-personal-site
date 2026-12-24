@@ -44,7 +44,7 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 ## Motion
 - Character: restrained but alive (changed on purpose 2026-12-11; it was "still, no reveal"). The owner asked for a site people want to click around. All of it lives in `src/app/interactive.css`.
 - Entrances: the hero copy rises once on load; the hero demo plays once when it scrolls into view and holds its last frame. Sections rise as they scroll in (`animation-timeline: view()`, CSS only; browsers without it show the page at rest). Index rows replay a short stagger when the shelf filter changes.
-- Loops: one, the stack ticker under the hero. It is decorative (`aria-hidden`; the stack is a row of the About facts), pauses under the pointer and stands still under reduced motion. The live dot beats three times and stops. Nothing else loops.
+- Loops: no decorative loops. The live dot beats three times and stops. Nothing else loops.
 - State changes at `--dur-short` on `--ease-out`; disclosures open on `grid-template-rows`; under reduced motion everything ends at once and scroll reveals are off.
 - The hero head animates position only, never opacity: it is the LCP candidate.
 

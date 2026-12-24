@@ -2,6 +2,9 @@
 
 How to change this site. For humans, start with `README.md`.
 
+Read before deciding things: `docs/PRODUCT.md`, `docs/DESIGN.md` (with `design.md`), `docs/SECURITY.md`.
+To prove a change works, use the `verify` skill (`.claude/skills/verify/SKILL.md`).
+
 ## Branching
 
 - One short-lived branch per piece of work, cut from `origin/dev`.

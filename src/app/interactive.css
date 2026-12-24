@@ -1,11 +1,10 @@
-/* Interactive pass (2026-12-11): entrances, scroll reveals, the run log, the stack ticker, the index filter and preview, site search.
+/* Interactive pass (2026-12-11): entrances, scroll reveals, the run log, the index filter and preview, site search.
  * The rules for motion are in design.md › Motion. Everything here is an enhancement: without JS, without scroll timelines or under reduced motion the page reads the same. */
 
 @keyframes rise { from { opacity: 0; translate: 0 24px; } to { opacity: 1; translate: none; } }
 /* transform only: the hero head and portrait are the LCP candidates, so they paint on the first frame */
 @keyframes settle { from { translate: 0 24px; } to { translate: none; } }
 @keyframes pulse { from { transform: scale(1); opacity: 0.6; } to { transform: scale(3.2); opacity: 0; } }
-@keyframes ticker { to { transform: translateX(calc(-100% / 3)); } }
 @keyframes progress { to { transform: scaleX(1); } }
 @keyframes palette-in { from { opacity: 0; transform: translateY(-8px) scale(0.98); } }
 
@@ -18,11 +17,6 @@
 .stage-copy > h1 { animation-name: settle; }
 .stage-copy > .lead { animation-delay: 90ms; }
 .stage-copy > .hero-actions { animation-delay: 180ms; }
-.hero-pill { justify-self: start; display: inline-flex; align-items: center; gap: var(--space-xs); max-width: 100%; min-height: 44px; padding: 0 var(--space-md) 0 var(--space-xs); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: 999px; background: var(--color-paper-hi); font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: none; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
-.hero-pill-tag { flex: none; padding: var(--space-2xs) var(--space-sm); border-radius: 999px; background: var(--color-accent-soft); color: var(--color-accent-fill); font-size: var(--text-xs); font-weight: 500; }
-.hero-pill-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.hero-pill > :last-child { flex: none; transition: translate var(--dur-short) var(--ease-out); }
-@media (hover: hover) and (pointer: fine) { .hero-pill:hover { border-color: var(--color-ink); color: var(--color-ink); } .hero-pill:hover > :last-child { translate: 3px 0; } }
 
 /* the hero demo: the stage keeps its 400 design width and grows a little with the column; the page is its ground */
 .hero-demo { margin: 0; width: 100%; max-width: 28rem; justify-self: center; }
@@ -37,12 +31,6 @@
 @media (max-width: 60rem) { .hero-demo { width: calc(100% + 2 * var(--gutter)); max-width: none; margin-inline: calc(-1 * var(--gutter)); } .about-portrait { max-width: 22rem; } }
 .about-portrait { overflow: hidden; }
 
-/* Stack ticker: decorative, pauses under the pointer, still under reduced motion */
-.ticker { overflow: hidden; padding-block: var(--space-md); border-block: var(--rule-hair) solid var(--color-rule); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-.ticker-track { display: flex; width: max-content; animation: ticker 60s linear infinite; }
-.ticker ul { display: flex; gap: var(--space-2xl); margin: 0; padding: 0 var(--space-2xl) 0 0; list-style: none; font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-ink-2); white-space: nowrap; }
-@media (hover: hover) and (pointer: fine) { .ticker:hover .ticker-track { animation-play-state: paused; } }
-@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
 
 /* ── Scroll: sections rise as they enter, a hairline tracks the read ── */
 .masthead-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--color-accent); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }
@@ -159,4 +147,4 @@ html:has(.shelf-nav) { scroll-padding-top: calc(var(--shelf-top, var(--nav-h)) +
   .link-card:hover .link-card-title { translate: 6px 0; }
 }
 
-@media print { .ticker, .search-btn, .masthead-progress, .index-filter, .shelf-nav { display: none; } .reveal > *, .index > li, .notes-page .section-head, .notes-page .notes-grid > *, .guides-grid > *, .works > .entry > .entry-row, .offers > .offer, .links > .link-card, .work-bucket-head { animation: none; } }
+@media print { .search-btn, .masthead-progress, .index-filter, .shelf-nav { display: none; } .reveal > *, .index > li, .notes-page .section-head, .notes-page .notes-grid > *, .guides-grid > *, .works > .entry > .entry-row, .offers > .offer, .links > .link-card, .work-bucket-head { animation: none; } }

@@ -10,14 +10,14 @@ The home page lists every project in rows, filtered by shelf. A row opens that p
 
 ## How to get to it (user POV)
 
-- Choose `Work` in the header, or scroll the home page.
+- Open `/#work`, or scroll the home page.
 - Open a `/portfolio#entry-<project>` link directly.
 
 ## Driving it with verify.mjs
 
 Preconditions: `doctor ok`. Run `verify.mjs drive project-index`.
 
-- **Open Work from the menu.** Choose `Work`. The address is `/#work` and the rows match the projects in `/search.json`.
+- **Open the work index.** Open `/#work`. The rows match the projects in `/search.json`.
 - **Filter by shelf.** Choose `Shipped products`. The number of rows matches the button's count.
 - **Open a case study.** Choose `RunLocke`. `/portfolio#entry-runlocke` opens with its heading on screen and its details expanded.
 
