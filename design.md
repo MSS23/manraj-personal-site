@@ -38,6 +38,8 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 ## Controls
 - Primary: `.btn`, blue fill (`--color-accent-fill`), white text, 1px ink border with a second rule inset 2px, 2px radius, 48px. One per page.
 - Secondary: `.btn-quiet`, the same box on paper-hi; `.btn-small` at 44px for the nav.
+- The masthead Contact is `.btn-quiet` with an ink border, so the page's own CTA (hero "Explore projects", a note's "Open guide") is its one filled `.btn` (2026-12-24).
+- Note guides (`.note-guide`): source lists written `1.` render as an `<ol>` with tabular `01` step numbers; `-` lists render as a `<ul>` with a blue hairline dash. Section labels are small sans uppercase eyebrows over a rule; code sits in a paper-2 monospace well.
 - Fields: 44px, a 1px muted border, the focus ring as an inset outline.
 - Guide card (`.guide-card`, `GuideCard.tsx`, a server component): one card for /guides and the home page's featured three. Keyword tags (`.guide-card-keyword`, also the tag on note cards), the title as plain text, then one `.btn-quiet.btn-small` "Open guide" and quiet text links (`.guide-card-more`) to the note and the videos. The action row sits at the card's foot; on phones the button takes the full row. No filled `.btn` on a card.
 

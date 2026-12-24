@@ -103,7 +103,7 @@ export function Masthead() {
           ))}
         </nav>
         <CommandPalette />
-        <Link href="/#contact" className="btn nav-cta">
+        <Link href="/#contact" className="btn btn-quiet nav-cta">
           Contact
         </Link>
         </div>

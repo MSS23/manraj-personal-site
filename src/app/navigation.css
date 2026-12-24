@@ -3,6 +3,7 @@
   display: inline-flex;
   align-items: center;
 }
+.masthead .nav-cta.btn-quiet { border-color: var(--color-ink); } /* one filled .btn per page (design.md): the page's own CTA, not the nav */
 .masthead .mark-glyph { letter-spacing: var(--tracking-display); }
 .masthead .nav a { color: var(--color-ink); }
 .masthead .nav a.is-active { font-weight: 600; }

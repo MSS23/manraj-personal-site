@@ -80,11 +80,11 @@ iframe:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2p
 .btn {
   position: relative; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs);
   min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid transparent; border-radius: var(--radius-pill);
-  background: var(--color-accent); color: var(--color-accent-ink); font: 500 var(--text-md)/1 var(--font-body);
+  background: var(--color-accent-fill); color: var(--color-accent-ink); font: 500 var(--text-md)/1 var(--font-body);
   white-space: nowrap; text-decoration: none; cursor: pointer;
   transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
 }
-@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-accent-fill); } }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: color-mix(in oklab, var(--color-accent-fill) 84%, var(--color-ink)); } } /* white on accent-fill is 5.8:1; #2383e2 was 3.9:1 */
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
@@ -369,7 +369,7 @@ h1 em, h2 em, h3 em { font-style: italic; font-weight: 500; color: var(--color-a
 .entry-detail.is-open .entry-detail-grid { padding-top: var(--space-xl); }
 .entry-detail-inner { overflow-wrap: anywhere; display: grid; grid-template-columns: var(--space-2xl) minmax(0, 1fr); gap: 0 var(--gap-columns); }
 .entry-detail-inner > * { grid-column: 2; }
-.entry-detail-inner h4 { margin: var(--space-xl) 0 var(--space-sm); font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-lg); letter-spacing: var(--tracking-display); }
+.entry-detail-inner h4 { margin: var(--space-xl) 0 var(--space-sm); font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-lg); letter-spacing: -0.01em; }
 .entry-detail-inner h4:first-child { margin-top: 0; }
 .entry-detail-inner p { max-width: 65ch; margin: 0 0 var(--space-md); color: var(--color-ink-2); }
 .entry-detail-inner ul { max-width: 65ch; margin: 0 0 var(--space-md); padding-left: var(--space-lg); color: var(--color-ink-2); display: grid; gap: var(--space-xs); }
