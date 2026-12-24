@@ -175,7 +175,7 @@ export function ProjectEntry({ project }: { project: Project }) {
                 project.title
               )}
             </h3>
-            <span className="entry-tag">{project.tag.split(" · ").join(", ")}</span>
+            <span className="entry-tag">{project.tag.split(" · ").filter((part) => part !== "Live").join(", ")}</span>
           </header>
           {project.description && <p className="entry-desc">{project.description}</p>}
 

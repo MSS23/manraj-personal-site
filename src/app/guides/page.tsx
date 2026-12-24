@@ -52,7 +52,7 @@ export default function GuidesPage() {
         <section className="container notes-head">
           <h1>Guides</h1>
           <p className="lead">
-            Free guides to the tools in my videos. Search by keyword for the setup steps and prompts.
+            Setup steps and prompts from my videos.
           </p>
         </section>
         <GuidesList guides={guides} />

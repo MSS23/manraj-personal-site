@@ -8,7 +8,7 @@ import { ShelfNav } from "@/components/ShelfNav";
 import { NoteCard } from "@/components/NoteCard";
 import { ProjectEntry } from "@/components/ProjectEntry";
 import { bucketOrder, buckets, projects } from "@/data/projects";
-import { describeNotes, getNotes } from "@/lib/notes";
+import { getNotes } from "@/lib/notes";
 import { liveStats, withLive } from "@/lib/live";
 
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ export default async function PortfolioPage() {
       <main id="main" className="notes-page">
         <section className="container notes-head" id="portfolio">
           <h1>Projects</h1>
-          <p className="lead">Three projects I use myself. Pick one to see how it works.</p>
+          <p className="lead">Three projects I use myself.</p>
         </section>
         <SelectedProjects />
 
@@ -71,7 +71,6 @@ export default async function PortfolioPage() {
         <section className="container section folio-section" id="content" aria-labelledby="content-h">
           <div className="section-head">
             <h2 id="content-h">Latest notes</h2>
-            <p className="lead">{describeNotes(notes)} about the tools and ideas behind my projects.</p>
           </div>
           <div className="notes-grid">
             {latest.map((n) => (

@@ -146,7 +146,7 @@ export function NotesGrid({ notes, series }: { notes: Note[]; series: string[] }
         </div>
       ) : (
         <p className="notes-empty">
-          No matching notes. Try a different keyword or clear the filters above.
+          No matching notes.
         </p>
       )}
     </>
