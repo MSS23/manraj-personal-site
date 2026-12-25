@@ -1,0 +1,41 @@
+{
+  "slug": "gpt-6-3-astra-dropped-on-my-birthday-what-it-can-do-end-to-e",
+  "title": "GPT-6.3 Astra dropped on my birthday: what it can do end to end",
+  "kind": "reel",
+  "date": "2026-12-12",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "GPT-6.3 Astra dropped on my birthday.",
+  "keyword": "ASTRA",
+  "summary": "GPT-6.3 Astra dropped on my birthday.",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7718530546741153046",
+    "instagram": "https://www.instagram.com/reel/Dg3QWlWOh5I/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 936,
+  "guide": [
+    "This page shows you how to put GPT-6.3 Astra through one whole job, from first request to finished result, so you can see what it can do end to end.",
+    "At a glance: 45 minutes · Beginner · You need: ChatGPT or Codex, a small real task of your own",
+    "## The takeaway",
+    "A new model is easiest to judge on a whole job, not on a single clever answer. Pick one small task you already need done, give it to GPT-6.3 Astra, and follow it from the first request to the finished result. What you learn is where the model carries the work and where you still have to step in.",
+    "## Why it works",
+    "A single answer hides the weak spots. A full task shows how the model plans, how it handles the middle steps and whether the end result is something you can use. Because the task is yours, you can tell at once whether the result is good, and you can repeat the test on the next release and compare.",
+    "## Try it this week",
+    "1. Choose one small task you would normally do by hand, such as drafting a short document, building a simple page or tidying a spreadsheet.",
+    "1. Write down what a finished result looks like in two or three lines, so you can judge it fairly.",
+    "1. Open GPT-6.3 Astra in ChatGPT or Codex and give it the whole task in one message, with that finished result described.",
+    "1. Let it work through the task from start to finish before you correct anything, and note each point where it stops or gets something wrong.",
+    "1. Give feedback on those points only, then check the result against your two or three lines.",
+    "1. Save the task and your notes, then run the same task on the next model release and compare.",
+    "Watch out: do not judge the model on one quick answer. Run a whole task, or you will mistake a good first reply for a good result.",
+    "## Prompt to build your own",
+    "```\nYou are helping me test a new AI model end to end on a real task. I use <ChatGPT or Codex> and the model I want to test is <model name>.\nMy task: <describe one small real task you want done>.\nA finished result looks like this: <two or three lines describing success>.\nDo the following:\n1. Break the task into clear steps and show me the plan before you start.\n2. Carry out each step in order, telling me briefly what you did at each one.\n3. Stop and ask me only when you genuinely cannot continue without my input.\n4. At the end, return the finished result and a short table with three columns: step, what worked, what needed my help.\nKeep your language plain and do not invent facts or results you have not produced. If something fails, say so and explain why.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4350d01124e48184910bc7f840be3585",
+  "guideTitle": ""
+}

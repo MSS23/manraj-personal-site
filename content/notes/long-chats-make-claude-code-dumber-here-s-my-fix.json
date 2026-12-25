@@ -1,0 +1,41 @@
+{
+  "slug": "long-chats-make-claude-code-dumber-here-s-my-fix",
+  "title": "Long chats make Claude Code dumber. Here's my fix.",
+  "kind": "reel",
+  "date": "2026-12-11",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "Long chats make Claude Code dumber.",
+  "keyword": "CONTEXT",
+  "summary": "Long chats make Claude Code dumber.",
+  "body": [],
+  "tags": [],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/DgzeWC4BZDl/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7718001110367276310"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 801,
+  "guide": [
+    "This page shows you how to stop long chats making Claude Code dumber, so it stays as sharp on the tenth task as on the first.",
+    "At a glance: 20 minutes · Beginner · You need: Claude Code, a code project, a text file for notes",
+    "## The takeaway",
+    "The longer a Claude Code chat runs, the more old instructions, dead ends and half-finished ideas it has to carry. Answers get vaguer and it starts to forget decisions you made earlier. The fix is to keep each chat short, give it one job, and keep what matters in a file instead of in the conversation.",
+    "## Why it works",
+    "Claude Code can only work with what is in the chat in front of it. A crowded chat buries the few facts that matter under many that do not. A fresh chat that starts from a short, clear brief gives the model less to sift and more room to think about the task at hand.",
+    "## Try it this week",
+    "1. Give each chat one task, such as one bug, one feature or one refactor, and start a new chat when the task changes.",
+    "1. Before you close a chat, ask Claude Code to write a short handoff note: what was decided, what is done and what comes next.",
+    "1. Save that note in a text file in your project, and put the rules that never change in your project's CLAUDE.md file.",
+    "1. Start the next chat by pointing Claude Code at those two files, so it begins with a clean, short brief.",
+    "1. Use /clear to reset a chat between unrelated tasks, and /compact when you must keep going and want the history shortened.",
+    "1. Notice when answers turn vague, repetitive or forgetful, and treat that as the signal to hand off and restart.",
+    "Watch out: do not keep pushing a long chat because it feels like losing progress to stop. Write the handoff note first, and nothing is lost.",
+    "## Prompt to build your own",
+    "```\nYou are helping me set up a short-chat workflow for Claude Code in <project name>, a <type of project> built with <language or framework>.\nI use Claude Code for <kinds of tasks, e.g. bug fixes and small features> and I want to stop long chats from getting vague or forgetful.\nCreate two things:\n1. A CLAUDE.md file with the permanent rules for this project: how to run it, how to test it, the conventions to follow and the things to avoid.\n2. A template for a handoff note called <notes file name>, with these headings: Goal, Decisions made, Done, Next step, Files touched.\nThen write a short checklist I can follow: when to end a chat, how to ask Claude Code for the handoff note, and the exact first message to paste into a fresh chat so it reads both files before starting.\nKeep everything under one page each. Return the files and the checklist as separate sections.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4340d01124e481ce8d21cc9be7aa3c0a",
+  "guideTitle": ""
+}

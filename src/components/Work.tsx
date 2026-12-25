@@ -20,10 +20,7 @@ export function Work({ live }: { live: Live }) {
     <section id="work" className="section">
       <div className="container">
         <div className="section-head">
-          <h2>
-            Project index
-          </h2>
-          <p className="lead">Browse by topic or choose a project to read the full story.</p>
+          <h2>Project index</h2>
         </div>
         <WorkIndex rows={rows} shelves={shelves} />
         <p className="index-foot">

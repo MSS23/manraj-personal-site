@@ -1,0 +1,41 @@
+{
+  "slug": "hermes-agent-on-mobile-first-hands-on",
+  "title": "Hermes Agent on mobile: first hands-on",
+  "kind": "reel",
+  "date": "2026-12-17",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "",
+  "keyword": "HERMES",
+  "summary": "",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7720193468378746134",
+    "instagram": "https://www.instagram.com/reel/DhCy10LBZ91/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 482,
+  "guide": [
+    "This page gives you a first hands-on path for running Hermes Agent from your phone, so you can test what an AI agent does for you away from your desk.",
+    "At a glance: 45 minutes · Beginner · You need: Hermes Agent, a phone messaging app such as Telegram, an AI model account or API key",
+    "## The takeaway",
+    "An agent you can only reach from your computer waits until you sit down. An agent you can message from your phone can take a task the moment you think of it. A first hands-on session is the fastest way to learn what it handles well and where it needs your help.",
+    "## Why it works",
+    "Small, low-risk tasks show you an agent's real strengths in an afternoon. Using your phone makes the test realistic, because you send requests the way you would in daily life: short, informal and between other things. What you learn from a few tasks tells you whether to trust it with more.",
+    "## Try it this week",
+    "1. Install Hermes Agent on a computer or server that stays on, following its official setup guide.",
+    "1. Connect it to an AI model by adding your model account or API key in its settings.",
+    "1. Link a phone messaging app that Hermes Agent supports, such as Telegram, so you can message the agent from your phone.",
+    "1. Send three small, safe tasks, such as summarising a web page, drafting a short reply or finding a fact.",
+    "1. Write down what worked, what failed and how long each task took.",
+    "1. Add one slightly harder task, then decide what to hand over regularly.",
+    "Watch out: start with tasks you can undo, and do not give the agent access to money, passwords or important accounts until you trust its results.",
+    "## Prompt to build your own",
+    "```\nYou are helping me set up an AI agent that I can message from my phone.\nWhat to build: a step-by-step setup plan for running Hermes Agent and talking to it through <messaging app, e.g. Telegram> on my phone.\nWhat I have:\n- A computer or server that stays on: <describe it>\n- An AI model account or API key for: <model provider>\n- My phone with <messaging app> installed\nConstraints:\n- Use only Hermes Agent's official documentation and public tools.\n- Give me every command to run, in order, and tell me what I should see after each one.\n- Keep the first version small. It only needs to receive a message and reply.\n- Tell me how to keep my API key private.\nReturn:\n1. A numbered setup checklist.\n2. Three safe test tasks I can send from my phone.\n3. A short table where I can record what worked, what failed and what to improve.\nAsk me one question if anything is unclear before you start.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/43a0d01124e481bc9be8f9b31cf3e083",
+  "guideTitle": ""
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "stop-fixing-your-prompts-fix-your-claude-code-setup",
+  "title": "Stop fixing your prompts. Fix your Claude Code setup.",
+  "kind": "reel",
+  "date": "2026-12-21",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "",
+  "keyword": "SETUP",
+  "summary": "",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7721712113835642134",
+    "instagram": "https://www.instagram.com/reel/DhNVNdAQP8j/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 496,
+  "guide": [
+    "This page shows you how to stop rewriting prompts and get better results from Claude Code by fixing the setup around it.",
+    "At a glance: 45 minutes · Beginner · You need: Claude Code, one project folder",
+    "## The takeaway",
+    "When Claude Code gives a poor answer, the usual reaction is to reword the prompt. That treats a symptom. The same gap shows up in the next session, and the one after, because the prompt is the only part you keep changing.",
+    "The setup is what Claude Code reads and works within every time. Fix it once and every prompt you write from then on starts from a better place.",
+    "## Why it works",
+    "A prompt lasts one request. Your setup lasts every session. If Claude Code keeps getting something wrong, the cause is usually missing context or missing rules, not wording. Put that context in the setup once and you stop repeating it. You can adapt the same idea to any project.",
+    "## Try it this week",
+    "1. Pick one project folder and open it in Claude Code, so the setup you fix belongs to one project.",
+    "1. Note the last three times you reworded a prompt, and write down what Claude Code was missing each time.",
+    "1. Turn each missing piece into a short, plain written instruction in your Claude Code setup, so it is read at the start of every session.",
+    "1. Run your next task with a short prompt, then adjust the setup, not the prompt, if the result is still off.",
+    "Watch out: do not fix a repeated mistake by rewording the prompt again. Change the setup, or you will make the same correction next session.",
+    "## Prompt to build your own",
+    "```\nYou are helping me improve my Claude Code setup so I can stop rewriting prompts.\nContext: I use Claude Code on <describe the project in one sentence>. The project folder is <folder name>.\nTask:\n1. Ask me to list the last three times I reworded a prompt for this project, and what Claude Code got wrong each time.\n2. For each mistake, work out what context or rule was missing.\n3. Draft short, plain instructions for my Claude Code setup that cover each gap. One instruction per gap, written as a direct rule.\n4. Tell me where in the project each instruction should live so Claude Code reads it at the start of every session.\nConstraints: keep every instruction under two sentences, do not add rules I have not asked for, and use plain English.\nReturn: a numbered list of the instructions, the file or location for each, and one short test prompt I can run to check the fix worked.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/43e0d01124e4811db22df1b5af9832a1",
+  "guideTitle": "Fix your Claude Code setup, not your prompts"
+}

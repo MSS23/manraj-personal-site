@@ -36,7 +36,7 @@ Dev only: `BREAK_UI=1 npm run dev` adds stress-test fixtures as `/notes/w1`…`/
 
 | Route | What it is |
 | --- | --- |
-| `/` | Home: hero, featured guides, about, figures, work index, expertise, newest six notes, contact |
+| `/` | Home: hero, about, work index, figures, featured guides, newest six notes, contact |
 | `/search.json` | Static index for the site search palette (pages, projects, guides, notes); fetched when the palette first opens |
 | `/portfolio` | Every project's full case study, grouped by shelf (bucket) |
 | `/notes`, `/notes/<slug>` | Reels, motion reels and carousels with their write-ups and build guides |
@@ -64,7 +64,7 @@ Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls 
 
 ## Projects
 
-Edit `src/data/projects.ts`. Each project is a typed object with a `bucket` (shelf), meta list, optional lead image and a `detail` array of typed blocks. The home page headings and the Expertise areas are derived from `projects` and `buckets`, so adding a project or shelf updates the counts.
+Edit `src/data/projects.ts`. Each project is a typed object with a `bucket` (shelf), meta list, optional lead image and a `detail` array of typed blocks. The home page headings are derived from `projects` and `buckets`, so adding a project or shelf updates the counts.
 
 Opening `https://www.manrajssidhu.com/portfolio#entry-mcp` jumps to that case study.
 

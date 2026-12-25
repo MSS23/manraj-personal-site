@@ -38,13 +38,16 @@ The spacing scale, the type scale, the easings and the durations are the scaffol
 ## Controls
 - Primary: `.btn`, blue fill (`--color-accent-fill`), white text, 1px ink border with a second rule inset 2px, 2px radius, 48px. One per page.
 - Secondary: `.btn-quiet`, the same box on paper-hi; `.btn-small` at 44px for the nav.
+- The masthead Contact is `.btn-quiet` with an ink border, so the page's own CTA (hero "Explore projects", a note's "Open guide") is its one filled `.btn` (2026-12-24).
+- Note guides (`.note-guide`): source lists written `1.` render as an `<ol>` with tabular `01` step numbers; `-` lists render as a `<ul>` with a blue hairline dash. Section labels are small sans uppercase eyebrows over a rule; code sits in a paper-2 monospace well.
+- Unslop rules (2026-12-24): a section head is its heading alone unless the lead says something new; status tags show only the exception (a shipped project's "Live" is not printed, "Private repo" or "Demo" is); a reel poster carries the play button and the "Open on" link, no second label; image slots wait on flat paper-2, no gradient.
 - Fields: 44px, a 1px muted border, the focus ring as an inset outline.
 - Guide card (`.guide-card`, `GuideCard.tsx`, a server component): one card for /guides and the home page's featured three. Keyword tags (`.guide-card-keyword`, also the tag on note cards), the title as plain text, then one `.btn-quiet.btn-small` "Open guide" and quiet text links (`.guide-card-more`) to the note and the videos. The action row sits at the card's foot; on phones the button takes the full row. No filled `.btn` on a card.
 
 ## Motion
 - Character: restrained but alive (changed on purpose 2026-12-11; it was "still, no reveal"). The owner asked for a site people want to click around. All of it lives in `src/app/interactive.css`.
 - Entrances: the hero copy rises once on load; the hero demo plays once when it scrolls into view and holds its last frame. Sections rise as they scroll in (`animation-timeline: view()`, CSS only; browsers without it show the page at rest). Index rows replay a short stagger when the shelf filter changes.
-- Loops: one, the stack ticker under the hero. It is decorative (`aria-hidden`; the stack is a row of the About facts), pauses under the pointer and stands still under reduced motion. The live dot beats three times and stops. Nothing else loops.
+- Loops: no decorative loops. The live dot beats three times and stops. Nothing else loops.
 - State changes at `--dur-short` on `--ease-out`; disclosures open on `grid-template-rows`; under reduced motion everything ends at once and scroll reveals are off.
 - The hero head animates position only, never opacity: it is the LCP candidate.
 

@@ -65,15 +65,20 @@ function Para({ text }: { text: string }) {
 function Guide({ lines }: { lines: string[] }) {
   const out: ReactNode[] = [];
   let steps: string[] = [];
+  let ordered = false; // "1." lists are steps and get numbers; "-" lists are plain bullets
   const flush = (key: string) => {
-    if (steps.length) out.push(<ol key={key}>{steps.map((s, i) => <li key={i}><Para text={s} /></li>)}</ol>);
+    const List = ordered ? "ol" : "ul";
+    if (steps.length) out.push(<List key={key}>{steps.map((s, i) => <li key={i}><Para text={s} /></li>)}</List>);
     steps = [];
   };
   lines
     .flatMap((b) => (b.startsWith("```") ? [b] : b.split("\n")))
     .forEach((raw, i) => {
-      const step = raw.match(/^(?:-|\d+[.)])\s+(.*)$/);
-      if (step) return void steps.push(step[1]);
+      const step = raw.match(/^(-|\d+[.)])\s+(.*)$/);
+      if (step) {
+        if (!steps.length) ordered = step[1] !== "-";
+        return void steps.push(step[2]);
+      }
       flush(`l${i}`);
       if (raw.startsWith("```")) out.push(<pre key={i}><code>{raw.replace(/^```\w*\n?/, "").replace(/\n?```$/, "")}</code></pre>);
       else if (raw.startsWith("#")) out.push(<h3 key={i}>{raw.replace(/^#+\s*/, "")}</h3>);
@@ -130,7 +135,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
         <article className="container note">
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd).replace(/</g, "\\u003c") }} />
           <nav className="note-crumbs" aria-label="Breadcrumb">
-            <Link href="/notes">All notes</Link>
+            <Link href="/notes"><span className="note-crumbs-arrow" aria-hidden="true">←</span> All notes</Link>
           </nav>
 
           <div className="note-layout">

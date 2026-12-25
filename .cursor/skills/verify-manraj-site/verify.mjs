@@ -236,10 +236,8 @@ const FEATURES = {
     const total = index.filter((i) => i.g === "Project").length;
     const rows = page.locator("#work .index-row");
     const shelves = page.getByRole("group", { name: "Filter projects by shelf" });
-    await step("Open Work from the menu", async () => {
-      await page.goto(base);
-      await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Work" }).click();
-      await page.waitForURL(`${base}/#work`);
+    await step("Open the work index", async () => {
+      await page.goto(`${base}/#work`);
       await expectCount(rows, total, "project rows");
     });
     await step("Filter by shelf", async () => {

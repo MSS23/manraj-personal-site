@@ -1,0 +1,41 @@
+{
+  "slug": "the-next-claude-opus-won-t-help-with-llm-pretraining",
+  "title": "The next Claude Opus won't help with LLM pretraining",
+  "kind": "reel",
+  "date": "2026-12-19",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "",
+  "keyword": "OPUS",
+  "summary": "",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7721078603974200598",
+    "instagram": "https://www.instagram.com/reel/DhI765esty8/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 2727,
+  "guide": [
+    "This page covers the point from the video: the next Claude Opus won't help with LLM pretraining. It also shows what to do about that if you build with AI.",
+    "At a glance: 30 minutes · Beginner · You need: Claude, ChatGPT or Codex, a notes app",
+    "## The takeaway",
+    "The video's claim is that the next Claude Opus won't help with LLM pretraining. A model can decline a whole area of work, however good it is elsewhere. If your work touches that area, you need a second option before you hit the wall.",
+    "## Why it works",
+    "A model you depend on is a dependency, and dependencies change. A short list of what you use it for lets you spot which tasks are at risk. A tested fallback turns a surprise refusal into a minor detour.",
+    "## Try it this week",
+    "1. List every task you give Claude in a normal week, one line each, in your notes app.",
+    "1. Mark each task that touches LLM pretraining, such as data preparation, training code or training setup.",
+    "1. Run each marked task through Claude and note whether it helps, hedges or declines.",
+    "1. Run the same marked tasks through ChatGPT or Codex, and note which result you would actually use.",
+    "1. Write one line for each marked task naming the tool you will use first and the one you will use if that fails.",
+    "1. Put the unmarked tasks on a monthly recheck, so a change in any model's behaviour does not catch you out.",
+    "Watch out: do not rebuild your whole workflow around one claim. Test your own tasks and rely on what you see, not on what you expect.",
+    "## Prompt to build your own",
+    "```\nYou are helping me plan around the limits of AI models. I use Claude, and I also have access to ChatGPT or Codex. I have heard that the next Claude Opus will not help with LLM pretraining.\nHere is my list of tasks I give AI each week:\n<paste your task list>\nDo the following:\n1. Mark which tasks could involve LLM pretraining, and explain your reasoning in one line each.\n2. For each marked task, suggest a first-choice tool and a fallback from the tools I have.\n3. Write a short test prompt I can run in each tool to check whether it helps with that task.\n4. Return a table with the columns: task, risk, first choice, fallback, test prompt.\nKeep it plain and concise. If you are unsure whether a task is affected, say so instead of guessing. Do not invent facts about any model's policies.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/43c0d01124e4811caa12ed38d497f151",
+  "guideTitle": "Plan your AI work around Opus limits"
+}

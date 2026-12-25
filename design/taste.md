@@ -22,10 +22,10 @@ Editorial, restrained, studio, alive.
 - Radius: `--radius-card` / `--radius-pill` (`tokens.css` sets 12px / 8px; `design.md` says 3px, so ask before changing either)
 
 ## Motion
-- Feel: restrained but alive. Sections rise once on scroll; the stack ticker is the only loop.
+- Feel: restrained but alive. Sections rise once on scroll; no decorative loops.
 - Durations: 120 / 220 / 420ms (`--dur-micro` / `--dur-short` / `--dur-long`)
 - Easing: `--ease-out` cubic-bezier(0.16, 1, 0.3, 1) for state changes
-- Reduced motion: everything ends at once, scroll reveals off, the ticker stands still, the hero demo shows its poster.
+- Reduced motion: everything ends at once, scroll reveals off, the hero demo shows its poster.
 
 ## Imagery & icons
 Proof ground (dot grid under grain) on the hero, nav and footer only. Crop marks (`.crop`) on printed pieces: sheets, photographs, cards. Real project screenshots; the hero demo is the Hermes stageshow scene. Icon set: TBD.

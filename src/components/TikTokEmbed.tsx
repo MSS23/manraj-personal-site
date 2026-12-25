@@ -35,7 +35,6 @@ export function TikTokEmbed({ src, name, cover, title, url }: { src: string; nam
               <path d="M8 5v14l11-7z" />
             </svg>
           </span>
-          <span className="reel-poster-label">Play on {name}</span>
         </button>
       )}
       <a className="reel-open" href={url} target="_blank" rel="noopener noreferrer">

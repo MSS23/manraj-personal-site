@@ -60,7 +60,7 @@ export function WorkIndex({ rows, shelves }: { rows: WorkRow[]; shelves: { id: B
                 <span className="index-result">{p.result}</span>
                 <span className="index-shelf">{p.shelfTitle}</span>
                 <span className="index-tag">
-                  {p.tag.split(" · ").map((part) => (
+                  {p.tag.split(" · ").filter((part) => part !== "Live").map((part) => (
                     <span key={part}>{part}</span>
                   ))}
                 </span>

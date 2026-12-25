@@ -1,0 +1,41 @@
+{
+  "slug": "is-a-claude-code-subscription-worth-it",
+  "title": "Is a Claude Code subscription worth it?",
+  "kind": "reel",
+  "date": "2026-12-09",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "Is a Claude Code subscription worth it? My $200 plan is the best money I've spent.",
+  "keyword": "CLAUDE",
+  "summary": "Is a Claude Code subscription worth it? My $200 plan is the best money I've spent.",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7717267293708750102",
+    "instagram": "https://www.instagram.com/reel/DgufWzth5pt/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 790,
+  "guide": [
+    "This page helps you decide whether a Claude Code subscription is worth it, and shows how to test the case for a $200 plan before you commit.",
+    "At a glance: 20 minutes · Beginner · You need: Claude Code, a notes app or spreadsheet, one real task to hand over",
+    "## The takeaway",
+    "The video makes one argument: a $200 Claude Code plan is the best money its author has spent. Judge a plan by the work it takes off your plate, not by the number on the price tag. If the plan returns more value than it costs, it is cheap. If you barely use it, even a small plan is waste.",
+    "## Why it works",
+    "A price only means something next to what you get back. Weighing the plan against real tasks turns a vague feeling into a number you can check. It also lets you adapt the test to any plan, from the smallest to the $200 one.",
+    "## Try it this week",
+    "1. List five tasks you would hand to Claude Code, such as building a feature, fixing a bug or writing a script.",
+    "1. Write next to each task how long it usually takes you by hand.",
+    "1. Put a value on your hours, then compare the total with the $200 plan price.",
+    "1. Pick one real task from the list and complete it with Claude Code.",
+    "1. Record how long it took, how much you had to fix, and whether you would hand over the next task.",
+    "1. Repeat with two more tasks, then decide: keep the plan, change it, or cancel.",
+    "Watch out: judge the plan on real work you need done, not on a toy demo, or the result will not tell you what the plan is worth.",
+    "## Prompt to build your own",
+    "```\nYou are helping me decide whether a paid Claude Code subscription is worth the money. I want to compare the plan price, which is <plan price>, against the work it does for me.\nMy context: I work as <role> and I spend most of my time on <type of work>. I have access to Claude Code and a <notes app or spreadsheet>.\nBuild me a simple tracker I can use for one week. It should:\n1. Let me list tasks I hand to Claude Code, with columns for task, my estimated hours by hand, actual time with Claude Code, amount of fixing needed, and whether I would repeat it.\n2. Total the hours saved and convert them to a value using my hourly rate of <hourly rate>.\n3. Compare that value with the plan price and show a clear keep, change or cancel result.\nReturn the tracker structure, three example rows, and the formula for each calculated column. Keep it plain and easy to maintain.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4320d01124e48170879ff4ab05caff0f",
+  "guideTitle": ""
+}

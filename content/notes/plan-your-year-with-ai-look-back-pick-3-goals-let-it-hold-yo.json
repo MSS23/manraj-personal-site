@@ -1,0 +1,39 @@
+{
+  "slug": "plan-your-year-with-ai-look-back-pick-3-goals-let-it-hold-yo",
+  "title": "Plan your year with AI: look back, pick 3 goals, let it hold you to them",
+  "kind": "reel",
+  "date": "2026-12-12",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "Plan your year with AI: look back, pick 3 goals.",
+  "keyword": "GOALS",
+  "summary": "Plan your year with AI: look back, pick 3 goals.",
+  "body": [],
+  "tags": [],
+  "links": {
+    "instagram": "https://www.instagram.com/reel/Dg3fR-YPQeY/",
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7718564300654382359"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 815,
+  "guide": [
+    "This page shows you how to plan your year with AI: look back at the last year, pick three goals, and let the AI hold you to them.",
+    "At a glance: 30 minutes · Beginner · You need: ChatGPT or Claude",
+    "## The takeaway",
+    "A year plan works when it starts from what actually happened, not from what you hope will happen. Look back first, so your goals come from real evidence. Keep the list to three goals, so each one gets real attention. Then ask the AI to check on you, so the plan does not sit in a document and fade.",
+    "## Why it works",
+    "The look back gives the AI facts about you, so its suggestions fit your life instead of being generic. Three goals are few enough to remember and still cover what matters most. A plan that someone checks stays alive, and the AI is always available to do that checking.",
+    "## Try it this week",
+    "1. Write down what happened over the last year: what you finished, what stalled and what you enjoyed.",
+    "1. Paste those notes into ChatGPT or Claude and ask it to look back over them and point out patterns.",
+    "1. Ask the AI to help you choose three goals for the year, based on that look back, and pick the three you care about most.",
+    "1. Tell the AI to hold you to those goals: ask it to check in on each one and to say so plainly when you drift.",
+    "Watch out: do not go past three goals. A longer list is easy to write but hard to hold anyone to, including yourself.",
+    "## Prompt to build your own",
+    "```\nYou are my year planning coach. I will paste notes about my last year: what I finished, what stalled and what I enjoyed. Do the following in order.\n1. Look back. Read my notes and summarise the patterns you see, including what worked and what did not.\n2. Suggest options for my goals for <year>, based only on those patterns and on what I tell you I want: <my priorities>.\n3. Help me narrow the options to exactly three goals. For each goal, write one clear sentence saying what done looks like.\n4. Hold me to them. Ask me to report on each goal every <check-in rhythm, for example weekly>. When I report, say plainly whether I am on track, and name any goal I have stopped mentioning.\nUse plain language and keep your replies short. Do not add a fourth goal, even if I ask casually. Return the three goals first, then my check-in questions.\nMy notes from last year: <paste notes here>\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4350d01124e4814798bfcf266283c3e4",
+  "guideTitle": ""
+}

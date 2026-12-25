@@ -1,0 +1,48 @@
+{
+  "slug": "christmas-gift-tracker-with-claude-day-3-of-12-days-of-claud",
+  "title": "Christmas gift tracker with Claude: Day 3 of 12 Days of Claudemas",
+  "kind": "reel",
+  "date": "2026-12-16",
+  "series": null,
+  "episode": null,
+  "pillar": "Claude & skills",
+  "hook": "I leave my gift wrapping always last minute",
+  "keyword": "GIFT",
+  "summary": "Christmas gift tracker with Claude: every person, gift and budget on one page, each gift moving from Idea to Bought to Wrapped with the total spent and gifts left to buy updating. Day 3 of 12 Days of Claudemas.",
+  "body": [
+    "Christmas gift tracker with Claude: every person, gift and budget on one page, each gift moving from Idea to Bought to Wrapped with the total spent and gifts left to buy updating. Day 3 of 12 Days of Claudemas."
+  ],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7719890910602939670",
+    "instagram": "https://www.instagram.com/reel/DhAsl6VAqY8/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 356,
+  "guide": [
+    "This page shows you how to build a Christmas gift tracker with Claude: every person, gift and budget on one page, with each gift moving from Idea to Bought to Wrapped. Your total spent and gifts left to buy update as you go.",
+    "At a glance: 30 minutes · Beginner · You need: Claude",
+    "## What you are building",
+    "You describe the tracker to Claude in a prompt, and Claude builds you a small page that holds your gift list and budget. When you click a gift to change its status, the page updates your totals.",
+    "## The pieces",
+    "- Claude: builds the tracker from your prompt and makes the changes you ask for.",
+    "- Gift list: keeps each person and their gift together, so ideas are no longer scattered across WhatsApp and Instagram messages.",
+    "- Status on each gift: shows whether it is still an Idea, already Bought or Wrapped.",
+    "- Summary: shows your budget, total spend and gifts left to buy.",
+    "## Why it works",
+    "Gift ideas are easy to lose when they sit in separate chats, and one list gives them a single home. The status on each gift turns that list into a set of jobs, so you can see what still needs buying or wrapping. You can adapt the same idea to birthdays or any other list with a budget.",
+    "## How to set it up",
+    "1. Collect the gift ideas sitting in your WhatsApp and Instagram messages, noting who each one is for.",
+    "1. Decide on your budget and a price for each gift.",
+    "1. Paste the prompt below into Claude, with your own details in the placeholders.",
+    "1. Open the tracker Claude builds and check that every person and gift is listed correctly.",
+    "1. Click a gift to move it from Idea to Bought, then check that the total spend and gifts left to buy have changed.",
+    "1. Mark each gift as Wrapped once it is done, so you can see what is still waiting.",
+    "Watch out: wrapping is easy to leave until the last minute, so check the tracker for gifts that are Bought but not yet Wrapped.",
+    "## Prompt to build your own",
+    "```\nBuild me a small Christmas gift tracker that fits on one page.\nMy budget is <total budget>. My list, with each person, gift idea and price, is: <person, gift, price>.\nRequirements:\n1. Show every person with their gift and its price.\n2. Give each gift a status: Idea, Bought or Wrapped. Every gift starts as Idea.\n3. Let me change the status with a click, including back to an earlier one if I make a mistake.\n4. Show my budget, total spend and number of gifts left to buy at the top. Count Bought and Wrapped gifts as spent, and Idea gifts as left to buy.\n5. Update those figures as soon as a status changes.\n6. Let me add, edit and remove gifts.\n7. Keep my changes saved when I close and reopen the page.\n8. Make it easy to use on a phone.\nReturn the working tracker and short instructions for opening and using it.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4390d01124e481bb8a16f9a3254195f5",
+  "guideTitle": ""
+}
