@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 1726,
+  "views": 1735,
   "guide": [
     "This page gives you the GitHub link for Freefall, the free, open-source alternative to OpenAI's $100-a-month Skydive, and the steps to get it running on your Mac: https://github.com/walidboulanouar/freefall",
     "At a glance: 30 minutes · Beginner · You need: a Mac with Apple silicon on macOS 14 or later, Freefall, an API key or a local model",
