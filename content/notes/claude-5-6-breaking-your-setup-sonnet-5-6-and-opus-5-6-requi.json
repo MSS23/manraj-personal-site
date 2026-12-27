@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 373,
+  "views": 374,
   "guide": [
     "This page shows you why a setup that worked before can break on Sonnet 5.6 and Opus 5.6, and how to fix it. Both models require thinking to be on, so any request that turns it off is rejected.",
     "At a glance: 30 minutes · Intermediate · You need: Claude API access, your existing code or automation, Claude Code or ChatGPT (Codex)",
