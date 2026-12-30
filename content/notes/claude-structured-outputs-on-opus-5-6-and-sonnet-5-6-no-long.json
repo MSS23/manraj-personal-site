@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 451,
+  "views": 455,
   "guide": [
     "Claude structured outputs on Opus 5.6 and Sonnet 5.6 no longer guarantee your JSON schema on every response: in rare cases the output doesn't match, and the API tells you so with a new stop reason. This page gives you the checks that keep a bad response out of your app.",
     "At a glance: 45 minutes · Intermediate · You need: Claude API, an Anthropic SDK, Claude Code or ChatGPT (Codex)",
