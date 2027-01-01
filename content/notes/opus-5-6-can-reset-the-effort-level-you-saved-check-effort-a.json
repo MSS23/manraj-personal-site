@@ -1,0 +1,42 @@
+{
+  "slug": "opus-5-6-can-reset-the-effort-level-you-saved-check-effort-a",
+  "title": "Opus 5.6 can reset the effort level you saved. Check /effort and /autocompact.",
+  "kind": "reel",
+  "date": "2026-12-27",
+  "series": null,
+  "episode": null,
+  "pillar": null,
+  "hook": "",
+  "keyword": "EFFORT",
+  "summary": "",
+  "body": [],
+  "tags": [],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@manrajtalks/video/7723937804958600450",
+    "instagram": "https://www.instagram.com/reel/Dhcx09Dho_e/"
+  },
+  "slides": [],
+  "cover": null,
+  "views": 1458,
+  "guide": [
+    "Opus 5.6 can reset the effort level you saved. This page shows you how to check /effort and /autocompact in Claude Code, and how to set both the way you want them.",
+    "At a glance: 5 minutes · Beginner · You need: Claude Code, access to Opus 5.6",
+    "## The checklist",
+    "- /effort: this controls how much reasoning the model puts into each task. Type `/effort status` to print the current level. If it is not the one you chose, type `/effort` followed by your level, such as `/effort high`.",
+    "- /autocompact: this controls how full the conversation gets before Claude Code summarises it to free up space. Type `/autocompact` to see the current window. If it does not suit your work, enter a size such as `/autocompact 500k`, or use `/autocompact auto` to return to the window tuned for your model.",
+    "## Why it works",
+    "Claude Code saves effort levels per model, so the level you chose for an older model may not be the one Opus 5.6 uses. Effort affects how thoroughly the model works, and the auto-compact window affects how much detail stays in the conversation before it is summarised. Checking both takes a minute and tells you whether a change in results comes from the model or from your settings.",
+    "## How to set it up",
+    "1. Open Claude Code and use `/model` to confirm that Opus 5.6 is selected, because effort is saved for each model.",
+    "1. Type `/effort status` and note the level it prints.",
+    "1. If the level is wrong, type `/effort` followed by the one you want, which also saves it as your default for that model.",
+    "1. Type `/autocompact` with nothing after it to see your current window.",
+    "1. Keep that window if it suits you, or set your own with a size such as `/autocompact 500k`.",
+    "1. Run `/effort status` once more to confirm the level before you start real work.",
+    "Watch out: do not assume the effort level you saved before moving to Opus 5.6 still applies. Check it first, especially before a long task. The `max` level lasts for the current session only, so you need to set it again each time.",
+    "## Prompt to build your own",
+    "```\nHelp me choose my Claude Code settings for Opus 5.6.\nMy usual work: <the tasks you do most, such as bug fixes or large refactors>\nMy typical session: <short and focused, or long with many files>\nMy priority: <speed, lower usage or thoroughness>\nCurrent output of /effort status: <paste it here>\nCurrent window shown by /autocompact: <paste it here>\nCheck the official Claude Code documentation for /effort and /autocompact before you answer. If you cannot confirm something there, say so and do not guess.\nReturn:\n1. The effort level you recommend for my everyday work, with a one sentence reason.\n2. The type of task where I should raise or lower it.\n3. Whether to keep /autocompact on auto or set a size, with a one sentence reason.\n4. The exact commands to type, in order.\n5. A three line checklist I can reuse whenever I change model.\nDo not edit any settings files. Give me the commands and I will run them myself.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4440d01124e48161b72ce2d50ada696d",
+  "guideTitle": "Check your effort level after switching to Opus 5.6"
+}
