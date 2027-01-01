@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": null,
-  "views": 363,
+  "views": 364,
   "guide": [
     "This page shows you how to make your own 2026 Wrapped with Claude: a tap-through story of your year, with music and a share card at the end. It uses claude-wrapped, a free, open-source skill for Claude Code.",
     "At a glance: 15 minutes · Beginner · You need: Claude Code, Node.js 18 or newer, claude-wrapped",
