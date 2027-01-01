@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { cleanGuide, cleanText, draftReason, pickNoteByKeyword, type Note } from "@/lib/note-types";
+import { cleanGuide, cleanText, cleanTitle, draftReason, pickNoteByKeyword, type Note } from "@/lib/note-types";
+import { NOTE_SUMMARIES } from "@/data/note-summaries";
 import { WORST_NOTES } from "@/data/notes-worst";
 
 export * from "@/lib/note-types";
@@ -19,7 +20,7 @@ export function getNotes(): Note[] {
     .readdirSync(DIR)
     .filter((f) => f.endsWith(".json"))
     .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as Note)
-    .map((n) => ({ ...n, summary: cleanText(n.summary ?? ""), body: (n.body ?? []).map(cleanText).filter(Boolean), guide: n.guide && cleanGuide(n.guide) }))
+    .map((n) => ({ ...n, title: cleanTitle(n.title), hook: n.hook && cleanTitle(n.hook), summary: cleanTitle(cleanText(NOTE_SUMMARIES[n.slug] ?? n.summary ?? "")), body: (n.body ?? []).map(cleanText).filter(Boolean), guide: n.guide && cleanGuide(n.guide) }))
     // publish gate: posted somewhere, a human title, a real summary and a cover file on disk; anything else stays a draft
     .filter((n) => {
       const coverExists = Boolean(n.cover?.startsWith("/") && fs.existsSync(path.join(process.cwd(), "public", n.cover)));

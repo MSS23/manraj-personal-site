@@ -9,7 +9,7 @@ To prove a change works, use the `verify` skill (`.claude/skills/verify/SKILL.md
 
 - One short-lived branch per piece of work, cut from `origin/dev`.
 - Squash-merge into `dev`, then delete the branch remotely and locally. Never merge a feature branch straight into `main`.
-- The daily notes sync commits straight to `main`. Before promoting `dev` to production, merge `origin/main` into `dev` so those notes are included.
+- The notes sync commits straight to `main`. Before promoting `dev` to production, merge `origin/main` into `dev` so those notes are included.
 - Squash merges do not record the feature commits as ancestors, so a leftover branch can look like it still has unique work. Check with `git cherry` / patch-ids before treating it as unmerged.
 - Do not create new worktrees, clones or copies on the Windows C: drive. Delete temp build output (`.next` and similar) when you are done.
 
@@ -34,8 +34,9 @@ npm run check   # typecheck, lint, test, build, then a Playwright smoke
 - The npm scripts call tools as `node node_modules/...` because the `&` in this folder's path breaks the `.bin` shims on Windows. Keep them that way.
 - `playwright` is pinned to the version whose Chromium is already in `%LOCALAPPDATA%\ms-playwright`. Do not bump it without checking that; never download another browser.
 - When the gate is green and a different model has reviewed the diff, squash to one commit and merge/push to `dev`.
-- Vercel never builds from Git (`vercel.json`; check with `sh scripts/test-vercel-ignore.sh`). That includes the daily notes sync: new notes go live only with the next production deploy.
-- Production only on Manraj's explicit yes: `vercel pull --yes --environment=production`, `vercel build --prod`, `vercel deploy --prebuilt --prod`, then verify the live URL.
+- Vercel never builds from Git (`vercel.json`; check with `sh scripts/test-vercel-ignore.sh`). The notes sync deploys its own notes (next line but one).
+- Production only on Manraj's explicit yes, except notes-only syncs (below): `vercel pull --yes --environment=production`, `vercel build --prod`, `vercel deploy --prebuilt --prod`, then verify the live URL. Write the released commit's full SHA to `%LOCALAPPDATA%\hermes\reel-pipeline\site_deployed` afterwards: the sync compares against it.
+- Notes-only syncs deploy themselves (Manraj, 1 Jan 2027). After its push passes the gate, `site.py deploy` builds that commit in its own clone (`D:/site-release`) and releases it when everything since `site_deployed` is under `content/notes/` or `public/notes/`. Any other change waits for his yes, and he gets a Telegram message. Delete `site_deployed` to switch this off.
 
 ## Safety hooks
 

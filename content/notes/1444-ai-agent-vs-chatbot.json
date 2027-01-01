@@ -16,7 +16,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7705414456855104790"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/1444-ai-agent-vs-chatbot/cover.jpg",
   "views": 698,
   "guide": [
     "This page shows you how to set up your first AI agent: one that takes your to-do list for tomorrow and puts it on your calendar, instead of only handing you the list.",

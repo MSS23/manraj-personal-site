@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/reel/DhbaHgOs0On/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/claude-structured-outputs-on-opus-5-6-and-sonnet-5-6-no-long/cover.jpg",
   "views": 455,
   "guide": [
     "Claude structured outputs on Opus 5.6 and Sonnet 5.6 no longer guarantee your JSON schema on every response: in rare cases the output doesn't match, and the API tells you so with a new stop reason. This page gives you the checks that keep a bad response out of your app.",

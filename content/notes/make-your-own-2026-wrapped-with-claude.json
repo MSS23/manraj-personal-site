@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/reel/DhYfJdNMhE1/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/make-your-own-2026-wrapped-with-claude/cover.jpg",
   "views": 364,
   "guide": [
     "This page shows you how to make your own 2026 Wrapped with Claude: a tap-through story of your year, with music and a share card at the end. It uses claude-wrapped, a free, open-source skill for Claude Code.",

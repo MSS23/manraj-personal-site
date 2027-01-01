@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/p/DeuilKcFYKe/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/73-plugin-guardrails-house/cover.jpg",
   "views": 342,
   "guide": [
     "This page shows how one Claude plugin can check every commit and stop broken code reaching GitHub as a pull request.",

@@ -16,7 +16,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7700590031425031446"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/1301-vercel-build-minutes-house/cover.jpg",
   "views": 261,
   "guide": [
     "This page gives you the two Vercel settings that stop build minutes adding up: the lowest build machine, and no build for GitHub pushes that do not need one.",

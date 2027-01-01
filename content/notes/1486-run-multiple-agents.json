@@ -16,7 +16,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7713949846025014550"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/1486-run-multiple-agents/cover.jpg",
   "views": null,
   "guide": [
     "This page shows you how to run six Claude Code agents at the same time, using only Claude Code and no agent framework.",

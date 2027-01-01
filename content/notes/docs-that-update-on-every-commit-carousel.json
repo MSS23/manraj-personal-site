@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/p/DfpHt8HiLJz/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/docs-that-update-on-every-commit-carousel/cover.jpg",
   "views": 685,
   "guide": [
     "This page gives you the agent skill that updates your project docs every time code is committed, so a new teammate gets the full context from day one.",

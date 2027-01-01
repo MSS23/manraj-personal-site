@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/p/DewXUKciJSc/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/what-tech-i-use-to-build-my-apps-stop-asking-which-ai-is-bes/cover.jpg",
   "views": 51,
   "guide": [
     "This page shows which AI models run a real app build: Claude for almost everything, and GPT for one feature.",

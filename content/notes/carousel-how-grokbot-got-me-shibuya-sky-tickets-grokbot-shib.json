@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/p/DgkV304jRyP/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/carousel-how-grokbot-got-me-shibuya-sky-tickets-grokbot-shib/cover.jpg",
   "views": 639,
   "guide": [
     "This page shows you how to set up an AI bot that watches for Shibuya Sky ticket slots and messages you the moment one opens, so you can book before they go.",

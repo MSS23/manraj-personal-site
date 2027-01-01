@@ -86,10 +86,13 @@ export function cleanText(text: string): string {
 
 /** Guide lines without production notes (cover title, copy file, best time) or the writer's own "Skipped:/Not checked:" footnote. */
 export function cleanGuide(lines: string[]): string[] {
-  const out = lines.filter((l) => !/^(?:(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool: scheduled\b)|\b[A-Z]:[\\/]My Drive[\\/]/.test(l.trim()));
+  const out = lines.filter((l) => !/^(?:Versions: .*\bSource reel row:|(?:Cover title|Copy file|Best time|Skipped|Not checked|Unverified|Risk):|Metricool: scheduled\b)|\b[A-Z]:[\\/]My Drive[\\/]/.test(l.trim()));
   while (out.at(-1)?.trim() === "---") out.pop();
   return out;
 }
+
+/** A title, hook or summary without the production tag some rows end in: "(carousel 1167)", "(AGENT-16 carousel, 76-hermes-edits-reels-house)", "(on screen: the cover text)". */
+export const cleanTitle = (t: string) => t.replace(/\s*\((?:carousel \d+|[A-Z]+-\d+ carousel\b[^()]*|on screen:[^()]*)\)\s*$/i, "");
 
 /** A title written for people, not a file slug like "1460-docs-every-commit-house" or a "(no caption)" placeholder. */
 export const isHumanTitle = (t: string) => /[A-Z ]/.test(t) && !/^\d+-|^\(no caption/i.test(t.trim());

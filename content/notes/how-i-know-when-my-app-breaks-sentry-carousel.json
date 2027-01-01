@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/p/DfFEgoSiNu0/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/how-i-know-when-my-app-breaks-sentry-carousel/cover.jpg",
   "views": 711,
   "guide": [
     "This page shows you how to know when your app breaks without testing more, by adding Sentry so you get flagged the moment something fails for a real user.",

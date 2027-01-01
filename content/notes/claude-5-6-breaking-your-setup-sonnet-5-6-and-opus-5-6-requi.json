@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/reel/DhWGOTxMr7M/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/claude-5-6-breaking-your-setup-sonnet-5-6-and-opus-5-6-requi/cover.jpg",
   "views": 381,
   "guide": [
     "This page shows you why a setup that worked before can break on Sonnet 5.6 and Opus 5.6, and how to fix it. Both models require thinking to be on, so any request that turns it off is rejected.",
