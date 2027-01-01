@@ -16,7 +16,7 @@
     "instagram": "https://www.instagram.com/reel/DhP55EqCefC/"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/openai-s-skydive-costs-100-month-freefall-is-the-free-open-s/cover.jpg",
   "views": 1748,
   "guide": [
     "This page gives you the GitHub link for Freefall, the free, open-source alternative to OpenAI's $100-a-month Skydive, and the steps to get it running on your Mac: https://github.com/walidboulanouar/freefall",
