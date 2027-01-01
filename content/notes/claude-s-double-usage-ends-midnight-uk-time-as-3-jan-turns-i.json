@@ -7,7 +7,7 @@
   "episode": null,
   "pillar": null,
   "hook": "",
-  "keyword": null,
+  "keyword": "PLAN",
   "summary": "",
   "body": [],
   "tags": [],
@@ -18,7 +18,25 @@
   "slides": [],
   "cover": null,
   "views": 365,
-  "guide": null,
-  "guideUrl": null,
-  "guideTitle": ""
+  "guide": [
+    "This page shows you how to use Claude's double usage to build your master plan for 2027 before the offer ends at midnight UK time, as 3 January turns into 4 January. You get the steps to follow and a prompt to paste in.",
+    "At a glance: 60 minutes · Beginner · You need: Claude",
+    "## The takeaway",
+    "Extra usage is worth most when you spend it on one large piece of thinking. A plan for the year suits it well, because it takes a long conversation with plenty of context, questions and redrafts. Do that work while the higher limit lasts, and you start the year with a finished document to act on.",
+    "## Why it works",
+    "A plan is only as good as the context behind it. When Claude knows your goals, your available hours and what happened last year, it can question weak ideas and spot goals that compete for the same time. Long conversations use up your allowance faster, so a period of double usage gives you more room to go back and forth.",
+    "## Try it this week",
+    "1. Check the usage section in your Claude settings so you know how much allowance you have left.",
+    "1. Write rough notes on what worked in 2026, what did not, and what you want from 2027.",
+    "1. Paste the prompt below into a new Claude chat with your notes, so every answer starts from your real situation.",
+    "1. Answer Claude's questions with specifics such as hours, budgets and dates, because vague answers produce a vague plan.",
+    "1. Ask Claude to challenge the first draft and name the goals you should drop or delay.",
+    "1. Turn the final version into quarterly targets and a task list for January, so you know what to do first.",
+    "1. Save the plan outside the chat and set a monthly date to review it.",
+    "Watch out: the double usage ends at midnight UK time, as 3 January turns into 4 January, so convert that to your own time zone and do the longest session first. If you read this later, the same steps work on your normal allowance, spread over more than one session.",
+    "## Prompt to build your own",
+    "```\nAct as my planning partner and help me build a master plan for 2027.\nMy notes on 2026: <what worked, what did not, what you learned>\nWhat I want from 2027: <goals in rough order of importance>\nHours I have each week: <number>\nBudget: <amount, or none>\nFixed commitments: <work, study, family, dates>\nWork in this order:\n1. Ask me up to 10 questions, one at a time, about anything unclear or missing.\n2. Tell me which goals compete for the same time or money, and recommend what to drop or delay.\n3. Draft the plan and wait for my feedback before you finalise it.\nConstraints: no more than three main goals, everything must fit the hours I gave you, and label any assumption you make. Do not invent facts about me.\nReturn one document with the three goals and how I will measure each, a target for every quarter, a week by week task list for January, the main risks, and a short checklist for a monthly review.\n```"
+  ],
+  "guideUrl": "https://manraj-sidhu.notion.site/4480d01124e481578bc7d4bf033c5f75",
+  "guideTitle": "Build your 2027 master plan with Claude"
 }
