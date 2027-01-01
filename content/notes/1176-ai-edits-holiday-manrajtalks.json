@@ -16,7 +16,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7704300958339124502"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/1176-ai-edits-holiday-manrajtalks/cover.jpg",
   "views": 33,
   "guide": [
     "This page shows you how to set up a Telegram bot that runs your AI agents from anywhere. You text it a job, and it edits your videos, tidies your Notion board and sends the previews to your phone.",

@@ -16,7 +16,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7705785367009742102"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/1462-ai-engineer-infrastructure/cover.jpg",
   "views": 681,
   "guide": [
     "This page gives you the infrastructure basics for AI engineering: how your tools, databases and documentation connect, and why that matters as much as the agent itself.",

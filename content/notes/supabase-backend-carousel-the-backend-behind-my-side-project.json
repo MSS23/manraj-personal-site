@@ -18,7 +18,7 @@
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7698348381948677398"
   },
   "slides": [],
-  "cover": null,
+  "cover": "/notes/supabase-backend-carousel-the-backend-behind-my-side-project/cover.jpg",
   "views": 690,
   "guide": [
     "This page shows you how to set up a Supabase backend using two tools, so you have no servers of your own to look after.",

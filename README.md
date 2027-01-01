@@ -64,6 +64,8 @@ Each sync rewrites the reel and carousel note files, so a summary written by han
 
 Anything else stays a draft: no page, no sitemap entry, and its `/r` link falls back to `/guides`. `cleanText()` strips Metricool scheduling lines, Drive and local paths, render specs, tracker codes, hashtags and the comment-keyword CTA from summaries and bodies at build time, so a sync that leaks them cannot publish them. It trims each line first, then matches production labels only at the start of a sentence, so indented metadata is caught too (`Metricool: scheduled`, `Drive:`, `Master:`, `Motion slides`, ...) plus two structured shapes anywhere (a `G:/My Drive/` path, a tracker code in brackets like `(STACK-24)`), so copy that names a tool (`I use Metricool: it ...`), a workflow (`Gmail trigger → new row in Google Sheets → Slack`) or a slide (`Save slide 4 for the prompt`) stays; `test/clean-text.test.mjs` pins both sides. The build log names every posted note the gate holds back, with the reason (`[notes] ... posted but held back:`).
 
+`cleanTitle()` drops a trailing production tag such as `(carousel 1167)` or `(on screen: ...)` from titles, hooks and summaries, and `cleanGuide()` drops the carousel `Versions: ... Source reel row:` line.
+
 ## Projects
 
 Edit `src/data/projects.ts`. Each project is a typed object with a `bucket` (shelf), meta list, optional lead image and a `detail` array of typed blocks. The home page headings are derived from `projects` and `buckets`, so adding a project or shelf updates the counts.
