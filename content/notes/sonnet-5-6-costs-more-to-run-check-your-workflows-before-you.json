@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": "/notes/sonnet-5-6-costs-more-to-run-check-your-workflows-before-you/cover.jpg",
-  "views": 272,
+  "views": 431,
   "guide": [
     "Sonnet 5.6 costs more to run, so this page gives you the checks to make on your workflows before you upgrade. By the end you will know which ones to move, which to leave alone and what the change does to your bill.",
     "At a glance: 45 minutes · Intermediate · You need: Claude Code or ChatGPT (Codex), access to Sonnet 5.6, your current model's usage figures",

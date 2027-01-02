@@ -17,7 +17,7 @@
   },
   "slides": [],
   "cover": "/notes/jfrog-found-about-10-000-malicious-ai-skills/cover.jpg",
-  "views": 397,
+  "views": 400,
   "guide": [
     "JFrog found about 10,000 malicious AI skills, and this page shows you what that means for the skills you install. You will finish with a short routine for checking any skill before your assistant runs it.",
     "At a glance: 30 minutes · Beginner · You need: Claude Code or ChatGPT (Codex)",
