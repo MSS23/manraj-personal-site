@@ -30,7 +30,16 @@
   ],
   "cover": "/notes/41-vgc-mcp/cover.jpg",
   "style": "manrajtalks",
-  "guide": [],
+  "guide": [
+    "## Slides",
+    "1. I gave Claude a Pokémon damage calculator",
+    "1. AI is confidently wrong at damage calcs",
+    "1. Give it a real calculator",
+    "1. Built for competitive VGC",
+    "1. Open source, heavily tested",
+    "1. Not just for Pokémon",
+    "1. Want to try it?"
+  ],
   "guideUrl": null,
   "guideTitle": ""
 }

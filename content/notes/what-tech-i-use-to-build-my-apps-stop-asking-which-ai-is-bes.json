@@ -33,7 +33,7 @@
     "1. Keep Claude as the default for every part of the build.",
     "1. List the components of your app that do something special, such as a simulation or a generated experience.",
     "1. Take one of those components and build it with GPT instead.",
-    "1. Keep an active GPT subscription so that component keeps working.",
+    "1. Keep the code GPT wrote in your project. It keeps working without a ChatGPT subscription. If a feature calls GPT while your app runs, set up API access, which is billed separately.",
     "1. Check which model runs which part, and write it down so you can adjust later.",
     "Watch out: do not add a second model for its own sake. Use it only for a component that needs it.",
     "## Prompt to build your own",

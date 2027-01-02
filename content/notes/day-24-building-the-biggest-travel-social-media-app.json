@@ -29,8 +29,8 @@
     "- Offline mode: Switch the phone to flight mode and open the app. If it shows an error or a blank screen, add offline support so people can still use it without a signal. This matters for a travel app.",
     "- UI polish: Walk through every screen and check that everything works as intended. If a screen looks rough or a button does nothing, fix it before you ask others to test.",
     "- Registration fee: Google charges a one-off fee of about $25 US to register a developer account. If you have not paid it, you cannot upload.",
-    "- Test users: Google requires up to 12 test users before you can publish. If you have fewer, find more people with Android phones now.",
-    "- APK ready: Build an APK release of the app. If the build fails or will not install on your phone, fix that first.",
+    "- Test users: Google asks new personal developer accounts for at least 12 testers who stay opted in to a closed test for 14 days in a row before you can publish. If you have fewer, find more people with Android phones now.",
+    "- App bundle ready: Build a release app bundle (.aab), the format Google Play needs for new apps. An APK is only for testing on your own phone. If the build fails, fix that first.",
     "## Why it works",
     "Google sets its requirements before you can publish, so reading them early shows you what to build and what to collect. Testing on a real phone catches problems that a desktop never shows. Each item on the list removes one reason for a delay on release day.",
     "## How to set it up",
@@ -39,12 +39,12 @@
     "1. Test the app with the phone offline, and add an offline mode if it breaks.",
     "1. Read the current Google Play Store requirements for new developer accounts.",
     "1. Register a Google Play developer account and pay the $25 US fee.",
-    "1. Ask friends, family or your community to be your test users, until you reach the number Google asks for (up to 12).",
-    "1. Build an APK release of your app.",
-    "1. Upload it to the Google Play Store once the requirements are met.",
+    "1. Ask friends, family or your community to be your test users, until you have at least 12. They must stay opted in to your closed test for 14 days in a row.",
+    "1. Build a release app bundle (.aab) of your app.",
+    "1. Upload it to a closed test on Google Play, then apply to publish once the requirements are met.",
     "Watch out: Do not wait until the build is finished to look at Google's requirements, because finding test users takes time and the rules can change.",
     "## Prompt to build your own",
-    "```\nYou are helping me prepare my Android app for release on the Google Play Store.\nMy app: <one sentence describing the app>.\nTools I have: <the framework I built it with>, <an Android phone>, <a Google Play developer account or \"not yet registered\">.\nCurrent state: <beta / feature complete / other>. Offline mode: <yes / no>.\nDo the following:\n1. Create a pre-release checklist covering real phone testing, mobile performance, offline mode, UI polish, developer account registration (and its fee), test users and an APK release build.\n2. Mark each item as done or not done, based on the current state above.\n3. For each item not done, give me the exact next action and a time estimate.\n4. Give me a short message I can send to <number> people to ask them to be test users.\n5. List the steps to build an APK in <framework>.\nKeep the answer in plain English with short steps. Do not invent Google requirements; tell me to confirm them on Google's official page.\n```"
+    "```\nYou are helping me prepare my Android app for release on the Google Play Store.\nMy app: <one sentence describing the app>.\nTools I have: <the framework I built it with>, <an Android phone>, <a Google Play developer account or \"not yet registered\">.\nCurrent state: <beta / feature complete / other>. Offline mode: <yes / no>.\nDo the following:\n1. Create a pre-release checklist covering real phone testing, mobile performance, offline mode, UI polish, developer account registration (and its fee), test users and a release app bundle (.aab).\n2. Mark each item as done or not done, based on the current state above.\n3. For each item not done, give me the exact next action and a time estimate.\n4. Give me a short message I can send to <number> people to ask them to be test users.\n5. List the steps to build a release app bundle (.aab) in <framework>.\nKeep the answer in plain English with short steps. Do not invent Google requirements; tell me to confirm them on Google's official page.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481e78135c47d8f1c166f",
   "guideTitle": "Get your app ready for Google Play"
