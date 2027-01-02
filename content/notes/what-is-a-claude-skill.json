@@ -25,7 +25,7 @@
     "You are building a skill file: a markdown file that holds your instructions and your best past work. Each time you ask Claude to do the task, you point it at the file, and Claude follows it instead of working from a fresh prompt.",
     "## The pieces",
     "- Claude skill: a folder of instructions that lets Claude complete a task the same way every time, in the same tone of voice and with the same execution.",
-    "- Markdown file: the file inside the skill that holds everything. For this example, name it LinkedIn writer.md.",
+    "- SKILL.md: the markdown file inside the skill folder that holds everything. It must have exactly this name. The folder carries the name of the task, for example linkedin-writer.",
     "- Seven instructions: the rules for how your posts should be written, kept short enough to scan.",
     "- Examples of your past posts: LinkedIn posts you have already written, so Claude can copy your style, voice and tone.",
     "- Your prompt: one short request that tells Claude to use the skill each time.",
@@ -33,7 +33,7 @@
     "Claude starts each chat knowing nothing about how you like things done. A skill stores that knowledge once, so you stop explaining it. Real examples show your voice better than a description of it, and the instructions keep the structure steady. The same idea works for any task you do the same way many times a week.",
     "## How to set it up",
     "1. Pick one task you ask Claude to do about ten times a week, such as writing LinkedIn posts.",
-    "1. Create a markdown file named after the task, for example LinkedIn writer.md.",
+    "1. Create a folder named after the task, for example linkedin-writer, and a file called SKILL.md inside it. Start the file with the skill's name and one line on what it does and when to use it.",
     "1. Write seven short instructions in it covering the style, voice and tone you want.",
     "1. Paste in good examples of LinkedIn posts you have already written.",
     "1. Give Claude the skill and ask it to write your new post using it.",
@@ -41,7 +41,7 @@
     "1. Use the same short prompt every time instead of writing a long new one.",
     "Watch out: if you ask for the task without pointing Claude at the skill, you are back to re-prompting from scratch, so name the skill every time.",
     "## Prompt to build your own",
-    "```\nYou are helping me create a Claude skill, which is a markdown file of instructions that lets Claude repeat a task the same way every time.\nThe task I repeat each week is: <task, for example writing LinkedIn posts>.\nCreate a markdown file called <file name, for example LinkedIn writer.md> with these parts:\n1. A one-line description of what the skill does.\n2. Exactly seven short instructions covering the tone of voice, style and structure I want.\n3. A section for examples, with the placeholder <paste my past examples here>.\n4. A short line telling Claude when to use the skill.\nBase the seven instructions on these notes about how I like to write: <your notes on style, voice and tone>.\nHere are examples of my past work: <paste two or three examples>.\nReturn the finished markdown file in one code block, then give me the single short prompt I should use each time to make you follow it.\n```"
+    "```\nYou are helping me create a Claude skill, which is a markdown file of instructions that lets Claude repeat a task the same way every time.\nThe task I repeat each week is: <task, for example writing LinkedIn posts>.\nCreate a file called SKILL.md, for a folder called <skill name, for example linkedin-writer>, with these parts:\n1. A header between two --- lines, with the skill's name and a one-line description of what it does and when to use it.\n2. Exactly seven short instructions covering the tone of voice, style and structure I want.\n3. A section for examples, with the placeholder <paste my past examples here>.\n4. A short line telling Claude when to use the skill.\nBase the seven instructions on these notes about how I like to write: <your notes on style, voice and tone>.\nHere are examples of my past work: <paste two or three examples>.\nReturn the finished markdown file in one code block, then give me the single short prompt I should use each time to make you follow it.\n```"
   ],
   "guideUrl": "https://manraj-sidhu.notion.site/40b0d01124e481ecb6a5e7c6c98ec42a",
   "guideTitle": "Make Claude repeat a task in your style"
