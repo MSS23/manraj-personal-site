@@ -10,11 +10,7 @@
   "keyword": null,
   "summary": "",
   "body": [],
-  "tags": [
-    "buildinpublic",
-    "privacy",
-    "indieapp"
-  ],
+  "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7725902628722330902",
     "instagram": "https://www.instagram.com/reel/DhqaN7uhNbD/"
@@ -23,5 +19,6 @@
   "cover": "/notes/atlaria-removes-the-precise-gps-location-from-photos-before/cover.jpg",
   "views": 374,
   "guide": null,
-  "guideUrl": null
+  "guideUrl": null,
+  "guideTitle": ""
 }

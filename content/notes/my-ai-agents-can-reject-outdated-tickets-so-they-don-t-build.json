@@ -10,11 +10,7 @@
   "keyword": null,
   "summary": "",
   "body": [],
-  "tags": [
-    "aiagents",
-    "claudecode",
-    "aitools"
-  ],
+  "tags": [],
   "links": {
     "tiktok": "https://www.tiktok.com/@manrajtalks/video/7725793531008224534",
     "instagram": "https://www.instagram.com/reel/DhpqByHtvyE/"
@@ -23,5 +19,6 @@
   "cover": "/notes/my-ai-agents-can-reject-outdated-tickets-so-they-don-t-build/cover.jpg",
   "views": 348,
   "guide": null,
-  "guideUrl": null
+  "guideUrl": null,
+  "guideTitle": ""
 }
